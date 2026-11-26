@@ -35,7 +35,7 @@
 # my_channel_alternate = paste0("https://www.youtube.com/",YOUTUBE_HANDLE)
 # utils::browseURL(my_channel)
 
-source("youtubeFunctions.R")
+minifunctions::sourcefolder("functions")
 rstudiotools::showinfo()
 
 # rstudiotools::displaymedia()
@@ -70,6 +70,11 @@ videos = GET_VIDEOS_FROM_PLAYLISTS(playlists)
 # List duplicated: videos in more than one playlist
 videos[duplicated(videos$video_id),]
 total_views = sum(videos$video_views)
+
+# Rename video titles
+
+RENAME_VIDEO_TITLES(videos,playlist="📜 NotebookLM",old_str="NotebookLM",new_str="Gemini Notebook")
+
 
 
 

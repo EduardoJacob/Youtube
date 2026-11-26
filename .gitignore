@@ -1,9 +1,11 @@
 **/.httr-oauth
-.Rproj.user
-.positai
-tools/
-.Rhistory
-.RData
-.httr-oauth
 .DS_Store
+.httr-oauth
+.positai
 .quarto
+.RData
+.Rhistory
+.Rproj.user
+tools/
+youtube_videos/
+youtube_audios/

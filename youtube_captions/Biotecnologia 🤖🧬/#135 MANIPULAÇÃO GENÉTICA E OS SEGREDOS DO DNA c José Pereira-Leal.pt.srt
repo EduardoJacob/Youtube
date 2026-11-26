@@ -1,0 +1,7640 @@
+1
+00:00:00,179 --> 00:00:04,760
+nesse bitoco vamos falar com o José
+
+2
+00:00:02,040 --> 00:00:04,760
+Pereira Leal
+
+3
+00:00:06,799 --> 00:00:11,940
+que nos vai desvendar todos os segredos
+
+4
+00:00:09,360 --> 00:00:15,719
+do ADN e dos noomano vamos falar sobre
+
+5
+00:00:11,940 --> 00:00:16,980
+doenças e sobre novas tecnologias ficam
+
+6
+00:00:15,719 --> 00:00:18,119
+as máquinas que são feitas por duas
+
+7
+00:00:16,980 --> 00:00:19,580
+cores diferentes vão ser sempre
+
+8
+00:00:18,119 --> 00:00:21,300
+ligeiramente diferente uma das outras
+
+9
+00:00:19,580 --> 00:00:22,859
+umas vão ser um bocadinho mais rápidas
+
+10
+00:00:21,300 --> 00:00:26,340
+um bocadinho mais fortes um bocadinho
+
+11
+00:00:22,859 --> 00:00:28,019
+vibram mais tem alguma coisa no sul pode
+
+12
+00:00:26,340 --> 00:00:30,720
+ser lixo pode ser ligeiramente diferente
+
+13
+00:00:28,019 --> 00:00:32,579
+há outras alterações dos nomes que
+
+14
+00:00:30,720 --> 00:00:35,160
+acontecem da replica-se da cópia
+
+15
+00:00:32,579 --> 00:00:38,100
+perfeita que esses nomea que não tem
+
+16
+00:00:35,160 --> 00:00:39,480
+efeito nenhum ora quanto tempo tens uma
+
+17
+00:00:38,100 --> 00:00:42,239
+máquina que era suposto fazer uma coisa
+
+18
+00:00:39,480 --> 00:00:45,360
+como uma força x e essa força agora é x
+
+19
+00:00:42,239 --> 00:00:48,239
+menos dois por fazer uma variação Isto
+
+20
+00:00:45,360 --> 00:00:50,100
+vai ter consequências num processo todo
+
+21
+00:00:48,239 --> 00:00:52,620
+por exemplo no desenvolvimento do ser
+
+22
+00:00:50,100 --> 00:00:55,079
+humano o olhar mesmo gêmeos são pessoas
+
+23
+00:00:52,620 --> 00:00:57,000
+que são aparentemente idênticas têm
+
+24
+00:00:55,079 --> 00:00:58,860
+características e fisiológicas algo
+
+25
+00:00:57,000 --> 00:01:01,199
+diferente não são exatamente iguais a
+
+26
+00:00:58,860 --> 00:01:03,660
+mesma sequência genética no momento
+
+27
+00:01:01,199 --> 00:01:06,659
+certo cada vez que eu passo de uma
+
+28
+00:01:03,660 --> 00:01:08,580
+célula para duas eu fiz deles para
+
+29
+00:01:06,659 --> 00:01:10,320
+quatro e fiz outro modelo portanto na
+
+30
+00:01:08,580 --> 00:01:11,460
+realidade nós não temos duas células no
+
+31
+00:01:10,320 --> 00:01:13,939
+nosso jornal que tenha mesmo podem
+
+32
+00:01:11,460 --> 00:01:13,939
+genética
+
+33
+00:01:24,020 --> 00:01:27,160
+[Música]
+
+34
+00:01:29,159 --> 00:01:35,299
+Vamos então começar pelo início
+
+35
+00:01:32,060 --> 00:01:37,439
+o que que é o Genoma
+
+36
+00:01:35,299 --> 00:01:40,340
+vamos falar aqui muito coisas dos
+
+37
+00:01:37,439 --> 00:01:43,020
+números e coisas de Alexandre
+
+38
+00:01:40,340 --> 00:01:45,000
+instruções que todas as células carregam
+
+39
+00:01:43,020 --> 00:01:46,320
+é basicamente assim enorme biblioteca de
+
+40
+00:01:45,000 --> 00:01:48,720
+informação sobre tudo o que aquela
+
+41
+00:01:46,320 --> 00:01:50,820
+célula sozinho a se juntar com outras
+
+42
+00:01:48,720 --> 00:01:53,060
+pode fazer portanto é um livro que tá
+
+43
+00:01:50,820 --> 00:01:56,540
+dentro das células que define como é que
+
+44
+00:01:53,060 --> 00:01:56,540
+acontecem os várias
+
+45
+00:01:57,140 --> 00:02:03,899
+células e este livro não só as coisas
+
+46
+00:02:01,860 --> 00:02:05,460
+que acontecem dentro da célula Mas
+
+47
+00:02:03,899 --> 00:02:07,619
+também como é que esta célula Vai juntar
+
+48
+00:02:05,460 --> 00:02:10,099
+outras células para fazer organismos
+
+49
+00:02:07,619 --> 00:02:10,099
+complexos
+
+50
+00:02:13,160 --> 00:02:16,739
+ótima pessoa para confirmar isso ou
+
+51
+00:02:15,540 --> 00:02:19,080
+outras mentiras
+
+52
+00:02:16,739 --> 00:02:20,940
+que há uns cientistas que dizem que há
+
+53
+00:02:19,080 --> 00:02:24,780
+uma grande parte desse livro que não
+
+54
+00:02:20,940 --> 00:02:26,520
+serve para nada que é vazio e se calhar
+
+55
+00:02:24,780 --> 00:02:28,500
+nós é que ainda não conseguimos ler isso
+
+56
+00:02:26,520 --> 00:02:30,239
+é como as instruções do tens as partes
+
+57
+00:02:28,500 --> 00:02:32,280
+cor das instruções de que é onde é que
+
+58
+00:02:30,239 --> 00:02:34,379
+mete os parafusos aquelas páginas que
+
+59
+00:02:32,280 --> 00:02:36,060
+ninguém lê eu não sei se vocês conhecem
+
+60
+00:02:34,379 --> 00:02:37,860
+a biblioteca do Palácio Nacional Mafra
+
+61
+00:02:36,060 --> 00:02:39,720
+que é um exercício lindo mas quando a
+
+62
+00:02:37,860 --> 00:02:42,180
+gente olha para aquela Tu vais dizer que
+
+63
+00:02:39,720 --> 00:02:44,519
+o conhecimento Parece que só estar num
+
+64
+00:02:42,180 --> 00:02:47,040
+sítio que é nas páginas dos livros todo
+
+65
+00:02:44,519 --> 00:02:49,200
+aquele espaço vazio as prateleiras os
+
+66
+00:02:47,040 --> 00:02:51,360
+tetas paredes tudo isso faz parte da
+
+67
+00:02:49,200 --> 00:02:53,700
+biblioteca E é verdade que eu podias ter
+
+68
+00:02:51,360 --> 00:02:56,099
+uma pilha de livros sem nada disso pois
+
+69
+00:02:53,700 --> 00:02:57,360
+não era biblioteca era livros e de uma
+
+70
+00:02:56,099 --> 00:02:59,400
+maneira ou de outra tu tens ali um
+
+71
+00:02:57,360 --> 00:03:02,160
+espaço organizado permita-se acesso
+
+72
+00:02:59,400 --> 00:03:03,840
+permite leitura e portanto estarmos a
+
+73
+00:03:02,160 --> 00:03:05,819
+dizer que aquele DNA todo que existe
+
+74
+00:03:03,840 --> 00:03:08,879
+dentro do núcleo da célula que não tem
+
+75
+00:03:05,819 --> 00:03:12,659
+que não codifica para atrair ou é
+
+76
+00:03:08,879 --> 00:03:13,980
+reinado que é inútil É no Limite estar a
+
+77
+00:03:12,659 --> 00:03:17,159
+esquecer toda a parte estruturação
+
+78
+00:03:13,980 --> 00:03:18,900
+daquele espaço Mas essa função dele nós
+
+79
+00:03:17,159 --> 00:03:21,420
+ainda não sabemos como é que é havemos
+
+80
+00:03:18,900 --> 00:03:22,800
+de interpretar mesmo a função a função
+
+81
+00:03:21,420 --> 00:03:24,440
+de estruturação é uma função muito
+
+82
+00:03:22,800 --> 00:03:27,000
+importante nós não percebemos bem ainda
+
+83
+00:03:24,440 --> 00:03:28,580
+o que nós sabemos é que uma coisa que
+
+84
+00:03:27,000 --> 00:03:31,140
+está
+
+85
+00:03:28,580 --> 00:03:33,540
+aparentemente aquilo distância depois
+
+86
+00:03:31,140 --> 00:03:37,620
+quando juntas aquilo tudo no novelo que
+
+87
+00:03:33,540 --> 00:03:39,480
+é o DNA o núcleo da célula hum Tu vais
+
+88
+00:03:37,620 --> 00:03:41,280
+ter parte da dieta muito longe que se
+
+89
+00:03:39,480 --> 00:03:43,620
+juntam e os símbolos de facto estarem
+
+90
+00:03:41,280 --> 00:03:45,480
+próximo Mas significa que há ali três ou
+
+91
+00:03:43,620 --> 00:03:47,040
+quatro nucleótipos que estavam parece
+
+92
+00:03:45,480 --> 00:03:48,659
+que não têm significado nenhum mas
+
+93
+00:03:47,040 --> 00:03:51,780
+contra o Sest para o pé de um génio a
+
+94
+00:03:48,659 --> 00:03:54,540
+junta ajuda a formar um complexo de
+
+95
+00:03:51,780 --> 00:03:56,280
+aquisição de de aplicação a transcrição
+
+96
+00:03:54,540 --> 00:03:58,580
+ou por fora portanto é muito difícil
+
+97
+00:03:56,280 --> 00:04:00,659
+dizer que não tem informação
+
+98
+00:03:58,580 --> 00:04:03,060
+eu percebi bem portanto no fundo nós
+
+99
+00:04:00,659 --> 00:04:06,239
+temos o DNA que é os nome não é a mesma
+
+100
+00:04:03,060 --> 00:04:07,700
+coisa o DNA é a linguagem no qual eles
+
+101
+00:04:06,239 --> 00:04:09,739
+não me tá escrito
+
+102
+00:04:07,700 --> 00:04:12,599
+ela física
+
+103
+00:04:09,739 --> 00:04:14,040
+tens regras todas escritas e quando a
+
+104
+00:04:12,599 --> 00:04:16,620
+célula precisa de fazer alguma coisa mas
+
+105
+00:04:14,040 --> 00:04:19,560
+imaginar precisa de se multiplicar
+
+106
+00:04:16,620 --> 00:04:22,500
+multiplicam-se né ela vai esse livrinho
+
+107
+00:04:19,560 --> 00:04:25,440
+lê o que é que tem que fazer e isso gera
+
+108
+00:04:22,500 --> 00:04:27,840
+um output geram uma ação qualquer Que
+
+109
+00:04:25,440 --> 00:04:28,800
+ela segue segundo aquele DNA é um
+
+110
+00:04:27,840 --> 00:04:30,620
+bocadinho mais complicado que isso
+
+111
+00:04:28,800 --> 00:04:35,100
+porque
+
+112
+00:04:30,620 --> 00:04:37,320
+as suas funções não é o que Portanto o
+
+113
+00:04:35,100 --> 00:04:39,660
+que está codificado no DS são máquinas
+
+114
+00:04:37,320 --> 00:04:42,840
+moleculares umas são proteínas outras
+
+115
+00:04:39,660 --> 00:04:44,280
+renais mas são máquinas e máquinas Tem
+
+116
+00:04:42,840 --> 00:04:46,220
+uma função é equivalente temos um
+
+117
+00:04:44,280 --> 00:04:49,380
+aspirador que temos uma máquina de bater
+
+118
+00:04:46,220 --> 00:04:51,180
+fruta por fora e agora a questão é que
+
+119
+00:04:49,380 --> 00:04:53,160
+ao fazer estas máquinas ela sabem fazer
+
+120
+00:04:51,180 --> 00:04:54,900
+coisas só que o sistema tá de tal
+
+121
+00:04:53,160 --> 00:04:57,479
+maneira que tratado quando foi isto que
+
+122
+00:04:54,900 --> 00:05:00,240
+a evolução gerou é quando estas máquinas
+
+123
+00:04:57,479 --> 00:05:02,400
+fazem aquelas coisas naquela altura a
+
+124
+00:05:00,240 --> 00:05:03,720
+outra pé com que e de repente vai ser
+
+125
+00:05:02,400 --> 00:05:05,759
+uma multiplicação da célula porque um
+
+126
+00:05:03,720 --> 00:05:07,979
+conjunto de máquinas cada uma delas que
+
+127
+00:05:05,759 --> 00:05:10,380
+não tem a função de multiplicar a célula
+
+128
+00:05:07,979 --> 00:05:12,479
+são funções muito diferentes por exemplo
+
+129
+00:05:10,380 --> 00:05:18,440
+tens motores moleculares que vão agarrar
+
+130
+00:05:12,479 --> 00:05:20,820
+o DNA e vamos puxar vou andar numa
+
+131
+00:05:18,440 --> 00:05:22,620
+a multiplicação da sala é um sinal muito
+
+132
+00:05:20,820 --> 00:05:25,320
+mais complexo mas Tu conseguiste por
+
+133
+00:05:22,620 --> 00:05:27,960
+esse motor molecular na altura certa no
+
+134
+00:05:25,320 --> 00:05:30,800
+sítio certo então uma série de ações que
+
+135
+00:05:27,960 --> 00:05:33,180
+acontecem que estão escritas
+
+136
+00:05:30,800 --> 00:05:35,100
+que são criadas com base nas regras que
+
+137
+00:05:33,180 --> 00:05:36,720
+estão no DNA né e cada uma delas vai
+
+138
+00:05:35,100 --> 00:05:38,840
+fazer alguma coisa e isso no final dá um
+
+139
+00:05:36,720 --> 00:05:38,840
+resultado
+
+140
+00:05:41,000 --> 00:05:44,759
+as máquinas depois vão criar os
+
+141
+00:05:43,080 --> 00:05:46,500
+resultados O que torna muito mais
+
+142
+00:05:44,759 --> 00:05:48,600
+difícil de ler porque se tivesse lá o
+
+143
+00:05:46,500 --> 00:05:51,539
+que é que ia acontecer era fácil a gente
+
+144
+00:05:48,600 --> 00:05:52,860
+tem gente tens lá batedeira e fora e
+
+145
+00:05:51,539 --> 00:05:55,139
+agora tens tentarem imaginar o que é que
+
+146
+00:05:52,860 --> 00:05:57,320
+aconteceram uma batalha um aspirador no
+
+147
+00:05:55,139 --> 00:05:59,940
+mesmo sítio
+
+148
+00:05:57,320 --> 00:06:04,139
+significa que praticamente não há
+
+149
+00:05:59,940 --> 00:06:05,759
+imprevisibilidade não há criatividade no
+
+150
+00:06:04,139 --> 00:06:08,340
+desenvolvimento do corpo humano
+
+151
+00:06:05,759 --> 00:06:09,419
+porque tá tudo programado nós estamos um
+
+152
+00:06:08,340 --> 00:06:13,860
+bocado diferentes portanto claramente
+
+153
+00:06:09,419 --> 00:06:16,919
+não ok os planos das máquinas vão
+
+154
+00:06:13,860 --> 00:06:18,960
+variando Ou seja é impossível copiar o
+
+155
+00:06:16,919 --> 00:06:21,240
+livro estes meus livros da vida dos mama
+
+156
+00:06:18,960 --> 00:06:22,979
+é impossível copiar sem fazer erros é
+
+157
+00:06:21,240 --> 00:06:25,560
+uma taxa de erro sempre o que significa
+
+158
+00:06:22,979 --> 00:06:26,699
+que as máquinas que são feitas por duas
+
+159
+00:06:25,560 --> 00:06:28,160
+pessoas diferentes vão ser sempre
+
+160
+00:06:26,699 --> 00:06:29,940
+ligeiramente diferente umas das outras
+
+161
+00:06:28,160 --> 00:06:31,380
+umas vão ser um bocadinho mais rápidas
+
+162
+00:06:29,940 --> 00:06:34,860
+um bocadinho mais forte um bocadinho
+
+163
+00:06:31,380 --> 00:06:36,600
+vibram mais tem alguma coisa não se pode
+
+164
+00:06:34,860 --> 00:06:39,300
+ser liso pode ser ligeiramente diferente
+
+165
+00:06:36,600 --> 00:06:41,340
+a outras alterações dos nomes que
+
+166
+00:06:39,300 --> 00:06:43,979
+acontecem da replica-se da Cópia em
+
+167
+00:06:41,340 --> 00:06:46,620
+perfeita desses nome que não tem efeito
+
+168
+00:06:43,979 --> 00:06:48,000
+nenhum ora quanto de repente tens uma
+
+169
+00:06:46,620 --> 00:06:50,819
+máquina que era suposto fazer uma coisa
+
+170
+00:06:48,000 --> 00:06:52,919
+como a força x e essa força agora é x
+
+171
+00:06:50,819 --> 00:06:55,919
+menos 2%. porque eu vou fazer uma
+
+172
+00:06:52,919 --> 00:06:57,900
+variação Isto vai ter consequências no
+
+173
+00:06:55,919 --> 00:06:59,520
+processo todo por exemplo no
+
+174
+00:06:57,900 --> 00:07:03,240
+desenvolvimento de um ser humano por
+
+175
+00:06:59,520 --> 00:07:05,699
+isso nós Há muitas vezes com olhar mesmo
+
+176
+00:07:03,240 --> 00:07:07,620
+gêmeos são pessoas que são aparentemente
+
+177
+00:07:05,699 --> 00:07:09,660
+idênticas mas depois tem características
+
+178
+00:07:07,620 --> 00:07:10,819
+de fisiológicas algo diferente não são
+
+179
+00:07:09,660 --> 00:07:14,340
+exatamente iguais
+
+180
+00:07:10,819 --> 00:07:16,560
+e esses até têm exatamente a mesma
+
+181
+00:07:14,340 --> 00:07:19,319
+sequências médica a mesma sequência
+
+182
+00:07:16,560 --> 00:07:21,479
+genética no momento zero digamos assim
+
+183
+00:07:19,319 --> 00:07:22,819
+não é porque cada vez que a gente
+
+184
+00:07:21,479 --> 00:07:24,960
+multiplicação
+
+185
+00:07:22,819 --> 00:07:26,280
+cada vez que eu passo de uma célula para
+
+186
+00:07:24,960 --> 00:07:28,020
+duas eu fiz um número X de erros
+
+187
+00:07:26,280 --> 00:07:30,060
+portanto passei duas para quatro e fiz
+
+188
+00:07:28,020 --> 00:07:31,740
+outro números portanto na realidade nós
+
+189
+00:07:30,060 --> 00:07:33,500
+não temos duas células no nossos nomes
+
+190
+00:07:31,740 --> 00:07:36,000
+que tenham o mesmo código genético
+
+191
+00:07:33,500 --> 00:07:38,699
+e ainda por cima a quantidade de células
+
+192
+00:07:36,000 --> 00:07:40,440
+que nós produzimos diariamente é o
+
+193
+00:07:38,699 --> 00:07:41,699
+número louco né não sei qual é o número
+
+194
+00:07:40,440 --> 00:07:45,560
+tens ideia qual que é mais ou menos o
+
+195
+00:07:41,699 --> 00:07:48,960
+número em termos sobre esse número
+
+196
+00:07:45,560 --> 00:07:51,020
+acima de 10.000 ou 1000 célula não é
+
+197
+00:07:48,960 --> 00:07:51,020
+nada
+
+198
+00:07:53,060 --> 00:07:58,139
+por dia ou seja a propagação de erro não
+
+199
+00:07:56,460 --> 00:08:01,099
+é e a probabilidade das coisas serem
+
+200
+00:07:58,139 --> 00:08:01,099
+diferentes é altíssimo
+
+201
+00:08:05,699 --> 00:08:10,860
+portanto mais não seja nós precisamos de
+
+202
+00:08:07,500 --> 00:08:15,180
+espaço para absorver este estes erros
+
+203
+00:08:10,860 --> 00:08:17,960
+naturais agora também também eu percebi
+
+204
+00:08:15,180 --> 00:08:21,539
+existem
+
+205
+00:08:17,960 --> 00:08:24,860
+fragmentos do código que se repetem
+
+206
+00:08:21,539 --> 00:08:27,960
+as zonas repetitivas tem essa repetição
+
+207
+00:08:24,860 --> 00:08:30,780
+é precisamente para controlar os erros
+
+208
+00:08:27,960 --> 00:08:33,419
+é naquele sentido para Houve aqui é
+
+209
+00:08:30,780 --> 00:08:36,120
+quase como blockchain não é temos isto
+
+210
+00:08:33,419 --> 00:08:38,099
+codificado Este texto Portanto ele está
+
+211
+00:08:36,120 --> 00:08:40,320
+repetido em quatro ou cinco sítios
+
+212
+00:08:38,099 --> 00:08:43,020
+portanto se há um sítio que é diferente
+
+213
+00:08:40,320 --> 00:08:45,180
+dos outros aí um erro iluminação na
+
+214
+00:08:43,020 --> 00:08:46,980
+realidade são processos aleatórios como
+
+215
+00:08:45,180 --> 00:08:49,140
+tem uma coisa chamada seleção natural em
+
+216
+00:08:46,980 --> 00:08:51,180
+cima vão selecionando aqueles que de
+
+217
+00:08:49,140 --> 00:08:54,120
+alguma maneira dão vantagens ao
+
+218
+00:08:51,180 --> 00:08:56,519
+organismo curiosamente o portanto eu só
+
+219
+00:08:54,120 --> 00:08:58,080
+a questão do aquela inteligência a
+
+220
+00:08:56,519 --> 00:09:00,720
+dirigir o processo isto não tem que
+
+221
+00:08:58,080 --> 00:09:03,600
+fazer lógica basicamente foi funcionar e
+
+222
+00:09:00,720 --> 00:09:05,459
+foi sensacional agora relativamente pela
+
+223
+00:09:03,600 --> 00:09:08,519
+pergunta específica sobre uma função
+
+224
+00:09:05,459 --> 00:09:11,100
+zonas repetitivas na realidade são zonas
+
+225
+00:09:08,519 --> 00:09:12,800
+que são muito mais atraentes a erros é
+
+226
+00:09:11,100 --> 00:09:15,959
+uma ferramenta
+
+227
+00:09:12,800 --> 00:09:17,279
+na realidade não poderão nunca poderiam
+
+228
+00:09:15,959 --> 00:09:19,320
+ter essa função porque na realidade são
+
+229
+00:09:17,279 --> 00:09:21,420
+zonas que queriam erros e temos até
+
+230
+00:09:19,320 --> 00:09:24,680
+doenças genéticas associadas a estas
+
+231
+00:09:21,420 --> 00:09:27,839
+zonas repetitivas Ok então
+
+232
+00:09:24,680 --> 00:09:29,519
+essas repetições já são uma defesa
+
+233
+00:09:27,839 --> 00:09:32,040
+de uma forma essas pessoas são muitas
+
+234
+00:09:29,519 --> 00:09:34,320
+vezes um problema são um problema porque
+
+235
+00:09:32,040 --> 00:09:37,560
+elas queriam um erro qualquer uma
+
+236
+00:09:34,320 --> 00:09:39,360
+sequência de erros ali e aquilo resulta
+
+237
+00:09:37,560 --> 00:09:42,500
+numa máquina qualquer que é prejudicial
+
+238
+00:09:39,360 --> 00:09:45,180
+para nós portanto um aspirador assassino
+
+239
+00:09:42,500 --> 00:09:48,620
+é assim que aparecem estas doenças que
+
+240
+00:09:45,180 --> 00:09:48,620
+vem as doenças
+
+241
+00:09:50,000 --> 00:09:55,640
+que tem a ver com estas zonas repetidas
+
+242
+00:09:52,580 --> 00:09:59,160
+doenças é que são isso
+
+243
+00:09:55,640 --> 00:10:01,140
+é um exemplo delas tentando dizer que é
+
+244
+00:09:59,160 --> 00:10:03,060
+uma doença terrível que basicamente
+
+245
+00:10:01,140 --> 00:10:06,120
+temos uma prótese ainda há muito tempo
+
+246
+00:10:03,060 --> 00:10:08,700
+que basicamente tem umas dessas zonas
+
+247
+00:10:06,120 --> 00:10:09,860
+repetitivas e que basicamente começam a
+
+248
+00:10:08,700 --> 00:10:11,600
+expandir e a própria
+
+249
+00:10:09,860 --> 00:10:14,640
+agregar
+
+250
+00:10:11,600 --> 00:10:16,940
+alguma doença mais conhecida que resulta
+
+251
+00:10:14,640 --> 00:10:20,279
+desse nome
+
+252
+00:10:16,940 --> 00:10:22,339
+mas tipo um cara ou um Alzheimer uma
+
+253
+00:10:20,279 --> 00:10:24,730
+coisa assim não vem desse Ok
+
+254
+00:10:22,339 --> 00:10:27,839
+estas São relativamente raras
+
+255
+00:10:24,730 --> 00:10:30,000
+[Música]
+
+256
+00:10:27,839 --> 00:10:32,240
+são coisas diferentes tem mecanismos
+
+257
+00:10:30,000 --> 00:10:32,240
+diferentes
+
+258
+00:10:42,080 --> 00:10:47,240
+uma doença que começa nos nomes depois
+
+259
+00:10:45,360 --> 00:10:53,720
+obviamente
+
+260
+00:10:47,240 --> 00:10:56,100
+e tipicamente as células que
+
+261
+00:10:53,720 --> 00:10:57,959
+perdem mecanismos ou ganha um mecanismos
+
+262
+00:10:56,100 --> 00:10:59,940
+relatórios aburrantes ou perdem
+
+263
+00:10:57,959 --> 00:11:02,720
+mecanismos relatórios porque houve um
+
+264
+00:10:59,940 --> 00:11:06,000
+erro algures no DNA e
+
+265
+00:11:02,720 --> 00:11:08,519
+passo a ser insensíveis aos sinais
+
+266
+00:11:06,000 --> 00:11:10,140
+exteriores e passam-se multiplicar sem
+
+267
+00:11:08,519 --> 00:11:11,579
+perceber que estão em comunidade mas
+
+268
+00:11:10,140 --> 00:11:13,019
+essa questão é estas máquinas que
+
+269
+00:11:11,579 --> 00:11:15,120
+estávamos a falar que é criada uma
+
+270
+00:11:13,019 --> 00:11:18,240
+máquina com erro
+
+271
+00:11:15,120 --> 00:11:19,940
+os nomes codifica máquinas por definição
+
+272
+00:11:18,240 --> 00:11:22,440
+proteínas
+
+273
+00:11:19,940 --> 00:11:24,540
+são máquinas com uma função portanto
+
+274
+00:11:22,440 --> 00:11:26,220
+Qualquer que seja a alteração dos nomea
+
+275
+00:11:24,540 --> 00:11:28,200
+vai alterar as máquinas de portões
+
+276
+00:11:26,220 --> 00:11:30,200
+passam a funcionar pior passa o celular
+
+277
+00:11:28,200 --> 00:11:33,959
+mas às outras
+
+278
+00:11:30,200 --> 00:11:36,540
+doenças que chamas as doenças degregação
+
+279
+00:11:33,959 --> 00:11:38,399
+de proteínas dos pezinhos o Alzheimer
+
+280
+00:11:36,540 --> 00:11:40,140
+parece também tem mesmo caminho são
+
+281
+00:11:38,399 --> 00:11:42,660
+basicamente proteínas que se cola mas as
+
+282
+00:11:40,140 --> 00:11:45,120
+outras não deviam pá ou seja não é que a
+
+283
+00:11:42,660 --> 00:11:48,060
+máquina não funciona mas houve ali mas
+
+284
+00:11:45,120 --> 00:11:50,640
+alterações no código que fizeram as
+
+285
+00:11:48,060 --> 00:11:52,260
+mesmas superfícies altamente adesivas e
+
+286
+00:11:50,640 --> 00:11:54,899
+não gostam de água e quando encontra
+
+287
+00:11:52,260 --> 00:11:57,360
+outra igual e de repente começa a fazer
+
+288
+00:11:54,899 --> 00:12:00,060
+agregados em vez de fazer andarem apoiar
+
+289
+00:11:57,360 --> 00:12:01,160
+na célula de repente começam a colar as
+
+290
+00:12:00,060 --> 00:12:03,250
+outras
+
+291
+00:12:01,160 --> 00:12:04,560
+para dizer que o
+
+292
+00:12:03,250 --> 00:12:06,600
+[Música]
+
+293
+00:12:04,560 --> 00:12:09,600
+há sempre uma alteração destas máquinas
+
+294
+00:12:06,600 --> 00:12:12,180
+da células proteínas agora que tipo de
+
+295
+00:12:09,600 --> 00:12:14,120
+alterações é que pode ser diferente o
+
+296
+00:12:12,180 --> 00:12:16,260
+que acontece num sistema
+
+297
+00:12:14,120 --> 00:12:19,140
+um desenvolvimento um cancro é que tu
+
+298
+00:12:16,260 --> 00:12:20,519
+tens nós somos um sistema que precisa de
+
+299
+00:12:19,140 --> 00:12:22,620
+um equilíbrio muito difícil porque temos
+
+300
+00:12:20,519 --> 00:12:25,800
+células que naturalmente se querem
+
+301
+00:12:22,620 --> 00:12:28,700
+dividir querem se multiplicar e tem que
+
+302
+00:12:25,800 --> 00:12:31,700
+viver em qualidade
+
+303
+00:12:28,700 --> 00:12:31,700
+multiplicação
+
+304
+00:12:32,120 --> 00:12:37,320
+natural todas as células e portanto tens
+
+305
+00:12:34,680 --> 00:12:40,820
+que mantê-las quietas dividi-las
+
+306
+00:12:37,320 --> 00:12:42,899
+corretamente o número de vezes adequado
+
+307
+00:12:40,820 --> 00:12:44,459
+diferencia elas no que elas têm que ser
+
+308
+00:12:42,899 --> 00:12:46,620
+de uma forma muito coordenada com outras
+
+309
+00:12:44,459 --> 00:12:47,820
+portanto da Perspectiva da célula tem
+
+310
+00:12:46,620 --> 00:12:50,579
+está permanentemente a receber
+
+311
+00:12:47,820 --> 00:12:52,320
+informação dos tecidos que rezarem para
+
+312
+00:12:50,579 --> 00:12:54,899
+saber o que é que deve fazer qualquer
+
+313
+00:12:52,320 --> 00:12:57,360
+coisa que corte a informação que tu
+
+314
+00:12:54,899 --> 00:13:00,899
+recebeste de fora ou que cria um sinal
+
+315
+00:12:57,360 --> 00:13:02,100
+muito forte dentro é o suficiente para
+
+316
+00:13:00,899 --> 00:13:04,880
+começar a ter uma multiplicação
+
+317
+00:13:02,100 --> 00:13:07,620
+desregulada ora o sistema
+
+318
+00:13:04,880 --> 00:13:09,120
+Nossa fisiologia tem capacidade de gerir
+
+319
+00:13:07,620 --> 00:13:11,220
+isso nós temos um sistema imunitário que
+
+320
+00:13:09,120 --> 00:13:13,800
+ataca células que estão a dividir-se
+
+321
+00:13:11,220 --> 00:13:16,740
+demais portanto não é uma coisa tive uma
+
+322
+00:13:13,800 --> 00:13:18,540
+alteração e acabou é uma cascata da
+
+323
+00:13:16,740 --> 00:13:20,240
+alterações onde de repente eu começo a
+
+324
+00:13:18,540 --> 00:13:21,680
+ter a capacidade de
+
+325
+00:13:20,240 --> 00:13:23,820
+[Música]
+
+326
+00:13:21,680 --> 00:13:26,360
+multiplicar mais vezes porque deixei de
+
+327
+00:13:23,820 --> 00:13:26,360
+ouvir os sinais
+
+328
+00:13:26,660 --> 00:13:31,560
+de mexer que eu se calhar Marcela estava
+
+329
+00:13:29,519 --> 00:13:33,180
+ali quieta Mas voltei a ativar as
+
+330
+00:13:31,560 --> 00:13:34,880
+máquinas que me permitem começar a mexer
+
+331
+00:13:33,180 --> 00:13:37,200
+e andar a passear pelo corpo
+
+332
+00:13:34,880 --> 00:13:39,959
+coisa que não deveria acontecer não sei
+
+333
+00:13:37,200 --> 00:13:41,880
+que se tivesse no sangue passei a poder
+
+334
+00:13:39,959 --> 00:13:44,339
+recrutar vasos sanguíneos para me trazer
+
+335
+00:13:41,880 --> 00:13:46,940
+o oxigénio e o alimento que eu necessito
+
+336
+00:13:44,339 --> 00:13:49,620
+portanto é esta acumulação toda de
+
+337
+00:13:46,940 --> 00:13:52,019
+processos que é altamente Improvável
+
+338
+00:13:49,620 --> 00:13:54,120
+porque cada uma delas é um advento baixa
+
+339
+00:13:52,019 --> 00:13:55,740
+a probabilidade é quando isto acontece é
+
+340
+00:13:54,120 --> 00:13:57,480
+que começa a crescer num temor e quando
+
+341
+00:13:55,740 --> 00:13:59,459
+a gente não apanhar tempo ele cresce bem
+
+342
+00:13:57,480 --> 00:14:01,740
+temos um cancro é uma sequência de
+
+343
+00:13:59,459 --> 00:14:03,779
+catástrofes Mas elas estão a acontecer
+
+344
+00:14:01,740 --> 00:14:06,240
+fica bem claro todos nós neste momento
+
+345
+00:14:03,779 --> 00:14:08,820
+temos algum cancro temos algum tumor
+
+346
+00:14:06,240 --> 00:14:11,100
+ativo no nosso corpo faz parte do
+
+347
+00:14:08,820 --> 00:14:13,260
+processo e vai ser do lado pelo sistema
+
+348
+00:14:11,100 --> 00:14:16,680
+imunitária então então sem grandes
+
+349
+00:14:13,260 --> 00:14:19,139
+dramas como o processo é contínuo não é
+
+350
+00:14:16,680 --> 00:14:21,779
+há de haver um momento
+
+351
+00:14:19,139 --> 00:14:23,760
+Na continuidade em que ele é bem
+
+352
+00:14:21,779 --> 00:14:27,240
+sucedido basicamente é isso por isso é
+
+353
+00:14:23,760 --> 00:14:28,680
+por sexo diz todos nós se vê-nos muito
+
+354
+00:14:27,240 --> 00:14:30,139
+tempo vamos morrer com alguma coisa
+
+355
+00:14:28,680 --> 00:14:32,459
+qualquer coisa
+
+356
+00:14:30,139 --> 00:14:34,500
+morrer com cancro outra coisa morrer de
+
+357
+00:14:32,459 --> 00:14:36,500
+cancro quase todos os homens vão morrer
+
+358
+00:14:34,500 --> 00:14:39,060
+com câncer de próstata sem saber
+
+359
+00:14:36,500 --> 00:14:41,579
+alguns morrem de cancro da próstata
+
+360
+00:14:39,060 --> 00:14:43,139
+porque a doença descontrolou certo o que
+
+361
+00:14:41,579 --> 00:14:45,660
+joga no que tu tás a dizer que é se nós
+
+362
+00:14:43,139 --> 00:14:47,760
+vivessemos internamente ou para o
+
+363
+00:14:45,660 --> 00:14:50,220
+infinito mais tarde ou mais cedo
+
+364
+00:14:47,760 --> 00:14:51,959
+abriríamos de morrer aparentemente não
+
+365
+00:14:50,220 --> 00:14:54,180
+podemos viver eternamente parece tudo
+
+366
+00:14:51,959 --> 00:14:56,339
+sugere que há aqui um limite na casa dos
+
+367
+00:14:54,180 --> 00:14:58,260
+120 anos onde nós não podemos viver mais
+
+368
+00:14:56,339 --> 00:15:01,260
+do que isso não percebemos Ainda bem
+
+369
+00:14:58,260 --> 00:15:03,660
+porque mas a experiências feitas em
+
+370
+00:15:01,260 --> 00:15:06,000
+modelos em mais parece um envelhecimento
+
+371
+00:15:03,660 --> 00:15:09,180
+e tu podes fazer todas as manipulações
+
+372
+00:15:06,000 --> 00:15:12,420
+genéticas alimentar as exercícios para
+
+373
+00:15:09,180 --> 00:15:14,699
+fora quiser e até podes fazer forem
+
+374
+00:15:12,420 --> 00:15:16,980
+ratinhos com os ratinhos morram super
+
+375
+00:15:14,699 --> 00:15:19,079
+jovens superfície super oferta e super
+
+376
+00:15:16,980 --> 00:15:21,540
+bonito
+
+377
+00:15:19,079 --> 00:15:23,160
+morrem todas não passam ali ali um
+
+378
+00:15:21,540 --> 00:15:24,420
+limite e todos os organismos com que
+
+379
+00:15:23,160 --> 00:15:27,360
+tiveram experiência até agora tinham
+
+380
+00:15:24,420 --> 00:15:28,699
+esta esta propriedade e com os seres
+
+381
+00:15:27,360 --> 00:15:30,899
+humanos não fazemos experiências
+
+382
+00:15:28,699 --> 00:15:32,820
+observamos mas porque estamos observar a
+
+383
+00:15:30,899 --> 00:15:35,160
+mesma coisa tu até podes chegar a ver
+
+384
+00:15:32,820 --> 00:15:37,760
+muito bem mas ali uma idade parece que
+
+385
+00:15:35,160 --> 00:15:40,620
+só não passa os sentidos e poucos anos
+
+386
+00:15:37,760 --> 00:15:43,459
+dizem que 120 literatura desde que 120
+
+387
+00:15:40,620 --> 00:15:45,540
+será o limite máximo mas raramente
+
+388
+00:15:43,459 --> 00:15:46,860
+neste momento parece que existe um
+
+389
+00:15:45,540 --> 00:15:48,019
+limite máximo para cada animal é
+
+390
+00:15:46,860 --> 00:15:51,360
+diferente obviamente
+
+391
+00:15:48,019 --> 00:15:53,459
+120 anos era engraçado todos os animais
+
+392
+00:15:51,360 --> 00:15:54,899
+é diferente e portanto Será que isso
+
+393
+00:15:53,459 --> 00:15:56,040
+está codificado no DNA tá lá nas
+
+394
+00:15:54,899 --> 00:15:57,959
+instruções
+
+395
+00:15:56,040 --> 00:16:01,380
+está nós não encontramos essa informação
+
+396
+00:15:57,959 --> 00:16:06,019
+para pagar Ok mas o mais provável que
+
+397
+00:16:01,380 --> 00:16:06,019
+tenha a ver tem a ver com a
+
+398
+00:16:06,180 --> 00:16:10,500
+com a acumulação de erros que o sistema
+
+399
+00:16:08,519 --> 00:16:12,019
+por simplesmente não é capaz de geri-los
+
+400
+00:16:10,500 --> 00:16:15,480
+eu ouvi dizer que é uma experiência
+
+401
+00:16:12,019 --> 00:16:17,760
+portanto houve um estudo em conseguiram
+
+402
+00:16:15,480 --> 00:16:20,180
+manipular a geneticamente manipular
+
+403
+00:16:17,760 --> 00:16:23,279
+ratos que
+
+404
+00:16:20,180 --> 00:16:26,160
+inclusiva ratos velhos que se tornaram
+
+405
+00:16:23,279 --> 00:16:28,800
+novos conforme Eles foram foram vivendo
+
+406
+00:16:26,160 --> 00:16:31,260
+pois explodiram em cães ou seja aqueles
+
+407
+00:16:28,800 --> 00:16:33,959
+acabaram todos morreram muitas das
+
+408
+00:16:31,260 --> 00:16:36,779
+manipulações que se fazem para prolongar
+
+409
+00:16:33,959 --> 00:16:39,060
+a vida são justamente para fazer com que
+
+410
+00:16:36,779 --> 00:16:41,300
+haja mais multiplicação celular e
+
+411
+00:16:39,060 --> 00:16:41,300
+portanto
+
+412
+00:16:42,680 --> 00:16:46,759
+uma coisa ainda mais assustadora que é
+
+413
+00:16:45,240 --> 00:16:48,740
+que tu pegares num rato velho e
+
+414
+00:16:46,759 --> 00:16:52,279
+substituir o sangue
+
+415
+00:16:48,740 --> 00:16:52,279
+ele fica mais jovem
+
+416
+00:16:56,300 --> 00:17:02,940
+para tudo o dinheiro paga tudo né então
+
+417
+00:17:00,000 --> 00:17:05,160
+agarrando nesta nesta discussão toda que
+
+418
+00:17:02,940 --> 00:17:09,120
+estávamos a ter aqui uma questão que vem
+
+419
+00:17:05,160 --> 00:17:12,839
+que é ler o livro né e portanto nós como
+
+420
+00:17:09,120 --> 00:17:14,600
+seres humanos à procura evoluir o nosso
+
+421
+00:17:12,839 --> 00:17:17,520
+conhecimento e sabermos mais
+
+422
+00:17:14,600 --> 00:17:20,880
+nós Já conseguimos ler o livro todo
+
+423
+00:17:17,520 --> 00:17:23,540
+certo nós Já conseguimos ler as letras
+
+424
+00:17:20,880 --> 00:17:23,540
+estão num livro
+
+425
+00:17:26,240 --> 00:17:32,960
+temos muito pouco vimos ainda bastante o
+
+426
+00:17:30,360 --> 00:17:37,460
+que que nós não percebemos mais
+
+427
+00:17:32,960 --> 00:17:40,620
+as letras é mesmo complicado
+
+428
+00:17:37,460 --> 00:17:42,840
+houve 3000 milhões de letras que são
+
+429
+00:17:40,620 --> 00:17:45,360
+diferentes em 0.1 para qualquer coisa
+
+430
+00:17:42,840 --> 00:17:48,980
+por cento célula para célula dentro do
+
+431
+00:17:45,360 --> 00:17:52,980
+mesmo organismo dos quais
+
+432
+00:17:48,980 --> 00:17:55,200
+parecem mas depois tem um problema que a
+
+433
+00:17:52,980 --> 00:17:59,100
+letra tem modificações possíveis
+
+434
+00:17:55,200 --> 00:18:00,780
+portanto aquela letra portanto não só
+
+435
+00:17:59,100 --> 00:18:02,940
+tem quatro posições possíveis portanto
+
+436
+00:18:00,780 --> 00:18:04,380
+nem sequer 0 só um dos meus três quatro
+
+437
+00:18:02,940 --> 00:18:05,900
+posições possíveis mas dentro desse
+
+438
+00:18:04,380 --> 00:18:10,440
+espaço ainda podes fazer multiplicações
+
+439
+00:18:05,900 --> 00:18:12,840
+que muito que complica complexo e fica o
+
+440
+00:18:10,440 --> 00:18:16,080
+código e se vocês pensarem o tempo que
+
+441
+00:18:12,840 --> 00:18:18,600
+isto tem nós o código genético foi
+
+442
+00:18:16,080 --> 00:18:19,860
+descoberto nos anos 60 e quando se diz
+
+443
+00:18:18,600 --> 00:18:22,980
+descobrir o código genético é descobrir
+
+444
+00:18:19,860 --> 00:18:26,059
+como é que daquele código de DNA nós
+
+445
+00:18:22,980 --> 00:18:29,220
+conseguimos fazer protanas
+
+446
+00:18:26,059 --> 00:18:32,600
+são as máquinas constatar que ele existe
+
+447
+00:18:29,220 --> 00:18:35,400
+era mesmo conseguir já trabalhar com ela
+
+448
+00:18:32,600 --> 00:18:36,620
+ia dizer eu sei que naquele pedacinho
+
+449
+00:18:35,400 --> 00:18:38,760
+DNA
+
+450
+00:18:36,620 --> 00:18:42,780
+está escrito a informação que vai fazer
+
+451
+00:18:38,760 --> 00:18:46,640
+uma proteína mas para nós lemos o DNA
+
+452
+00:18:42,780 --> 00:18:49,400
+todo eu gostava de uma doutorar
+
+453
+00:18:46,640 --> 00:18:53,419
+os anos 90
+
+454
+00:18:49,400 --> 00:18:55,559
+e assistir ao anúncio do
+
+455
+00:18:53,419 --> 00:18:58,100
+descodificação dos Mamonas pela primeira
+
+456
+00:18:55,559 --> 00:19:00,900
+vez no ano 2000
+
+457
+00:18:58,100 --> 00:19:03,480
+apareceu o Presidente Americano o
+
+458
+00:19:00,900 --> 00:19:06,360
+primeiro-ministro inglês a grande festa
+
+459
+00:19:03,480 --> 00:19:09,120
+para ir fora desde aí todos os anos este
+
+460
+00:19:06,360 --> 00:19:11,480
+22 aconteceu a mesma coisa foi anunciado
+
+461
+00:19:09,120 --> 00:19:14,880
+finalmente acabou de ler o livro de vida
+
+462
+00:19:11,480 --> 00:19:16,620
+então sempre porque nunca se acabou e
+
+463
+00:19:14,880 --> 00:19:17,940
+grande parte não se acabar são as zonas
+
+464
+00:19:16,620 --> 00:19:20,160
+repetitivas que nunca se conseguem
+
+465
+00:19:17,940 --> 00:19:23,760
+fechar portanto aquela ideia de que nós
+
+466
+00:19:20,160 --> 00:19:26,039
+já já Lemos tudo não nós já Lemos
+
+467
+00:19:23,760 --> 00:19:29,160
+grandes partes já demos nomes àquelas
+
+468
+00:19:26,039 --> 00:19:32,039
+letras Já conseguimos dizer à TCG
+
+469
+00:19:29,160 --> 00:19:34,140
+depois já sabemos reconhecer que as
+
+470
+00:19:32,039 --> 00:19:37,380
+ondas ali qualificam prato ainda as
+
+471
+00:19:34,140 --> 00:19:39,120
+zonas codificam a reinar diferentes
+
+472
+00:19:37,380 --> 00:19:43,860
+variantes às zonas que são regulatórias
+
+473
+00:19:39,120 --> 00:19:46,140
+essas sermos criar depois só foi o ano
+
+474
+00:19:43,860 --> 00:19:47,760
+passado a primeira vez um que se
+
+475
+00:19:46,140 --> 00:19:50,280
+conseguimos olhar para uma sequência de
+
+476
+00:19:47,760 --> 00:19:52,740
+uma DNA e dizer o formato da própria
+
+477
+00:19:50,280 --> 00:19:54,900
+ideia é este e o formato aproxim é
+
+478
+00:19:52,740 --> 00:19:57,419
+aquilo que fica na sua função nós por
+
+479
+00:19:54,900 --> 00:19:59,580
+comparação Já conseguimos construir uma
+
+480
+00:19:57,419 --> 00:20:01,860
+carreira científica à base disso a
+
+481
+00:19:59,580 --> 00:20:04,380
+comparar sequências e dizer olha
+
+482
+00:20:01,860 --> 00:20:06,240
+este géne aqui deve fazer uma prótese
+
+483
+00:20:04,380 --> 00:20:08,220
+deste tipo que é muito parecida com
+
+484
+00:20:06,240 --> 00:20:10,260
+aquele ali isso nós já fazíamos há muito
+
+485
+00:20:08,220 --> 00:20:12,900
+tempo mas conseguiram olhar para uma
+
+486
+00:20:10,260 --> 00:20:14,220
+sequência ela do DNA e dizer como
+
+487
+00:20:12,900 --> 00:20:15,960
+proteína que a gente nunca tinha visto
+
+488
+00:20:14,220 --> 00:20:18,600
+edifica uma proteína que não tínhamos
+
+489
+00:20:15,960 --> 00:20:20,580
+visto dizer Esta é a estrutura dela isso
+
+490
+00:20:18,600 --> 00:20:22,799
+foi o ano passado para além de um código
+
+491
+00:20:20,580 --> 00:20:25,380
+genético também existe o código das
+
+492
+00:20:22,799 --> 00:20:26,700
+startups e dos negócios e aqui o Bitoque
+
+493
+00:20:25,380 --> 00:20:28,620
+é ter uma palavra a dizer vamos
+
+494
+00:20:26,700 --> 00:20:29,580
+desconstruir todos os negócios e Já
+
+495
+00:20:28,620 --> 00:20:31,440
+sabes que nós o fazemos por isso
+
+496
+00:20:29,580 --> 00:20:32,840
+partilha este Episódio com alguém que
+
+497
+00:20:31,440 --> 00:20:35,539
+traga valor
+
+498
+00:20:32,840 --> 00:20:37,100
+isso é tudo muito recente
+
+499
+00:20:35,539 --> 00:20:39,900
+é
+
+500
+00:20:37,100 --> 00:20:42,480
+mais gente a estudar Ou seja é
+
+501
+00:20:39,900 --> 00:20:44,460
+concentração de esforço ou é mesmo
+
+502
+00:20:42,480 --> 00:20:47,460
+precisa mesmo tempo
+
+503
+00:20:44,460 --> 00:20:50,480
+eu acho é a história das nove mulheres
+
+504
+00:20:47,460 --> 00:20:52,940
+que não conseguem fazer um filho no mês
+
+505
+00:20:50,480 --> 00:20:54,559
+ou é outra coisa
+
+506
+00:20:52,940 --> 00:20:58,620
+[Música]
+
+507
+00:20:54,559 --> 00:21:00,539
+não sei responder eu diria que a imagem
+
+508
+00:20:58,620 --> 00:21:01,760
+das novas mulheres é uma boa imagem é
+
+509
+00:21:00,539 --> 00:21:03,960
+que isto
+
+510
+00:21:01,760 --> 00:21:05,820
+cada vez descobrimos uma coisa nova
+
+511
+00:21:03,960 --> 00:21:07,640
+descobrirmos mais todo um mar de coisas
+
+512
+00:21:05,820 --> 00:21:10,320
+que não sabíamos antes
+
+513
+00:21:07,640 --> 00:21:12,419
+e portanto nós nem sequer compreendemos
+
+514
+00:21:10,320 --> 00:21:13,580
+ainda a natureza a complexidade do
+
+515
+00:21:12,419 --> 00:21:15,780
+problema que estamos a tentar resolver
+
+516
+00:21:13,580 --> 00:21:18,840
+no processo vamos descobrir muitas
+
+517
+00:21:15,780 --> 00:21:20,880
+coisas giras aqui há um meio dos exames
+
+518
+00:21:18,840 --> 00:21:24,059
+atrás andava toda a gente citada por
+
+519
+00:21:20,880 --> 00:21:26,940
+descobriu o epigenoma que é alterações
+
+520
+00:21:24,059 --> 00:21:28,500
+que fazem os nomes que multiplicam a
+
+521
+00:21:26,940 --> 00:21:31,340
+quantidade de informação que aquelas
+
+522
+00:21:28,500 --> 00:21:33,539
+quatro letras em cada posição podem ter
+
+523
+00:21:31,340 --> 00:21:35,520
+ali De repente pensamos Isto é um novo
+
+524
+00:21:33,539 --> 00:21:37,860
+código genético que dava tudo 75 com
+
+525
+00:21:35,520 --> 00:21:40,020
+isso neste momento a minha empresa
+
+526
+00:21:37,860 --> 00:21:42,780
+também está a fazer isto tou a começar a
+
+527
+00:21:40,020 --> 00:21:44,400
+surgir testes no mercado para fazer até
+
+528
+00:21:42,780 --> 00:21:48,080
+São precoce de cancro
+
+529
+00:21:44,400 --> 00:21:50,640
+justamente o epigenoma ansel e portanto
+
+530
+00:21:48,080 --> 00:21:52,679
+Nós aprendemos coisas úteis à medida que
+
+531
+00:21:50,640 --> 00:21:55,380
+vamos avançando mas não significa
+
+532
+00:21:52,679 --> 00:21:57,600
+compreendamos tudo a ciência percebeu a
+
+533
+00:21:55,380 --> 00:22:00,020
+tecnologia ou seja primeiro nós fomos
+
+534
+00:21:57,600 --> 00:22:02,460
+capazes de compreender fizemos
+
+535
+00:22:00,020 --> 00:22:04,980
+a matemática geometria para fora depois
+
+536
+00:22:02,460 --> 00:22:06,659
+começamos a construir edifícios manter
+
+537
+00:22:04,980 --> 00:22:09,120
+uma dinâmica foi o oposto primeiro que
+
+538
+00:22:06,659 --> 00:22:10,500
+começamos a fazer o motor e só depois é
+
+539
+00:22:09,120 --> 00:22:13,980
+que fizemos uma ciência para explicar
+
+540
+00:22:10,500 --> 00:22:16,799
+aquilo era uma dinâmica veio depois e eu
+
+541
+00:22:13,980 --> 00:22:18,539
+acho que na na biologia molecular na
+
+542
+00:22:16,799 --> 00:22:20,960
+dinâmica para aí fora Anda aqui um
+
+543
+00:22:18,539 --> 00:22:22,980
+híbrido disto porque a gente tá vai
+
+544
+00:22:20,960 --> 00:22:24,840
+desenvolvendo tecnologia que também nos
+
+545
+00:22:22,980 --> 00:22:25,640
+vai permitindo compreender melhor o
+
+546
+00:22:24,840 --> 00:22:28,080
+sistema
+
+547
+00:22:25,640 --> 00:22:29,100
+e isso mas isso essa tecnologia que é
+
+548
+00:22:28,080 --> 00:22:31,880
+necessária não é assim tudo
+
+549
+00:22:29,100 --> 00:22:34,559
+processamento ou seja conseguir
+
+550
+00:22:31,880 --> 00:22:36,059
+colocar os nome todo no computador que
+
+551
+00:22:34,559 --> 00:22:38,100
+isso Já conseguimos
+
+552
+00:22:36,059 --> 00:22:39,600
+nós conseguimos codificar essa
+
+553
+00:22:38,100 --> 00:22:42,120
+informação nós temos uma sequência
+
+554
+00:22:39,600 --> 00:22:43,860
+linear de atcg não sei quantos até
+
+555
+00:22:42,120 --> 00:22:45,960
+conseguimos codificar o epigen nome por
+
+556
+00:22:43,860 --> 00:22:48,919
+aí fora pois aqui temos outra parte que
+
+557
+00:22:45,960 --> 00:22:51,539
+é então onde é que isto está no volume
+
+558
+00:22:48,919 --> 00:22:53,520
+das células foi só recentemente em menos
+
+559
+00:22:51,539 --> 00:22:56,400
+de 10 anos começamos a escutar Isto é
+
+560
+00:22:53,520 --> 00:22:57,780
+outra informação evron existiram outras
+
+561
+00:22:56,400 --> 00:23:00,059
+que nós ainda não sabemos temos que
+
+562
+00:22:57,780 --> 00:23:01,380
+edificar portanto se nós nem sequer
+
+563
+00:23:00,059 --> 00:23:02,760
+temos a informação toda nem sequer
+
+564
+00:23:01,380 --> 00:23:05,820
+sabemos que ela existe se torna-se
+
+565
+00:23:02,760 --> 00:23:07,860
+difícil de tirar muita coisa agora só da
+
+566
+00:23:05,820 --> 00:23:10,200
+informação linear nós hoje temos muito
+
+567
+00:23:07,860 --> 00:23:12,539
+testes genéticos no mercado que só as
+
+568
+00:23:10,200 --> 00:23:14,640
+informação linear agora do epígio nomea
+
+569
+00:23:12,539 --> 00:23:16,740
+começamos até testes testes são
+
+570
+00:23:14,640 --> 00:23:18,799
+precocentro que estão a começar a chegar
+
+571
+00:23:16,740 --> 00:23:21,900
+ao mercado nós à medida que vamos
+
+572
+00:23:18,799 --> 00:23:24,179
+codificando essa complexidade vamos
+
+573
+00:23:21,900 --> 00:23:26,700
+imediatamente resolvendo novos problemas
+
+574
+00:23:24,179 --> 00:23:29,580
+de saúde humana e não só quando
+
+575
+00:23:26,700 --> 00:23:30,980
+trabalham mais merda ao início e
+
+576
+00:23:29,580 --> 00:23:35,720
+pensarmos
+
+577
+00:23:30,980 --> 00:23:35,720
+perante uma constituição do corpo
+
+578
+00:23:36,000 --> 00:23:40,260
+do corpo uma coisa muito complexa ainda
+
+579
+00:23:38,220 --> 00:23:41,820
+mais complexa do que isso mas mesmo de
+
+580
+00:23:40,260 --> 00:23:44,760
+facto nós conseguimos ler e se não nos
+
+581
+00:23:41,820 --> 00:23:47,580
+dá a possibilidade de interpretar tudo
+
+582
+00:23:44,760 --> 00:23:50,340
+aquilo que acontece numa civilização ou
+
+583
+00:23:47,580 --> 00:23:52,559
+seja mesmo que a gente consiga ler os
+
+584
+00:23:50,340 --> 00:23:55,260
+nome como deve ser e perceber o que é
+
+585
+00:23:52,559 --> 00:23:56,940
+que ela diz todos esses itens ainda
+
+586
+00:23:55,260 --> 00:23:59,340
+vamos ter a grande dificuldade de juntar
+
+587
+00:23:56,940 --> 00:24:00,659
+isso a todos os nomes que acontecem no
+
+588
+00:23:59,340 --> 00:24:02,659
+nosso corpo e como é que eles interagem
+
+589
+00:24:00,659 --> 00:24:04,679
+os fatores externos
+
+590
+00:24:02,659 --> 00:24:07,260
+por exemplo não nos vai explicar como é
+
+591
+00:24:04,679 --> 00:24:10,559
+que funciona não serve penso eu não é
+
+592
+00:24:07,260 --> 00:24:13,380
+não vai não vai continuar como é que
+
+593
+00:24:10,559 --> 00:24:16,020
+funciona a noção de propriedades
+
+594
+00:24:13,380 --> 00:24:19,039
+emergentes portanto são coisas que
+
+595
+00:24:16,020 --> 00:24:22,740
+acontecem sistemas tem muitas partes
+
+596
+00:24:19,039 --> 00:24:24,600
+que cuja interação entre elas gera
+
+597
+00:24:22,740 --> 00:24:26,460
+altcomme que não eram previsíveis
+
+598
+00:24:24,600 --> 00:24:29,280
+olhando para as partes isoladas O que
+
+599
+00:24:26,460 --> 00:24:32,179
+acontece no cérebro é que tens agora
+
+600
+00:24:29,280 --> 00:24:35,100
+vamos usar a análise das unidades
+
+601
+00:24:32,179 --> 00:24:36,500
+neurônios são capazes de comportamentos
+
+602
+00:24:35,100 --> 00:24:40,020
+elétricos
+
+603
+00:24:36,500 --> 00:24:41,640
+elétricos agora quando as juntas um
+
+604
+00:24:40,020 --> 00:24:44,340
+fenômeno emergente no nosso caso é
+
+605
+00:24:41,640 --> 00:24:46,880
+consciência mas tem todo o controle do
+
+606
+00:24:44,340 --> 00:24:50,220
+organismo e
+
+607
+00:24:46,880 --> 00:24:52,280
+olhar para o teu nome dificilmente vai
+
+608
+00:24:50,220 --> 00:24:55,320
+perceber como é que
+
+609
+00:24:52,280 --> 00:24:58,200
+definição não pode um sistema complexo
+
+610
+00:24:55,320 --> 00:25:01,559
+agora aquilo que nós temos visto olhando
+
+611
+00:24:58,200 --> 00:25:04,200
+para os nomes voltando nós começamos a
+
+612
+00:25:01,559 --> 00:25:06,380
+perceber que há características que nós
+
+613
+00:25:04,200 --> 00:25:06,380
+temos
+
+614
+00:25:06,980 --> 00:25:12,840
+comportamentais no qual uma componente
+
+615
+00:25:10,080 --> 00:25:17,000
+vem codificadas geneticamente outras
+
+616
+00:25:12,840 --> 00:25:19,760
+partes não porque isso é assustador
+
+617
+00:25:17,000 --> 00:25:22,260
+parcialmente codificadas
+
+618
+00:25:19,760 --> 00:25:23,840
+todos os nossos comportamentos terão uma
+
+619
+00:25:22,260 --> 00:25:29,100
+pequena componentes
+
+620
+00:25:23,840 --> 00:25:30,960
+vocês têm comportamentos da versão
+
+621
+00:25:29,100 --> 00:25:33,480
+vocês cheirar em uma coisa podre não
+
+622
+00:25:30,960 --> 00:25:36,240
+querem comer onde é que vocês acham que
+
+623
+00:25:33,480 --> 00:25:40,400
+isso vem nós temos um mecanismos de
+
+624
+00:25:36,240 --> 00:25:40,400
+defesa estão codificadas internamente
+
+625
+00:25:41,299 --> 00:25:48,380
+isso provavelmente uma parte aqui com a
+
+626
+00:25:46,260 --> 00:25:50,400
+questão determinada
+
+627
+00:25:48,380 --> 00:25:52,140
+um comportamento isso não existe
+
+628
+00:25:50,400 --> 00:25:53,460
+portanto quando nós estamos a falar em
+
+629
+00:25:52,140 --> 00:25:55,559
+comportamento humano estamos a falar em
+
+630
+00:25:53,460 --> 00:25:57,240
+coisa uma coisa bastante complexa não é
+
+631
+00:25:55,559 --> 00:25:59,220
+um gênio control tipicamente são grandes
+
+632
+00:25:57,240 --> 00:26:01,080
+combinações centenas de gênes que estão
+
+633
+00:25:59,220 --> 00:26:04,020
+a contribuir para alguma coisa depois
+
+634
+00:26:01,080 --> 00:26:06,799
+quanto disto é que é desse comportamento
+
+635
+00:26:04,020 --> 00:26:06,799
+é que a determinados
+
+636
+00:26:07,710 --> 00:26:11,820
+[Música]
+
+637
+00:26:09,419 --> 00:26:13,799
+muita facilidade em fazer um nós temos
+
+638
+00:26:11,820 --> 00:26:15,840
+vários tipos de músculo portanto isso é
+
+639
+00:26:13,799 --> 00:26:19,140
+determinados geneticamente eu por mais
+
+640
+00:26:15,840 --> 00:26:21,140
+que faça exercício eu não vou sair
+
+641
+00:26:19,140 --> 00:26:24,600
+daquela do meu
+
+642
+00:26:21,140 --> 00:26:26,460
+constrangimentos genético posso eu posso
+
+643
+00:26:24,600 --> 00:26:29,360
+ser um ótimo fundista e nunca vou ser um
+
+644
+00:26:26,460 --> 00:26:32,240
+fuxista ao contrário ou nunca fosse um
+
+645
+00:26:29,360 --> 00:26:34,740
+escultista que é o mais provável
+
+646
+00:26:32,240 --> 00:26:36,659
+ora a partir do momento em que eu digo
+
+647
+00:26:34,740 --> 00:26:38,520
+isto eu vou dizer toda a carreira de um
+
+648
+00:26:36,659 --> 00:26:41,520
+atleta foi determinada geneticamente que
+
+649
+00:26:38,520 --> 00:26:44,159
+ele tinha um genética para qualquer
+
+650
+00:26:41,520 --> 00:26:46,080
+coisa mas é porque calma mas isto não
+
+651
+00:26:44,159 --> 00:26:48,059
+tem que ser muito complicado é só dizer
+
+652
+00:26:46,080 --> 00:26:50,700
+Olha tem mais músculo tipo x e não do
+
+653
+00:26:48,059 --> 00:26:51,840
+tipo Y portanto não complica isso também
+
+654
+00:26:50,700 --> 00:26:54,200
+de repente a dizer Ah e nós estamos
+
+655
+00:26:51,840 --> 00:26:54,200
+completamente
+
+656
+00:26:55,440 --> 00:26:59,480
+e nós desconhecemos tanto
+
+657
+00:26:57,620 --> 00:27:02,279
+do livro
+
+658
+00:26:59,480 --> 00:27:05,640
+sempre desconhecemos ainda mais do que
+
+659
+00:27:02,279 --> 00:27:07,380
+nos ser conta e aquilo que é determinado
+
+660
+00:27:05,640 --> 00:27:10,740
+pelo livro e o que não é determinado
+
+661
+00:27:07,380 --> 00:27:12,840
+como é que nós conseguimos fazer testes
+
+662
+00:27:10,740 --> 00:27:17,220
+baseados no livro
+
+663
+00:27:12,840 --> 00:27:21,539
+E com isso perceber que há uma doença ou
+
+664
+00:27:17,220 --> 00:27:21,539
+seja nós temos algumas variantes que
+
+665
+00:27:21,900 --> 00:27:27,299
+nós sabemos depois de olharmos para
+
+666
+00:27:24,200 --> 00:27:28,860
+aquele genes em muitas mulheres que
+
+667
+00:27:27,299 --> 00:27:31,080
+tinham um canto normalmente descobrimos
+
+668
+00:27:28,860 --> 00:27:33,299
+que há umas quantas tu tens muito grande
+
+669
+00:27:31,080 --> 00:27:35,940
+que não tem nada a ver com aquilo mas
+
+670
+00:27:33,299 --> 00:27:37,460
+que há famílias que tendo aquela
+
+671
+00:27:35,940 --> 00:27:39,900
+variante genética
+
+672
+00:27:37,460 --> 00:27:41,400
+eu assisti sistematicamente tem mais
+
+673
+00:27:39,900 --> 00:27:45,840
+cancros Dama do que as outras pessoas
+
+674
+00:27:41,400 --> 00:27:47,820
+têm muito mais cedo e e é um canto de um
+
+675
+00:27:45,840 --> 00:27:49,080
+tipo específico portanto nós não
+
+676
+00:27:47,820 --> 00:27:50,760
+precisávamos saber o que é que o livro
+
+677
+00:27:49,080 --> 00:27:52,740
+diz não percebemos é que havia uma
+
+678
+00:27:50,760 --> 00:27:54,539
+associação muito antes de sabermos O que
+
+679
+00:27:52,740 --> 00:27:57,720
+é que aquela zona fazia nós já sabíamos
+
+680
+00:27:54,539 --> 00:27:59,400
+que sim uma mulher viesse uma família e
+
+681
+00:27:57,720 --> 00:28:00,860
+depois fizesse um teste genético e ela
+
+682
+00:27:59,400 --> 00:28:03,480
+tinha herdado aquele
+
+683
+00:28:00,860 --> 00:28:04,679
+genótipo Então ela tinha uma maior
+
+684
+00:28:03,480 --> 00:28:06,919
+probabilidade de ter câncer Nós não
+
+685
+00:28:04,679 --> 00:28:09,059
+precisamos saber o que é aquilo fazia
+
+686
+00:28:06,919 --> 00:28:12,120
+entretanto porque a ciência tá envolvido
+
+687
+00:28:09,059 --> 00:28:14,880
+bastante nós hoje já sabemos que o que é
+
+688
+00:28:12,120 --> 00:28:16,980
+que alguns desses gêmeos O que
+
+689
+00:28:14,880 --> 00:28:19,559
+exatamente qual é a função deles e
+
+690
+00:28:16,980 --> 00:28:21,960
+porque temos até uma ideia porque é que
+
+691
+00:28:19,559 --> 00:28:22,980
+eles vão dar o cancro e tanto temos uma
+
+692
+00:28:21,960 --> 00:28:25,679
+ideia porque é que eles vão gerar
+
+693
+00:28:22,980 --> 00:28:27,360
+aumentar a qualidade de canto tem a ver
+
+694
+00:28:25,679 --> 00:28:30,120
+com acumulação de erros tem a ver com
+
+695
+00:28:27,360 --> 00:28:32,960
+mecanismos preparação DNA neste momento
+
+696
+00:28:30,120 --> 00:28:35,220
+já desenvolvemos fármacos que vão atacar
+
+697
+00:28:32,960 --> 00:28:38,059
+justamente esses mecanismos que estão
+
+698
+00:28:35,220 --> 00:28:40,440
+afetados e conseguem seletivamente matar
+
+699
+00:28:38,059 --> 00:28:42,840
+aquelas temporais Como Nós não sabemos
+
+700
+00:28:40,440 --> 00:28:44,880
+que uma coisa funciona Pode ser que
+
+701
+00:28:42,840 --> 00:28:45,740
+essas mulheres essa para pensar para
+
+702
+00:28:44,880 --> 00:28:48,900
+desenvolver
+
+703
+00:28:45,740 --> 00:28:51,059
+se nós cortarmos praticamente as unhas
+
+704
+00:28:48,900 --> 00:28:53,520
+da mão esquerda
+
+705
+00:28:51,059 --> 00:28:55,080
+não é Ou seja tem sempre punhas
+
+706
+00:28:53,520 --> 00:28:56,179
+curtinhas da mão esquerda com quem que
+
+707
+00:28:55,080 --> 00:28:58,440
+não desenvolve
+
+708
+00:28:56,179 --> 00:29:00,659
+esta questão debate O que é que torna um
+
+709
+00:28:58,440 --> 00:29:02,340
+conhecimento científico especial vai
+
+710
+00:29:00,659 --> 00:29:03,960
+entrar nisso porque aquilo que hoje
+
+711
+00:29:02,340 --> 00:29:07,220
+genericamente a comunidade científica
+
+712
+00:29:03,960 --> 00:29:07,220
+vai primeiro
+
+713
+00:29:08,240 --> 00:29:14,039
+se for trouxer informação agora é uma
+
+714
+00:29:11,820 --> 00:29:16,500
+coisa muito importante é Se tu conseguir
+
+715
+00:29:14,039 --> 00:29:18,899
+e sobretudo quando tu formulas uma
+
+716
+00:29:16,500 --> 00:29:20,460
+hipótese Se tu conseguir ser articular
+
+717
+00:29:18,899 --> 00:29:23,580
+um mecanismo pelo qual e pode ser
+
+718
+00:29:20,460 --> 00:29:26,460
+razoável eu consigo criar uma narrativa
+
+719
+00:29:23,580 --> 00:29:30,299
+porque é que se calhar comer menos
+
+720
+00:29:26,460 --> 00:29:31,799
+gordura ajuda uma mulher até menos nós
+
+721
+00:29:30,299 --> 00:29:34,640
+sabemos que obesidade e há um mecanismos
+
+722
+00:29:31,799 --> 00:29:37,200
+bem bem bem conhecidos eu consigo
+
+723
+00:29:34,640 --> 00:29:39,840
+formular por exemplo a ideia de uma nova
+
+724
+00:29:37,200 --> 00:29:42,000
+dieta para depois tenho que testar e São
+
+725
+00:29:39,840 --> 00:29:43,320
+só ideias tem que ser testadas Quanto tu
+
+726
+00:29:42,000 --> 00:29:45,240
+dizes cortar as unhas da mão esquerda
+
+727
+00:29:43,320 --> 00:29:46,980
+para mim é perfeitamente plausível mas
+
+728
+00:29:45,240 --> 00:29:49,020
+agora fica à espera que tu me digas Qual
+
+729
+00:29:46,980 --> 00:29:51,059
+é o racional pelo qual isso faz sentido
+
+730
+00:29:49,020 --> 00:29:54,179
+isso não conseguir eu não tenho essa
+
+731
+00:29:51,059 --> 00:29:56,880
+resposta mas não consegue fazer dar um
+
+732
+00:29:54,179 --> 00:29:59,419
+racional então isso não é uma hipótese
+
+733
+00:29:56,880 --> 00:29:59,419
+científica certo
+
+734
+00:30:01,039 --> 00:30:08,700
+nós encontramos
+
+735
+00:30:04,679 --> 00:30:10,919
+encontramos situações na prática em que
+
+736
+00:30:08,700 --> 00:30:12,899
+perante um determinado uma determinada
+
+737
+00:30:10,919 --> 00:30:14,399
+situação determinado facto temos uma
+
+738
+00:30:12,899 --> 00:30:17,039
+consequência
+
+739
+00:30:14,399 --> 00:30:20,039
+e observamos que isso é que essa relação
+
+740
+00:30:17,039 --> 00:30:22,020
+não é mas nós não conseguimos observar
+
+741
+00:30:20,039 --> 00:30:23,760
+que outro tipo de relações aqui pelo
+
+742
+00:30:22,020 --> 00:30:26,340
+meio o problema do conhecimento
+
+743
+00:30:23,760 --> 00:30:29,460
+científico ou do estudo científico que
+
+744
+00:30:26,340 --> 00:30:31,200
+são muito focados em determinados temas
+
+745
+00:30:29,460 --> 00:30:34,260
+e depois não tem o conjunto como todo
+
+746
+00:30:31,200 --> 00:30:36,840
+faz-me lembrar aquele cientista que
+
+747
+00:30:34,260 --> 00:30:39,179
+começa a fazer experiências com pulgas e
+
+748
+00:30:36,840 --> 00:30:42,000
+que vai começando a arrancando uma pata
+
+749
+00:30:39,179 --> 00:30:44,220
+a segunda pata a terceira Pata não é e
+
+750
+00:30:42,000 --> 00:30:46,799
+depois arrancar cada pata deixar pouca
+
+751
+00:30:44,220 --> 00:30:49,020
+pele a saltar ela salta quando arranca a
+
+752
+00:30:46,799 --> 00:30:51,120
+última pata pulga a pulga não salta e
+
+753
+00:30:49,020 --> 00:30:52,820
+ele arrisca tudo aquilo que escreveu e
+
+754
+00:30:51,120 --> 00:30:54,980
+diz quando arrancamos a última pata
+
+755
+00:30:52,820 --> 00:30:57,360
+deixa de ouvir
+
+756
+00:30:54,980 --> 00:31:00,120
+é uma ótima história é um ótimo exemplo
+
+757
+00:30:57,360 --> 00:31:02,279
+e é uma coisa que
+
+758
+00:31:00,120 --> 00:31:05,820
+e aquilo que torna a ciência então tão
+
+759
+00:31:02,279 --> 00:31:08,460
+extraordinária é que a por ser uma uma
+
+760
+00:31:05,820 --> 00:31:11,720
+um sistema aberto e de qual criação
+
+761
+00:31:08,460 --> 00:31:15,000
+usando as palavras agora da moda
+
+762
+00:31:11,720 --> 00:31:16,580
+mas a mesma experiência vai ter que ser
+
+763
+00:31:15,000 --> 00:31:19,140
+repetida por outras pessoas
+
+764
+00:31:16,580 --> 00:31:20,220
+automaticamente Vamos tentar alguém vai
+
+765
+00:31:19,140 --> 00:31:22,799
+perguntar porque é que isto acontece
+
+766
+00:31:20,220 --> 00:31:24,480
+porque é que a pluga deixou de ouvir e
+
+767
+00:31:22,799 --> 00:31:28,200
+vai começar a pôr hipótese alternativas
+
+768
+00:31:24,480 --> 00:31:30,179
+e a dada altura Vai um facto científico
+
+769
+00:31:28,200 --> 00:31:31,380
+permite construir previsões sobre ela e
+
+770
+00:31:30,179 --> 00:31:36,600
+as previsões têm que ser cada vez mais
+
+771
+00:31:31,380 --> 00:31:38,340
+úteis e como por razões óbvias aí a
+
+772
+00:31:36,600 --> 00:31:39,840
+teoria está errada sobrejacente
+
+773
+00:31:38,340 --> 00:31:42,360
+eventualmente não se podem fazer boas
+
+774
+00:31:39,840 --> 00:31:45,000
+previsões e eles e essa teoria morre e
+
+775
+00:31:42,360 --> 00:31:47,279
+isto faz parte do da evolução natural da
+
+776
+00:31:45,000 --> 00:31:49,440
+ciência e é e acho que é isso que as
+
+777
+00:31:47,279 --> 00:31:51,000
+pessoas que não gostam de ciência atacam
+
+778
+00:31:49,440 --> 00:31:52,260
+continuamente a dizer não mas vocês há
+
+779
+00:31:51,000 --> 00:31:54,020
+uns anos atrás dizia uma coisa diferente
+
+780
+00:31:52,260 --> 00:31:56,760
+e isso faz parte
+
+781
+00:31:54,020 --> 00:31:58,620
+e às vezes sabemos completamente errados
+
+782
+00:31:56,760 --> 00:32:00,840
+mas se calhar completamente errado a
+
+783
+00:31:58,620 --> 00:32:03,059
+mecânica está completamente beterraba
+
+784
+00:32:00,840 --> 00:32:05,340
+Mas é uma simplificação de um sistema
+
+785
+00:32:03,059 --> 00:32:07,140
+que nos mas que é super útil e nós
+
+786
+00:32:05,340 --> 00:32:09,419
+continuamos usá-lo hoje o facto
+
+787
+00:32:07,140 --> 00:32:11,220
+simplificar a realidade não contemplar
+
+788
+00:32:09,419 --> 00:32:13,320
+toda a sua complexidade não significa
+
+789
+00:32:11,220 --> 00:32:16,200
+não seja capaz de perceber previsões
+
+790
+00:32:13,320 --> 00:32:18,860
+úteis resolver problemas eu sou
+
+791
+00:32:16,200 --> 00:32:21,059
+apaixonado da ciência
+
+792
+00:32:18,860 --> 00:32:22,620
+portanto no exemplo da pulga podia
+
+793
+00:32:21,059 --> 00:32:24,299
+chegar à conclusão que ela deixa de
+
+794
+00:32:22,620 --> 00:32:25,919
+ouvir porque os ouvintes da pulga estão
+
+795
+00:32:24,299 --> 00:32:27,240
+nas patas e algum dia o nosso
+
+796
+00:32:25,919 --> 00:32:28,559
+conhecimento evolui para perceber não os
+
+797
+00:32:27,240 --> 00:32:30,539
+avisos da Pulga não estão nas patas
+
+798
+00:32:28,559 --> 00:32:33,659
+portanto esse raciocínio já não poderia
+
+799
+00:32:30,539 --> 00:32:35,580
+ser válido estava alguém testar fazer um
+
+800
+00:32:33,659 --> 00:32:38,220
+outro teste de audição que não fosse o
+
+801
+00:32:35,580 --> 00:32:40,140
+saltar e a planta dizia não olha
+
+802
+00:32:38,220 --> 00:32:42,360
+claramente não porque ela consegue ouvir
+
+803
+00:32:40,140 --> 00:32:44,460
+aconteceu qualquer outra coisa mas isto
+
+804
+00:32:42,360 --> 00:32:46,679
+é um processo científico que é que é
+
+805
+00:32:44,460 --> 00:32:49,440
+fascinante seria eu hoje em dia estou
+
+806
+00:32:46,679 --> 00:32:51,480
+muito na parte da aplicação foi fazer
+
+807
+00:32:49,440 --> 00:32:52,799
+empresas Mas é isso que eu acho que é
+
+808
+00:32:51,480 --> 00:32:54,179
+extraordinário na ciência que é um
+
+809
+00:32:52,799 --> 00:32:56,520
+sistema nós estamos provisoriamente
+
+810
+00:32:54,179 --> 00:32:58,980
+errados à espera de ser corrigir sinal
+
+811
+00:32:56,520 --> 00:33:01,200
+num outro erro ligeiramente melhor na
+
+812
+00:32:58,980 --> 00:33:03,360
+verdade as trabalhando na ciência são
+
+813
+00:33:01,200 --> 00:33:06,360
+pessoas altamente criativas em procurar
+
+814
+00:33:03,360 --> 00:33:08,399
+formas diferentes de testar hipóteses
+
+815
+00:33:06,360 --> 00:33:10,679
+não é sim as pessoas trabalham
+
+816
+00:33:08,399 --> 00:33:12,720
+criatividade que permite encontrar mais
+
+817
+00:33:10,679 --> 00:33:15,059
+chegar mais conclusões são muito
+
+818
+00:33:12,720 --> 00:33:17,519
+criativo por definição mas também tem
+
+819
+00:33:15,059 --> 00:33:19,440
+que ter viver com uma e talvez isso é o
+
+820
+00:33:17,519 --> 00:33:21,600
+mais difícil eu me entreguei muitos
+
+821
+00:33:19,440 --> 00:33:24,179
+cientistas ou na minha carreira que é o
+
+822
+00:33:21,600 --> 00:33:27,059
+assumirmos errado porque tu tá errado ou
+
+823
+00:33:24,179 --> 00:33:29,279
+seja nunca aceitar nada está nada está
+
+824
+00:33:27,059 --> 00:33:31,140
+certo isso é o excelente modo para além
+
+825
+00:33:29,279 --> 00:33:33,720
+empreendedores não é ter que estar a
+
+826
+00:33:31,140 --> 00:33:35,279
+pensar ter que testar as coisas e ter
+
+827
+00:33:33,720 --> 00:33:37,500
+sempre presente pode estar completamente
+
+828
+00:33:35,279 --> 00:33:39,019
+errada que pode haver outra forma de não
+
+829
+00:33:37,500 --> 00:33:42,559
+assumir que está errado
+
+830
+00:33:39,019 --> 00:33:45,419
+exatamente e testar as outras formas
+
+831
+00:33:42,559 --> 00:33:46,740
+para provar que está errado ou para
+
+832
+00:33:45,419 --> 00:33:48,179
+provar que tá certo encontrar uma
+
+833
+00:33:46,740 --> 00:33:50,399
+solução melhor né
+
+834
+00:33:48,179 --> 00:33:51,659
+de facto isso é interessante implica-se
+
+835
+00:33:50,399 --> 00:33:54,200
+exatamente a mesma lógica portanto na
+
+836
+00:33:51,659 --> 00:33:56,820
+verdade os empreendedores são cientistas
+
+837
+00:33:54,200 --> 00:34:00,179
+tudo de facto vais para o terreno já
+
+838
+00:33:56,820 --> 00:34:01,919
+tiveste com a trabalhar ou melhor já
+
+839
+00:34:00,179 --> 00:34:03,740
+constituíste penso eu não é ou
+
+840
+00:34:01,919 --> 00:34:07,200
+participaste em Três empresas
+
+841
+00:34:03,740 --> 00:34:09,720
+e como é que é isso ser cientista
+
+842
+00:34:07,200 --> 00:34:12,720
+empreendedor nós falamos muitas vezes a
+
+843
+00:34:09,720 --> 00:34:14,639
+Inovação disruptiva Ah e tudo é quase
+
+844
+00:34:12,720 --> 00:34:17,220
+uma manta dentro do empreendedorismo já
+
+845
+00:34:14,639 --> 00:34:18,839
+irrita mas na realidade nós estamos a
+
+846
+00:34:17,220 --> 00:34:21,240
+pegar em coisas que conhecemos e tamos a
+
+847
+00:34:18,839 --> 00:34:22,440
+fazer combinações diferentes como a
+
+848
+00:34:21,240 --> 00:34:24,359
+Apple quando fez de repente a grande
+
+849
+00:34:22,440 --> 00:34:27,480
+revolução é que o iPhone para pessoa ter
+
+850
+00:34:24,359 --> 00:34:30,359
+cânticos redondas mas e para nós
+
+851
+00:34:27,480 --> 00:34:33,119
+realmente explorarmos conhecimento para
+
+852
+00:34:30,359 --> 00:34:35,040
+nós termos uma Bitcoin hoje Alguém tem a
+
+853
+00:34:33,119 --> 00:34:37,379
+fazer muita muita investigação a nível
+
+854
+00:34:35,040 --> 00:34:39,240
+de matemática da computação e para criar
+
+855
+00:34:37,379 --> 00:34:41,159
+este conhecimento tu não pode estar a
+
+856
+00:34:39,240 --> 00:34:44,540
+dizer às pessoas e resolve um problemas
+
+857
+00:34:41,159 --> 00:34:49,440
+tu tens que lhes dar espaço para elas
+
+858
+00:34:44,540 --> 00:34:52,980
+devagar e a ciência tem Como lento e não
+
+859
+00:34:49,440 --> 00:34:55,440
+devemos apressar agora nós como
+
+860
+00:34:52,980 --> 00:34:57,119
+cientistas muitas vezes temos que
+
+861
+00:34:55,440 --> 00:34:58,500
+justificar aquilo que fazemos para pedir
+
+862
+00:34:57,119 --> 00:34:59,960
+dinheiro a ciência custa dinheiro não é
+
+863
+00:34:58,500 --> 00:35:02,820
+tem que se pagar pessoas tem que gastar
+
+864
+00:34:59,960 --> 00:35:05,099
+reagentes ou equipamentos ou por fora e
+
+865
+00:35:02,820 --> 00:35:06,420
+portanto vamos distinguir o que que é
+
+866
+00:35:05,099 --> 00:35:08,880
+Ciência aplicada e sem ser fundamental
+
+867
+00:35:06,420 --> 00:35:10,680
+eu acho que nós não vamos ter grandes
+
+868
+00:35:08,880 --> 00:35:12,240
+revoluções no mundo se não houver muito
+
+869
+00:35:10,680 --> 00:35:16,740
+mais sem ser fundamental muito boa
+
+870
+00:35:12,240 --> 00:35:18,680
+ciência quer com o seu tempo para tese
+
+871
+00:35:16,740 --> 00:35:21,599
+artigos
+
+872
+00:35:18,680 --> 00:35:23,880
+dos Anjos porque são esses tipos de vez
+
+873
+00:35:21,599 --> 00:35:25,520
+em quando mudou o mundo da ciência é
+
+874
+00:35:23,880 --> 00:35:28,140
+fundamental é que é difícil ele obter
+
+875
+00:35:25,520 --> 00:35:29,880
+financiamento para fazer fim e nós temos
+
+876
+00:35:28,140 --> 00:35:32,780
+que a financiar e financiar bem em
+
+877
+00:35:29,880 --> 00:35:35,220
+Portugal temos um problema enorme que
+
+878
+00:35:32,780 --> 00:35:37,859
+é um problema da Europa como um todo que
+
+879
+00:35:35,220 --> 00:35:40,200
+é muito boa em ciência mas como traduz
+
+880
+00:35:37,859 --> 00:35:43,220
+muito mal ou seja nós somos muito maus a
+
+881
+00:35:40,200 --> 00:35:45,240
+criar valor a partir de tecnologia
+
+882
+00:35:43,220 --> 00:35:46,740
+achamos que a culpa é dos cientistas
+
+883
+00:35:45,240 --> 00:35:48,119
+Então vamos a correr agora no
+
+884
+00:35:46,740 --> 00:35:49,859
+financiamos mais
+
+885
+00:35:48,119 --> 00:35:50,880
+fundamental tu achas que isso é um
+
+886
+00:35:49,859 --> 00:35:53,000
+problema de percepção da sociedade
+
+887
+00:35:50,880 --> 00:35:56,720
+porque repara
+
+888
+00:35:53,000 --> 00:35:56,720
+nós somos uma sociedade
+
+889
+00:35:58,380 --> 00:36:02,900
+torturada muito em torno por exemplo da
+
+890
+00:36:01,380 --> 00:36:05,760
+religião já
+
+891
+00:36:02,900 --> 00:36:08,460
+há mais de dois mil anos não é e
+
+892
+00:36:05,760 --> 00:36:11,460
+aceitamos
+
+893
+00:36:08,460 --> 00:36:13,380
+como aceitávamos a vermões que não
+
+894
+00:36:11,460 --> 00:36:17,280
+produziu nada por ela e não é assim como
+
+895
+00:36:13,380 --> 00:36:20,960
+Israel existe também o estudiosos da do
+
+896
+00:36:17,280 --> 00:36:22,700
+do portanto da como é que se chama do
+
+897
+00:36:20,960 --> 00:36:26,480
+livro
+
+898
+00:36:22,700 --> 00:36:28,500
+sagrado deles não fazem mais nada
+
+899
+00:36:26,480 --> 00:36:31,859
+ou seja Nós aceitamos que haja
+
+900
+00:36:28,500 --> 00:36:36,000
+religiosos que são sacerdotes que se
+
+901
+00:36:31,859 --> 00:36:38,099
+dedicam ao eterno de alguma forma mas
+
+902
+00:36:36,000 --> 00:36:41,040
+não aceitamos que haja cientistas que se
+
+903
+00:36:38,099 --> 00:36:43,740
+dedicam a estudar as coisas fundamentais
+
+904
+00:36:41,040 --> 00:36:46,079
+da daquilo que é que é o universo e que
+
+905
+00:36:43,740 --> 00:36:47,720
+são as regras do universo e da e do
+
+906
+00:36:46,079 --> 00:36:51,180
+nosso corpo humano etc
+
+907
+00:36:47,720 --> 00:36:53,880
+é estranho é verdade como sociedade nós
+
+908
+00:36:51,180 --> 00:36:57,000
+não damos valor àqueles que procuram
+
+909
+00:36:53,880 --> 00:36:59,460
+conhecimento e mas como cientista faz um
+
+910
+00:36:57,000 --> 00:37:00,900
+bocadinho de pena que que a nossa
+
+911
+00:36:59,460 --> 00:37:02,820
+sociedade não dê valor a Estas pessoas
+
+912
+00:37:00,900 --> 00:37:04,320
+porque essas pessoas estão a tentar
+
+913
+00:37:02,820 --> 00:37:07,140
+fazer um esforço para mudar o mundo é
+
+914
+00:37:04,320 --> 00:37:09,260
+uma vida extremamente gastando porque eu
+
+915
+00:37:07,140 --> 00:37:12,200
+estar permanente nós próprios
+
+916
+00:37:09,260 --> 00:37:14,700
+permanenterrados
+
+917
+00:37:12,200 --> 00:37:17,579
+e pensar e se isto tiver errado o que é
+
+918
+00:37:14,700 --> 00:37:20,040
+que um dor esquecer e e nesse aspecto eu
+
+919
+00:37:17,579 --> 00:37:22,680
+concordo com uma coisa dessa disse agora
+
+920
+00:37:20,040 --> 00:37:24,599
+há pouco foi que não és Tu disseste que
+
+921
+00:37:22,680 --> 00:37:26,640
+se cientista e sempre andedor não é
+
+922
+00:37:24,599 --> 00:37:27,660
+muito diferente então tal como o
+
+923
+00:37:26,640 --> 00:37:30,960
+trabalho de um cientista que também é
+
+924
+00:37:27,660 --> 00:37:32,420
+altamente experimental né mas os os
+
+925
+00:37:30,960 --> 00:37:36,119
+objetivos
+
+926
+00:37:32,420 --> 00:37:38,700
+a conclusão de atingir um objetivo com o
+
+927
+00:37:36,119 --> 00:37:41,400
+empreendedor se propõe a é um bocadinho
+
+928
+00:37:38,700 --> 00:37:43,740
+diferente da conclusão que um cientista
+
+929
+00:37:41,400 --> 00:37:46,099
+que está assim ciência fundamental se
+
+930
+00:37:43,740 --> 00:37:46,099
+propõe né
+
+931
+00:37:46,220 --> 00:37:51,660
+aquelas equipas que costumavam aqueles
+
+932
+00:37:48,720 --> 00:37:53,280
+sistemas exóticos de defesa da que as
+
+933
+00:37:51,660 --> 00:37:55,380
+bactérias umas bactérias têm peças
+
+934
+00:37:53,280 --> 00:37:57,240
+defender de ataques de elementos
+
+935
+00:37:55,380 --> 00:38:00,900
+aleatórios
+
+936
+00:37:57,240 --> 00:38:03,720
+exatamente hoje em dia toda a engenharia
+
+937
+00:38:00,900 --> 00:38:05,160
+genética nova que é o sistema do Cris
+
+938
+00:38:03,720 --> 00:38:07,880
+caso nine que agora toda a gente fala
+
+939
+00:38:05,160 --> 00:38:09,859
+que são Genética é possível por causa
+
+940
+00:38:07,880 --> 00:38:12,420
+distoper
+
+941
+00:38:09,859 --> 00:38:14,160
+isto acontece porque houve gente a
+
+942
+00:38:12,420 --> 00:38:15,839
+estudar uma coisa porque acharam
+
+943
+00:38:14,160 --> 00:38:18,300
+interessante olha que engraçado estas
+
+944
+00:38:15,839 --> 00:38:20,700
+bactérias fazem deixa-me cá estudar para
+
+945
+00:38:18,300 --> 00:38:21,960
+nada e é isso que a gente tem que
+
+946
+00:38:20,700 --> 00:38:24,119
+compreender quando investimos em
+
+947
+00:38:21,960 --> 00:38:26,040
+fundamental não tamos a investir no
+
+948
+00:38:24,119 --> 00:38:28,380
+inútil estamos é para a cura de coisas
+
+949
+00:38:26,040 --> 00:38:29,820
+verdadeiramente novas e que nós não
+
+950
+00:38:28,380 --> 00:38:32,579
+sabemos que existem nem para que é que
+
+951
+00:38:29,820 --> 00:38:34,740
+serve o Christopher é tal é tal
+
+952
+00:38:32,579 --> 00:38:38,339
+tecnologia que nos permite no nosso
+
+953
+00:38:34,740 --> 00:38:40,560
+livro e editar páginas não é quase a
+
+954
+00:38:38,339 --> 00:38:42,119
+palavra a letra a letra a letra a letra
+
+955
+00:38:40,560 --> 00:38:43,560
+não é tão bom como se diz mas ainda
+
+956
+00:38:42,119 --> 00:38:45,240
+estamos a trabalhar em termos de
+
+957
+00:38:43,560 --> 00:38:48,079
+engenharia Enfim estamos falando em
+
+958
+00:38:45,240 --> 00:38:51,180
+relação ao genética sim sim
+
+959
+00:38:48,079 --> 00:38:53,280
+torna possível é que é uma realidade
+
+960
+00:38:51,180 --> 00:38:55,400
+hoje isto é uma realidade nós razão
+
+961
+00:38:53,280 --> 00:38:58,200
+porque nós estamos a fazer
+
+962
+00:38:55,400 --> 00:39:00,300
+abertas é porque não ética portanto
+
+963
+00:38:58,200 --> 00:39:03,300
+estamos a falar de alterações genéticas
+
+964
+00:39:00,300 --> 00:39:05,520
+que são não só são de processos internos
+
+965
+00:39:03,300 --> 00:39:06,960
+do corpo mas inclusiva visíveis Ou seja
+
+966
+00:39:05,520 --> 00:39:09,720
+eu podia ter sido alterados
+
+967
+00:39:06,960 --> 00:39:11,839
+geneticamente para ter olhos azuis e
+
+968
+00:39:09,720 --> 00:39:14,160
+isso nós sabíamos fazer mas poderia ter
+
+969
+00:39:11,839 --> 00:39:15,900
+poder ser alterados geneticamente para
+
+970
+00:39:14,160 --> 00:39:17,280
+não ter uma doença determinado Há muitas
+
+971
+00:39:15,900 --> 00:39:18,800
+coisas dessas nós já conseguiríamos
+
+972
+00:39:17,280 --> 00:39:20,940
+fazer qual é o problema que estas
+
+973
+00:39:18,800 --> 00:39:22,619
+ferramentas de edição genética não são
+
+974
+00:39:20,940 --> 00:39:25,560
+tão específicas como a gente gostava
+
+975
+00:39:22,619 --> 00:39:27,060
+portanto Há sempre um perigo de e foi
+
+976
+00:39:25,560 --> 00:39:28,980
+Porque nós já tivemos outras formas de
+
+977
+00:39:27,060 --> 00:39:30,900
+fazer edição genética ainda menos
+
+978
+00:39:28,980 --> 00:39:33,260
+específicas nós estamos a falar edição
+
+979
+00:39:30,900 --> 00:39:36,359
+não de um adulto Mas de um embrião
+
+980
+00:39:33,260 --> 00:39:38,280
+portanto nós estamos a falar o editar
+
+981
+00:39:36,359 --> 00:39:40,680
+adultos ainda é um bocado mais complexo
+
+982
+00:39:38,280 --> 00:39:42,420
+não temos a propagação de toda essa
+
+983
+00:39:40,680 --> 00:39:44,640
+alteração pelo corpo todo né Nós temos
+
+984
+00:39:42,420 --> 00:39:46,500
+trilhões de células isto conseguir
+
+985
+00:39:44,640 --> 00:39:48,540
+arranjar uma coisa que vá afetar a luz
+
+986
+00:39:46,500 --> 00:39:50,339
+todas a questão é onde é que nós
+
+987
+00:39:48,540 --> 00:39:51,480
+esperamos é que gostava é que nós é que
+
+988
+00:39:50,339 --> 00:39:53,579
+não vamos parar
+
+989
+00:39:51,480 --> 00:39:56,820
+eu penso que ainda há dias ou algum
+
+990
+00:39:53,579 --> 00:39:58,800
+cientista chinês que pediu para não
+
+991
+00:39:56,820 --> 00:40:00,960
+incomodarem as pessoas que foram alvo de
+
+992
+00:39:58,800 --> 00:40:03,359
+modificações
+
+993
+00:40:00,960 --> 00:40:06,119
+agora a partir do momento que há que se
+
+994
+00:40:03,359 --> 00:40:08,339
+pode dar uma vantagem o fato de haver
+
+995
+00:40:06,119 --> 00:40:11,700
+uma intervenção qualquer genética
+
+996
+00:40:08,339 --> 00:40:16,260
+as pessoas vão procurar isso eu
+
+997
+00:40:11,700 --> 00:40:17,820
+E pior e piormente temos o risco de
+
+998
+00:40:16,260 --> 00:40:21,260
+haver algumas pessoas que vão ter
+
+999
+00:40:17,820 --> 00:40:25,140
+capacidade de pagar isso e outros não
+
+1000
+00:40:21,260 --> 00:40:27,420
+não é isso esse é verdade é verdade
+
+1001
+00:40:25,140 --> 00:40:30,359
+talvez seja o problema a meu ver mais
+
+1002
+00:40:27,420 --> 00:40:32,520
+grave esta discussão para estar está
+
+1003
+00:40:30,359 --> 00:40:37,400
+muito inclinada com religiosas dignidade
+
+1004
+00:40:32,520 --> 00:40:40,700
+e coisas para mim não me afetam tanto
+
+1005
+00:40:37,400 --> 00:40:43,160
+as coisas eu não posso fazer caretas
+
+1006
+00:40:40,700 --> 00:40:46,260
+eu estava a revirar os olhos
+
+1007
+00:40:43,160 --> 00:40:49,079
+mas é esta questão das assimetrias
+
+1008
+00:40:46,260 --> 00:40:50,460
+sociais que vamos criar o fosso entre os
+
+1009
+00:40:49,079 --> 00:40:52,260
+próprios e os ricos os pobres têm
+
+1010
+00:40:50,460 --> 00:40:53,460
+doenças os povos não são tão
+
+1011
+00:40:52,260 --> 00:40:55,200
+inteligentes os ricos são mais
+
+1012
+00:40:53,460 --> 00:40:57,060
+inteligentes são mais fortes são mais
+
+1013
+00:40:55,200 --> 00:40:58,980
+altos são mais bonitos são mais todos
+
+1014
+00:40:57,060 --> 00:41:00,839
+vivem mais tempo e vamos criando
+
+1015
+00:40:58,980 --> 00:41:03,839
+simetrias cada vez maiores na nossa
+
+1016
+00:41:00,839 --> 00:41:05,700
+sociedade ora E aí que eu diria que o
+
+1017
+00:41:03,839 --> 00:41:07,740
+problema mais do que é tipo porque muita
+
+1018
+00:41:05,700 --> 00:41:10,200
+da riqueza é para a história do fenômeno
+
+1019
+00:41:07,740 --> 00:41:13,140
+emergente muitas riquezas na nossa
+
+1020
+00:41:10,200 --> 00:41:17,579
+diversidade e que nós dizemos vamos
+
+1021
+00:41:13,140 --> 00:41:21,119
+deixar que 90 80 90 95% da humanidade
+
+1022
+00:41:17,579 --> 00:41:23,400
+passa a contribuir a para o que quer que
+
+1023
+00:41:21,119 --> 00:41:26,160
+seja da Aventura humana coletiva porque
+
+1024
+00:41:23,400 --> 00:41:28,560
+cinco a 10% controlam tudo isso são
+
+1025
+00:41:26,160 --> 00:41:29,880
+estes têm acesso privilegiada tudo e
+
+1026
+00:41:28,560 --> 00:41:31,560
+mais alguma coisa nós efectivamente
+
+1027
+00:41:29,880 --> 00:41:34,260
+estamos a pagar grande parte da
+
+1028
+00:41:31,560 --> 00:41:35,339
+humanidade e vamos perder muito e o
+
+1029
+00:41:34,260 --> 00:41:36,900
+grande problema que nós não sabemos o
+
+1030
+00:41:35,339 --> 00:41:38,579
+que se calhar o medo de qualquer
+
+1031
+00:41:36,900 --> 00:41:40,740
+Fantástico que nem aqui é uma medida
+
+1032
+00:41:38,579 --> 00:41:44,060
+qualquer Mania vai mudar o mundo a
+
+1033
+00:41:40,740 --> 00:41:46,260
+seguir E se a gente deixa isto acontecer
+
+1034
+00:41:44,060 --> 00:41:47,400
+nunca vamos ver estas mudanças
+
+1035
+00:41:46,260 --> 00:41:49,320
+fantásticas que poderiam acontecer
+
+1036
+00:41:47,400 --> 00:41:51,780
+portanto Isto é coisa que mais me
+
+1037
+00:41:49,320 --> 00:41:54,660
+preocupa mas nós vivemos num mundo
+
+1038
+00:41:51,780 --> 00:41:56,700
+extremamente assimétrico e alguns
+
+1039
+00:41:54,660 --> 00:41:58,980
+entristece Ou pelo menos entre a todos
+
+1040
+00:41:56,700 --> 00:42:01,140
+mas repara as consequências disso a
+
+1041
+00:41:58,980 --> 00:42:02,940
+questão do determinismo genético quando
+
+1042
+00:42:01,140 --> 00:42:06,359
+tu começars a fazer pessoas para serem
+
+1043
+00:42:02,940 --> 00:42:08,060
+saudados já são Engenheiros para serem
+
+1044
+00:42:06,359 --> 00:42:11,640
+fortes rápidas
+
+1045
+00:42:08,060 --> 00:42:13,680
+para não serem emocionais
+
+1046
+00:42:11,640 --> 00:42:15,330
+E esta ideia do determinismo genético
+
+1047
+00:42:13,680 --> 00:42:18,140
+que é assustador
+
+1048
+00:42:15,330 --> 00:42:21,060
+[Música]
+
+1049
+00:42:18,140 --> 00:42:23,460
+é a única forma de ultrapassar isso é
+
+1050
+00:42:21,060 --> 00:42:26,220
+discutir o assunto
+
+1051
+00:42:23,460 --> 00:42:28,380
+e e fazer com que determinados
+
+1052
+00:42:26,220 --> 00:42:30,240
+ferramentas de manipulação genética seja
+
+1053
+00:42:28,380 --> 00:42:32,760
+exato
+
+1054
+00:42:30,240 --> 00:42:34,440
+definindo regras o que é que pode ser
+
+1055
+00:42:32,760 --> 00:42:36,359
+feito o que é que não pode ser os dados
+
+1056
+00:42:34,440 --> 00:42:37,859
+os superstardos reguladores sem sombra
+
+1057
+00:42:36,359 --> 00:42:41,040
+de dúvida mas nós não estamos a fazer
+
+1058
+00:42:37,859 --> 00:42:43,380
+isso porque deixamos que a discussão
+
+1059
+00:42:41,040 --> 00:42:44,940
+seja inclinada e Aqui é onde eu acho que
+
+1060
+00:42:43,380 --> 00:42:47,880
+o papel das religiões não tem sido muito
+
+1061
+00:42:44,940 --> 00:42:50,940
+construtivo porque com estas intangíveis
+
+1062
+00:42:47,880 --> 00:42:53,040
+da da Essência humana da alma seja o que
+
+1063
+00:42:50,940 --> 00:42:54,300
+for E acabamos por não discutir coisas
+
+1064
+00:42:53,040 --> 00:42:56,220
+objetivas que é como é que nós
+
+1065
+00:42:54,300 --> 00:42:58,859
+garantimos acesso e protegemos os mais
+
+1066
+00:42:56,220 --> 00:43:01,140
+falhas isso me preocupa muito que acho
+
+1067
+00:42:58,859 --> 00:43:03,500
+que deviam fazer mais por isso porque é
+
+1068
+00:43:01,140 --> 00:43:06,839
+verdade o mundo é muito assimétrico mas
+
+1069
+00:43:03,500 --> 00:43:08,000
+sempre que usaste poder com base em
+
+1070
+00:43:06,839 --> 00:43:11,520
+técnicas
+
+1071
+00:43:08,000 --> 00:43:14,040
+a tornar o mundo ainda mais simétricas
+
+1072
+00:43:11,520 --> 00:43:16,020
+pessoas com mais que tenham poder para
+
+1073
+00:43:14,040 --> 00:43:18,060
+limitar a disseminação dessa tecnologia
+
+1074
+00:43:16,020 --> 00:43:20,400
+para que toda a humanidade tenha acesso
+
+1075
+00:43:18,060 --> 00:43:21,960
+vão querer guardar aquilo para ele para
+
+1076
+00:43:20,400 --> 00:43:24,300
+eles fazerem os seus filhos superem
+
+1077
+00:43:21,960 --> 00:43:27,060
+inteligentes não é enquanto que o resto
+
+1078
+00:43:24,300 --> 00:43:28,560
+da humanidade não é os estados vão todos
+
+1079
+00:43:27,060 --> 00:43:30,660
+dizer não aqui em Portugal não se pode
+
+1080
+00:43:28,560 --> 00:43:32,400
+fazer isso não se pode fazer de uma
+
+1081
+00:43:30,660 --> 00:43:34,140
+forma para fazer a inquinar a discussão
+
+1082
+00:43:32,400 --> 00:43:36,720
+precisamente com questões religiosas e
+
+1083
+00:43:34,140 --> 00:43:38,400
+vão para um sítio qualquer que é temos
+
+1084
+00:43:36,720 --> 00:43:41,099
+por exemplo os países fiscais há de
+
+1085
+00:43:38,400 --> 00:43:43,740
+haver países genéticos não é onde tu
+
+1086
+00:43:41,099 --> 00:43:45,240
+podes ir lá ter um filho e basicamente a
+
+1087
+00:43:43,740 --> 00:43:46,920
+escolher o que tu quer programar tudo né
+
+1088
+00:43:45,240 --> 00:43:49,980
+aí as pessoas que têm essa capacidade
+
+1089
+00:43:46,920 --> 00:43:51,780
+vão lá vamos ter ainda mais assimetria e
+
+1090
+00:43:49,980 --> 00:43:54,319
+o pessoalmente e o altero tudo o que
+
+1091
+00:43:51,780 --> 00:43:57,540
+puder eu acho que o ser humano
+
+1092
+00:43:54,319 --> 00:44:00,780
+pois a questão é essa né pronto eu
+
+1093
+00:43:57,540 --> 00:44:01,800
+estava a dizer eu nem sei portanto no
+
+1094
+00:44:00,780 --> 00:44:04,020
+fundo tal como nós podemos fazer
+
+1095
+00:44:01,800 --> 00:44:05,819
+tatuagens ou furar as orelhas ao nariz
+
+1096
+00:44:04,020 --> 00:44:08,819
+ou seja o que for a tatuagem inteligente
+
+1097
+00:44:05,819 --> 00:44:09,960
+né Nós vamos editar os nossos nomes e
+
+1098
+00:44:08,819 --> 00:44:11,540
+dizer assim não eu agora quero ter
+
+1099
+00:44:09,960 --> 00:44:13,859
+orelhas dela
+
+1100
+00:44:11,540 --> 00:44:16,500
+quem é o movimento de pessoas que não
+
+1101
+00:44:13,859 --> 00:44:18,300
+cientistas tipicamente que tentam fazer
+
+1102
+00:44:16,500 --> 00:44:19,920
+modificações no seu corpo quanto é que
+
+1103
+00:44:18,300 --> 00:44:22,319
+no dia que existe para tentar ganhar lá
+
+1104
+00:44:19,920 --> 00:44:26,460
+para as funções por exemplo tipo põe um
+
+1105
+00:44:22,319 --> 00:44:30,119
+sensor um pequeno implanta um circuito
+
+1106
+00:44:26,460 --> 00:44:32,160
+eletrônico no dedo para abrir o carro
+
+1107
+00:44:30,119 --> 00:44:34,619
+abre a porta e já não tem que usar chave
+
+1108
+00:44:32,160 --> 00:44:36,420
+ou tipo agora não se assusta que injetam
+
+1109
+00:44:34,619 --> 00:44:38,660
+compostos químicos nos olhos para
+
+1110
+00:44:36,420 --> 00:44:41,520
+conseguirem ver à noite porque conseguem
+
+1111
+00:44:38,660 --> 00:44:43,740
+a visão noturna assim e que isto é uma
+
+1112
+00:44:41,520 --> 00:44:45,780
+realidade o mundo vai hack depois vocês
+
+1113
+00:44:43,740 --> 00:44:47,819
+ponham-se a ver isso no Google que é
+
+1114
+00:44:45,780 --> 00:44:49,980
+fantástico o mundo vai hacker é muito
+
+1115
+00:44:47,819 --> 00:44:52,380
+rico é muita gente a tentar fazer
+
+1116
+00:44:49,980 --> 00:44:55,339
+experiências em casa mas o biorecking
+
+1117
+00:44:52,380 --> 00:44:58,020
+então é diferente do Dino hacker
+
+1118
+00:44:55,339 --> 00:45:01,260
+nos nome em si é que te permite ter
+
+1119
+00:44:58,020 --> 00:45:03,920
+orelhas delfo desde que tu cresça que as
+
+1120
+00:45:01,260 --> 00:45:03,920
+orelhas naturalmente
+
+1121
+00:45:04,280 --> 00:45:10,319
+mas por exemplo corrigir uma doença Hoje
+
+1122
+00:45:07,079 --> 00:45:13,099
+seria muito fácil doenças médicas seriam
+
+1123
+00:45:10,319 --> 00:45:15,300
+muito fácil fazê-lo a questão é que há
+
+1124
+00:45:13,099 --> 00:45:19,819
+incertezas Será que não estamos a criar
+
+1125
+00:45:15,300 --> 00:45:22,319
+outras coisas mas isso neste momento
+
+1126
+00:45:19,819 --> 00:45:24,619
+tecnologicamente é uma realidade
+
+1127
+00:45:22,319 --> 00:45:26,819
+olha vamos aqui então a nossa frigideira
+
+1128
+00:45:24,619 --> 00:45:27,960
+nós temos aqui uma frigideira para ti eu
+
+1129
+00:45:26,819 --> 00:45:31,819
+vou abrir e tu vais escolher um
+
+1130
+00:45:27,960 --> 00:45:31,819
+ingrediente vamos a isso
+
+1131
+00:45:34,520 --> 00:45:38,060
+batatas fritas
+
+1132
+00:45:43,760 --> 00:45:48,319
+Quando é que o cancro vai deixar de ser
+
+1133
+00:45:46,020 --> 00:45:48,319
+um negócio
+
+1134
+00:45:51,859 --> 00:45:58,040
+nunca vai deixar de ver cancro no
+
+1135
+00:45:55,079 --> 00:46:00,300
+sentido em que é um processo que é comum
+
+1136
+00:45:58,040 --> 00:46:02,640
+processos ou seja nós temos uma fração
+
+1137
+00:46:00,300 --> 00:46:04,560
+muito pequena de cancros tem a ver com
+
+1138
+00:46:02,640 --> 00:46:06,300
+preço de Exposição genética e
+
+1139
+00:46:04,560 --> 00:46:08,880
+internamente fatores ambientais mas a
+
+1140
+00:46:06,300 --> 00:46:10,760
+maioria dos cancros acontecem por uma
+
+1141
+00:46:08,880 --> 00:46:13,859
+acumulação de processos ao longo de vida
+
+1142
+00:46:10,760 --> 00:46:16,560
+portanto se uma pessoa que trabalha com
+
+1143
+00:46:13,859 --> 00:46:18,480
+tintas muito próximo é muito provável é
+
+1144
+00:46:16,560 --> 00:46:21,440
+muito mais provável ter quem guarda
+
+1145
+00:46:18,480 --> 00:46:24,480
+bexiga um cabeleireiro por exemplo
+
+1146
+00:46:21,440 --> 00:46:27,780
+porque foi exposta compostos químicos
+
+1147
+00:46:24,480 --> 00:46:30,599
+vocam uma certa maneira portanto é
+
+1148
+00:46:27,780 --> 00:46:33,119
+difícil enquanto pintares cabelos ou
+
+1149
+00:46:30,599 --> 00:46:36,000
+enquanto tiveres pintores paredes é
+
+1150
+00:46:33,119 --> 00:46:38,460
+muito difícil Estás a dizer vai acabar o
+
+1151
+00:46:36,000 --> 00:46:40,500
+cancro é muito difícil nós dizermos vai
+
+1152
+00:46:38,460 --> 00:46:42,119
+deixar de haver cancro o que vai
+
+1153
+00:46:40,500 --> 00:46:44,280
+acontecer é que nós vamos tentar muito
+
+1154
+00:46:42,119 --> 00:46:47,040
+mais precocemente vamos criar um
+
+1155
+00:46:44,280 --> 00:46:48,780
+mecanismos ou evitar por exemplo nos
+
+1156
+00:46:47,040 --> 00:46:51,480
+falamos na tecnologia se eu tiver
+
+1157
+00:46:48,780 --> 00:46:53,819
+conseguir criar pequenininhas que andam
+
+1158
+00:46:51,480 --> 00:46:55,099
+pelo meu organismo suplementar o meu
+
+1159
+00:46:53,819 --> 00:46:58,859
+sistema imunitário
+
+1160
+00:46:55,099 --> 00:47:00,780
+para fazer vigilância e ver assim que se
+
+1161
+00:46:58,859 --> 00:47:02,240
+aparecem tumores e até calos mais cedo e
+
+1162
+00:47:00,780 --> 00:47:05,940
+por aí fora
+
+1163
+00:47:02,240 --> 00:47:07,200
+eu Provavelmente vou reduzir o número de
+
+1164
+00:47:05,940 --> 00:47:09,480
+pessoas que morrem de cancro consigo
+
+1165
+00:47:07,200 --> 00:47:10,740
+matar os cães na origem Olha isso
+
+1166
+00:47:09,480 --> 00:47:13,560
+continua a ser um negócio que alguém tem
+
+1167
+00:47:10,740 --> 00:47:15,300
+que injetar aquilo portanto eu acho é
+
+1168
+00:47:13,560 --> 00:47:18,000
+que os negócios vão mudar e cada vez
+
+1169
+00:47:15,300 --> 00:47:20,520
+mais os negócios vão mudar para
+
+1170
+00:47:18,000 --> 00:47:21,440
+nós hoje o grande negócio é continuar a
+
+1171
+00:47:20,520 --> 00:47:24,300
+cena do treinamento
+
+1172
+00:47:21,440 --> 00:47:26,640
+minha empresa a gente decidiu focar-se à
+
+1173
+00:47:24,300 --> 00:47:28,619
+intervenções curativas são cirúrgicas
+
+1174
+00:47:26,640 --> 00:47:30,540
+portanto não vamos para a forma mas não
+
+1175
+00:47:28,619 --> 00:47:32,119
+vamos para as formas mas falamos o
+
+1176
+00:47:30,540 --> 00:47:34,619
+grande dinheiro está
+
+1177
+00:47:32,119 --> 00:47:37,319
+exatamente o tema que nós vamos abordar
+
+1178
+00:47:34,619 --> 00:47:39,359
+agora na nossa ex tentamos começar no
+
+1179
+00:47:37,319 --> 00:47:41,280
+YouTube vamos terminar aqui pessoal
+
+1180
+00:47:39,359 --> 00:47:43,819
+obrigado estarem desse lado já sabe nós
+
+1181
+00:47:41,280 --> 00:47:43,819
+estamos de volta
+
+1182
+00:47:45,260 --> 00:47:48,800
+obrigado obrigado
+
+1183
+00:47:52,740 --> 00:47:56,880
+bom então voltando agora aqui na nossa
+
+1184
+00:47:54,540 --> 00:47:58,740
+extensão adversion já estávamos a ficar
+
+1185
+00:47:56,880 --> 00:48:00,599
+sem tempo ali no canal que e
+
+1186
+00:47:58,740 --> 00:48:02,220
+precisávamos passar aqui para português
+
+1187
+00:48:00,599 --> 00:48:05,339
+começar a dizer asneiras e esta é fazem
+
+1188
+00:48:02,220 --> 00:48:07,260
+que nós já podemos dizer porque já não
+
+1189
+00:48:05,339 --> 00:48:10,020
+estamos na televisão e tu ias começar a
+
+1190
+00:48:07,260 --> 00:48:11,760
+falar da Indústria Farmacêutica que é
+
+1191
+00:48:10,020 --> 00:48:13,980
+que era uma pergunta que eu tinha aqui
+
+1192
+00:48:11,760 --> 00:48:16,040
+na calha para ti que é em termos de
+
+1193
+00:48:13,980 --> 00:48:18,720
+incentivos de negócios
+
+1194
+00:48:16,040 --> 00:48:20,839
+qualquer empresa que queira curar uma
+
+1195
+00:48:18,720 --> 00:48:20,839
+doença
+
+1196
+00:48:23,180 --> 00:48:29,940
+exatamente ou seja em termos de negócio
+
+1197
+00:48:26,540 --> 00:48:32,280
+nunca faz sentido tu curar uma doença o
+
+1198
+00:48:29,940 --> 00:48:35,460
+que tu queres é criar uma dependência
+
+1199
+00:48:32,280 --> 00:48:36,780
+para que a pessoa não morra mas que não
+
+1200
+00:48:35,460 --> 00:48:39,540
+deixe de precisar dos teus produtos ou
+
+1201
+00:48:36,780 --> 00:48:41,640
+seja se alguém tem uma doença e eu sou
+
+1202
+00:48:39,540 --> 00:48:44,160
+uma empresa que queria uma cura ela já
+
+1203
+00:48:41,640 --> 00:48:46,440
+não é meu cliente eu curei
+
+1204
+00:48:44,160 --> 00:48:48,960
+mas se ele tiver uma doença que tá vai
+
+1205
+00:48:46,440 --> 00:48:51,780
+morrer mas eu crio algo que faz com que
+
+1206
+00:48:48,960 --> 00:48:54,119
+ele não morra durante mais um mês mas
+
+1207
+00:48:51,780 --> 00:48:55,319
+não mas só mais um mês e depois no
+
+1208
+00:48:54,119 --> 00:48:56,819
+próximo mês eu tenho que vir novamente
+
+1209
+00:48:55,319 --> 00:48:58,740
+comprar o meu produto para durar mais um
+
+1210
+00:48:56,819 --> 00:49:00,980
+mês e todos os meses ele quer continuar
+
+1211
+00:48:58,740 --> 00:49:04,440
+a viver vai ter continuado
+
+1212
+00:49:00,980 --> 00:49:05,900
+uma doença incurável uma doença os
+
+1213
+00:49:04,440 --> 00:49:08,819
+incentivos da Indústria Farmacêutica
+
+1214
+00:49:05,900 --> 00:49:10,020
+ligado ao business não estão virados
+
+1215
+00:49:08,819 --> 00:49:11,220
+para aqui se não é um problema
+
+1216
+00:49:10,020 --> 00:49:14,280
+gravíssima Então vamos falar de
+
+1217
+00:49:11,220 --> 00:49:16,260
+incentivos ora há sistemas de saúde e
+
+1218
+00:49:14,280 --> 00:49:19,260
+seguradoras que têm que pagar tudo isto
+
+1219
+00:49:16,260 --> 00:49:21,359
+o grande incentivo que eles têm é que as
+
+1220
+00:49:19,260 --> 00:49:22,940
+pessoas morram porque uma pessoa morta é
+
+1221
+00:49:21,359 --> 00:49:24,960
+bastante mais barata que uma pessoa viva
+
+1222
+00:49:22,940 --> 00:49:27,060
+a partir do momento em que está doente
+
+1223
+00:49:24,960 --> 00:49:29,460
+nós queremos levar a Teoria da
+
+1224
+00:49:27,060 --> 00:49:31,140
+Conspiração aí qualquer pessoa com
+
+1225
+00:49:29,460 --> 00:49:34,160
+cancro a melhor coisa que pode acontecer
+
+1226
+00:49:31,140 --> 00:49:34,160
+para a segurança
+
+1227
+00:49:34,319 --> 00:49:38,480
+então não faz tudo aquelas pessoas
+
+1228
+00:49:41,119 --> 00:49:46,280
+com uma doença crônica seja ela qual for
+
+1229
+00:49:44,040 --> 00:49:48,900
+é sempre a mais cara do que uma pessoa
+
+1230
+00:49:46,280 --> 00:49:50,160
+saudável uma pessoa saudável paga sem
+
+1231
+00:49:48,900 --> 00:49:52,920
+precisar de nada uma pessoa doente
+
+1232
+00:49:50,160 --> 00:49:54,900
+precisa pelo sistema de saúde e para os
+
+1233
+00:49:52,920 --> 00:49:57,119
+seguradores nós temos que falar é que
+
+1234
+00:49:54,900 --> 00:50:00,359
+acima do das farmacêuticas que tu tens
+
+1235
+00:49:57,119 --> 00:50:01,619
+os sistemas que pagam a saúde Ok e a
+
+1236
+00:50:00,359 --> 00:50:04,500
+gente tem sempre olhar para o pagador é
+
+1237
+00:50:01,619 --> 00:50:06,180
+a saúde é um é um grande negócio e que
+
+1238
+00:50:04,500 --> 00:50:08,900
+envolve muita gente e ocasionalmente
+
+1239
+00:50:06,180 --> 00:50:12,260
+também o doente mas é um grande negócio
+
+1240
+00:50:08,900 --> 00:50:15,680
+ocasionalmente também os interesses são
+
+1241
+00:50:12,260 --> 00:50:15,680
+eu tenho aprendido
+
+1242
+00:50:17,660 --> 00:50:23,819
+nessas teorias da conspiração porque não
+
+1243
+00:50:19,859 --> 00:50:26,220
+não fazem sentido Agora Numa perspectiva
+
+1244
+00:50:23,819 --> 00:50:28,040
+de um sistema de saúde seja ele privado
+
+1245
+00:50:26,220 --> 00:50:30,839
+ao público que tem que pagar
+
+1246
+00:50:28,040 --> 00:50:33,319
+uma outra é uma pessoa
+
+1247
+00:50:30,839 --> 00:50:37,140
+viva contribui para a sociedade
+
+1248
+00:50:33,319 --> 00:50:39,599
+e contribuir e temos económicos quando
+
+1249
+00:50:37,140 --> 00:50:42,900
+ficam isto quando está ativo quando está
+
+1250
+00:50:39,599 --> 00:50:43,819
+ativo e depois há aqui uma outra coisa
+
+1251
+00:50:42,900 --> 00:50:45,680
+que
+
+1252
+00:50:43,819 --> 00:50:49,440
+esses sistemas
+
+1253
+00:50:45,680 --> 00:50:54,319
+pagar saúde respondem perante acionistas
+
+1254
+00:50:49,440 --> 00:50:54,319
+sociedades públicas diretamente
+
+1255
+00:50:54,500 --> 00:50:57,920
+a opinião pública
+
+1256
+00:50:58,500 --> 00:51:01,980
+isto é uma coisa pronto eu quis salvar
+
+1257
+00:51:00,480 --> 00:51:03,559
+isto e portanto as seguradoras não
+
+1258
+00:51:01,980 --> 00:51:05,880
+tinham hipótese nenhuma porque
+
+1259
+00:51:03,559 --> 00:51:08,460
+na teoria de conspiração matava essas
+
+1260
+00:51:05,880 --> 00:51:10,140
+pessoas e acabava agora vamos olhar para
+
+1261
+00:51:08,460 --> 00:51:14,280
+as farmacêuticas logo toda e qualquer
+
+1262
+00:51:10,140 --> 00:51:17,540
+negócio de máquinas de raio x indústria
+
+1263
+00:51:14,280 --> 00:51:19,619
+diagnóstico no trabalho
+
+1264
+00:51:17,540 --> 00:51:21,720
+não podemos esquecer que estas
+
+1265
+00:51:19,619 --> 00:51:22,980
+indústrias são feitas por pessoas e a
+
+1266
+00:51:21,720 --> 00:51:24,480
+maior parte destas pessoas eu não vou
+
+1267
+00:51:22,980 --> 00:51:25,800
+falar dos gestores que as pessoas estão
+
+1268
+00:51:24,480 --> 00:51:27,540
+maus ou historiadores de Recursos
+
+1269
+00:51:25,800 --> 00:51:30,660
+Humanos Mas tu tens uma comunidade
+
+1270
+00:51:27,540 --> 00:51:34,680
+científica alargada que mesmo dentro das
+
+1271
+00:51:30,660 --> 00:51:37,200
+empresas trabalham em rede e achar que
+
+1272
+00:51:34,680 --> 00:51:39,599
+haveria um conjunto de seres humanos que
+
+1273
+00:51:37,200 --> 00:51:42,059
+era possível convencer a dizer Vocês
+
+1274
+00:51:39,599 --> 00:51:44,760
+podiam curar o cancro mas não vão fazer
+
+1275
+00:51:42,059 --> 00:51:48,440
+que é para nós sermos dinheiro
+
+1276
+00:51:44,760 --> 00:51:48,440
+e que isso é tão implausível
+
+1277
+00:51:50,059 --> 00:51:55,760
+funciona é mesmo implausível agora pode
+
+1278
+00:51:53,520 --> 00:51:58,859
+os direcionar as investigações
+
+1279
+00:51:55,760 --> 00:52:01,380
+financiar projetos nos projetos e não
+
+1280
+00:51:58,859 --> 00:52:02,760
+financiados Mas a questão é que a
+
+1281
+00:52:01,380 --> 00:52:04,619
+ciência não é uma coisa que só chega lá
+
+1282
+00:52:02,760 --> 00:52:05,940
+uma vez que os outros caminhos estão a
+
+1283
+00:52:04,619 --> 00:52:08,160
+ouvir são repetidos múltiplas vezes
+
+1284
+00:52:05,940 --> 00:52:10,140
+gasta as coisas mais irritantes que eu
+
+1285
+00:52:08,160 --> 00:52:12,540
+tive um amigo meu em tempos publicou
+
+1286
+00:52:10,140 --> 00:52:13,500
+dois que trabalham juntos publicaram o
+
+1287
+00:52:12,540 --> 00:52:15,780
+artigo igual a um que eu estava a
+
+1288
+00:52:13,500 --> 00:52:16,920
+escrever a mesma irritante eu não sabia
+
+1289
+00:52:15,780 --> 00:52:18,780
+que eles estavam a trabalhar naquilo
+
+1290
+00:52:16,920 --> 00:52:20,839
+Eles não sabiam que eu tava mas Chegamos
+
+1291
+00:52:18,780 --> 00:52:23,339
+Ao mesmo sítio ao mesmo tempo portanto
+
+1292
+00:52:20,839 --> 00:52:24,839
+nessa teoria de conspiração nós tínhamos
+
+1293
+00:52:23,339 --> 00:52:28,260
+que pensar que havia uma empresa que
+
+1294
+00:52:24,839 --> 00:52:30,780
+fazia investigação que era tão pouco
+
+1295
+00:52:28,260 --> 00:52:33,800
+óbvia que nunca ninguém conseguia chegar
+
+1296
+00:52:30,780 --> 00:52:36,260
+lá e isso não funciona assim
+
+1297
+00:52:33,800 --> 00:52:39,900
+até sempre o passo natural
+
+1298
+00:52:36,260 --> 00:52:42,960
+e as empresas tipicamente não há grande
+
+1299
+00:52:39,900 --> 00:52:44,700
+criatividade aqui força bruta à procura
+
+1300
+00:52:42,960 --> 00:52:46,619
+de coisas
+
+1301
+00:52:44,700 --> 00:52:48,540
+para um exemplo só concreto só para
+
+1302
+00:52:46,619 --> 00:52:50,280
+perceber o que tu tás a dizer é uma
+
+1303
+00:52:48,540 --> 00:52:51,960
+doença mais simples Portanto o herpes né
+
+1304
+00:52:50,280 --> 00:52:53,040
+que é uma doença recorrente que as
+
+1305
+00:52:51,960 --> 00:52:56,040
+pessoas que têm herpes normalmente
+
+1306
+00:52:53,040 --> 00:52:57,900
+aquilo tá sempre a voltar eh existem
+
+1307
+00:52:56,040 --> 00:53:00,960
+alguns medicamentos que me digam aquilo
+
+1308
+00:52:57,900 --> 00:53:03,300
+mas não existe uma cura o que tu tás a
+
+1309
+00:53:00,960 --> 00:53:04,859
+dizer é que no fundo que se alguma
+
+1310
+00:53:03,300 --> 00:53:06,059
+empresa já tivesse descoberta cura e não
+
+1311
+00:53:04,859 --> 00:53:07,460
+tivesse colocado a cura no mercado
+
+1312
+00:53:06,059 --> 00:53:09,680
+porque quero continuar a vender
+
+1313
+00:53:07,460 --> 00:53:12,240
+documentos medicamentos recorrentemente
+
+1314
+00:53:09,680 --> 00:53:14,040
+alguma outra empresa ou algum outro
+
+1315
+00:53:12,240 --> 00:53:16,260
+grupo de pessoas já teria descoberto
+
+1316
+00:53:14,040 --> 00:53:18,180
+essa cura e teriam eles próprios criados
+
+1317
+00:53:16,260 --> 00:53:20,579
+uma empresa para apanhar o mercado com
+
+1318
+00:53:18,180 --> 00:53:22,200
+esse produto Claro e obviamente o preço
+
+1319
+00:53:20,579 --> 00:53:23,460
+seria diferente se calhar tou vendo se
+
+1320
+00:53:22,200 --> 00:53:25,980
+calhar compra em mim eu não posso falar
+
+1321
+00:53:23,460 --> 00:53:28,559
+em Marcas para o herpes ou cada creme
+
+1322
+00:53:25,980 --> 00:53:31,020
+cada batom por sentimos ou poucos euros
+
+1323
+00:53:28,559 --> 00:53:33,180
+e eu ia te vender a tua cura para o
+
+1324
+00:53:31,020 --> 00:53:35,760
+Arthur por 1000 200.000 €
+
+1325
+00:53:33,180 --> 00:53:37,099
+, defendia tudo uma vez mas também dava
+
+1326
+00:53:35,760 --> 00:53:41,819
+os momentos de trabalho
+
+1327
+00:53:37,099 --> 00:53:43,559
+mais pequena ok parece uma parece um bom
+
+1328
+00:53:41,819 --> 00:53:45,960
+uma boa destruição da teoria de
+
+1329
+00:53:43,559 --> 00:53:48,440
+conspiração mas nós temos muito é
+
+1330
+00:53:45,960 --> 00:53:48,440
+verdade que
+
+1331
+00:53:48,720 --> 00:53:53,700
+sobretudo a indústrias que tem que fazer
+
+1332
+00:53:51,180 --> 00:53:55,619
+um grande investimento para conseguir
+
+1333
+00:53:53,700 --> 00:53:58,319
+levar um produto para o mercado e quem
+
+1334
+00:53:55,619 --> 00:54:00,119
+diz isso diz qualquer outra área mas a
+
+1335
+00:53:58,319 --> 00:54:03,300
+Indústria Farmacêutica é isto tens taxas
+
+1336
+00:54:00,119 --> 00:54:05,819
+de mortalidade nos produtos enormes pelo
+
+1337
+00:54:03,300 --> 00:54:09,059
+que tu tá quando pagas aquilo comprimido
+
+1338
+00:54:05,819 --> 00:54:12,660
+faz tomar tu estás a pagar os 20 ou 30
+
+1339
+00:54:09,059 --> 00:54:13,619
+ou 40 que tiveram que gastaram milhões e
+
+1340
+00:54:12,660 --> 00:54:16,740
+milhões e milhões de euros e que não
+
+1341
+00:54:13,619 --> 00:54:18,540
+funcionaram e este equilíbrio e
+
+1342
+00:54:16,740 --> 00:54:21,960
+obviamente para o consumidor eu também
+
+1343
+00:54:18,540 --> 00:54:24,780
+fui ali imenso com isso mas para um
+
+1344
+00:54:21,960 --> 00:54:26,040
+consumidor Isto é muito difícil de ver e
+
+1345
+00:54:24,780 --> 00:54:28,079
+obviamente há um equilíbrio muito grande
+
+1346
+00:54:26,040 --> 00:54:30,240
+onde tu diz assim e só me custa três
+
+1347
+00:54:28,079 --> 00:54:31,859
+centímetros a vender Eu agora vou aqui
+
+1348
+00:54:30,240 --> 00:54:34,619
+ao comprimido eu vou pôr uma margem
+
+1349
+00:54:31,859 --> 00:54:38,460
+grande vou-te vender por um euro brutal
+
+1350
+00:54:34,619 --> 00:54:39,960
+mas para e esta margem tem que ser meu
+
+1351
+00:54:38,460 --> 00:54:42,300
+lucro tem que pagar a máquina que eu
+
+1352
+00:54:39,960 --> 00:54:44,400
+tenho presente e ainda tem que pagar
+
+1353
+00:54:42,300 --> 00:54:46,800
+tudo o resto e depois no lucro só às
+
+1354
+00:54:44,400 --> 00:54:48,859
+vezes exagera um bocado e portanto quis
+
+1355
+00:54:46,800 --> 00:54:51,000
+dizer era um bocado Pois é possível
+
+1356
+00:54:48,859 --> 00:54:53,160
+negociar e os estados fazem isso muitas
+
+1357
+00:54:51,000 --> 00:54:54,780
+vezes negociar com as farmacêuticas As
+
+1358
+00:54:53,160 --> 00:54:57,300
+Margens que eles aceitam ou não que elas
+
+1359
+00:54:54,780 --> 00:54:59,400
+tenham em cada produto mas que fique bem
+
+1360
+00:54:57,300 --> 00:55:01,380
+claro não faz sentido nenhum estar a
+
+1361
+00:54:59,400 --> 00:55:02,940
+pensar que eles são os maus que estão
+
+1362
+00:55:01,380 --> 00:55:04,800
+ali a tentar manter as pessoas todas
+
+1363
+00:55:02,940 --> 00:55:10,579
+doentes isso não faz mesmo sentido
+
+1364
+00:55:04,800 --> 00:55:10,579
+nenhum e ao pensar que importa pensar
+
+1365
+00:55:14,300 --> 00:55:19,079
+primeira empresa
+
+1366
+00:55:16,819 --> 00:55:21,420
+que foi um laboratório de análise e
+
+1367
+00:55:19,079 --> 00:55:24,559
+diagnóstico que eu fiz sempre grupo de
+
+1368
+00:55:21,420 --> 00:55:26,880
+Souza na altura a lógica foi
+
+1369
+00:55:24,559 --> 00:55:29,099
+nós conseguimos fazer isto melhor e mais
+
+1370
+00:55:26,880 --> 00:55:31,280
+barato são análise genéticas e genómicas
+
+1371
+00:55:29,099 --> 00:55:34,680
+e umas não se faziam em Portugal
+
+1372
+00:55:31,280 --> 00:55:36,240
+e naquelas que se faziam comecei a fazer
+
+1373
+00:55:34,680 --> 00:55:38,700
+a conta as contas e pensar mas eu
+
+1374
+00:55:36,240 --> 00:55:40,559
+consigo fazer o mesmo que se faz aí mas
+
+1375
+00:55:38,700 --> 00:55:44,059
+quer dizer nós estamos a falar por uma
+
+1376
+00:55:40,559 --> 00:55:46,559
+fração muito pequena do preço
+
+1377
+00:55:44,059 --> 00:55:49,319
+falei com os meus sócios têm Sempre
+
+1378
+00:55:46,559 --> 00:55:51,420
+vamos para casa dos 30 e tal por cento
+
+1379
+00:55:49,319 --> 00:55:53,760
+lucro e vamos ao mercado vão ficar um
+
+1380
+00:55:51,420 --> 00:55:56,339
+Furiosos Comigo Na Comunidade porque de
+
+1381
+00:55:53,760 --> 00:55:58,140
+repente coisas que estavam 2.000 € a
+
+1382
+00:55:56,339 --> 00:56:01,760
+gente tava a vender por 600 euros e
+
+1383
+00:55:58,140 --> 00:56:04,680
+tinha lucro e era um lucro decente pá e
+
+1384
+00:56:01,760 --> 00:56:08,819
+isto muitos deles não já não vamos falar
+
+1385
+00:56:04,680 --> 00:56:10,980
+de nomes de empresas mas mas é um
+
+1386
+00:56:08,819 --> 00:56:12,540
+exemplo Tu vais sempre ter alguém que
+
+1387
+00:56:10,980 --> 00:56:14,300
+tem a tecnologia que tem ciências eu
+
+1388
+00:56:12,540 --> 00:56:16,500
+consigo fazer isso melhor e mais barato
+
+1389
+00:56:14,300 --> 00:56:20,099
+obviamente nós temos as patentes que
+
+1390
+00:56:16,500 --> 00:56:21,720
+protegem e empresas portanto agora
+
+1391
+00:56:20,099 --> 00:56:25,140
+investe muito empatentes para proteger
+
+1392
+00:56:21,720 --> 00:56:27,000
+estamos a fazer mas lembra sempre quando
+
+1393
+00:56:25,140 --> 00:56:29,220
+a gente paga o produto final tá a Apagar
+
+1394
+00:56:27,000 --> 00:56:31,200
+todo o processo de chegar lá e esse
+
+1395
+00:56:29,220 --> 00:56:34,040
+processo muitas vezes foi extrato
+
+1396
+00:56:31,200 --> 00:56:37,440
+historicamente caro Se eu medicamentos
+
+1397
+00:56:34,040 --> 00:56:39,300
+então a questão dos médicos faz sentido
+
+1398
+00:56:37,440 --> 00:56:41,579
+para ti ou seja o genéricos no fundo é
+
+1399
+00:56:39,300 --> 00:56:43,500
+uma empresa que investiu em algum
+
+1400
+00:56:41,579 --> 00:56:45,300
+composto vamos imaginar fez um
+
+1401
+00:56:43,500 --> 00:56:48,000
+medicamento explorou esse medicamento
+
+1402
+00:56:45,300 --> 00:56:50,460
+durante vários anos enquanto patente com
+
+1403
+00:56:48,000 --> 00:56:53,099
+uma não é e depois chegou um momento em
+
+1404
+00:56:50,460 --> 00:56:54,660
+que dizemos Eh pá não já estamos há 20
+
+1405
+00:56:53,099 --> 00:56:56,099
+anos em que vocês têm a patente disto
+
+1406
+00:56:54,660 --> 00:56:57,720
+portanto agora isto é aberto qualquer um
+
+1407
+00:56:56,099 --> 00:57:00,260
+pode produzir e de repente os preços
+
+1408
+00:56:57,720 --> 00:57:00,260
+daquele medicamento
+
+1409
+00:57:00,980 --> 00:57:05,960
+mais pequenas
+
+1410
+00:57:03,619 --> 00:57:08,280
+negócios para fazer dinheiro não é
+
+1411
+00:57:05,960 --> 00:57:09,300
+uma eu vejo uma empresa como um
+
+1412
+00:57:08,280 --> 00:57:11,700
+mecanismo para resolver um problema
+
+1413
+00:57:09,300 --> 00:57:14,780
+qualquer ou um conjunto de problemas não
+
+1414
+00:57:11,700 --> 00:57:17,220
+agora só funciona se der dinheiro
+
+1415
+00:57:14,780 --> 00:57:18,240
+portanto aquela ideia de que os
+
+1416
+00:57:17,220 --> 00:57:20,520
+portugueses gostam muito pouco do
+
+1417
+00:57:18,240 --> 00:57:23,099
+negócio não é uma coisa que faz confusão
+
+1418
+00:57:20,520 --> 00:57:24,839
+faz dinheiro tem que ser mal que é uma
+
+1419
+00:57:23,099 --> 00:57:27,240
+coisa um bocado irritante né Aliás
+
+1420
+00:57:24,839 --> 00:57:29,099
+quando eu deixei à academia deixei de
+
+1421
+00:57:27,240 --> 00:57:31,140
+fazer a investigação científica é tempo
+
+1422
+00:57:29,099 --> 00:57:33,359
+inteiro para montar a empresas O que
+
+1423
+00:57:31,140 --> 00:57:35,460
+houve os comentários foi vender-se tal
+
+1424
+00:57:33,359 --> 00:57:38,880
+modo e ó ou diabo passaste para o outro
+
+1425
+00:57:35,460 --> 00:57:39,740
+lado negro da força esta ideia que tu
+
+1426
+00:57:38,880 --> 00:57:42,420
+vais
+
+1427
+00:57:39,740 --> 00:57:44,720
+o fundo está lá não é eu acho que não
+
+1428
+00:57:42,420 --> 00:57:44,720
+era na brincadeira
+
+1429
+00:57:45,260 --> 00:57:49,920
+na primeira empresa que eu tentei fazer
+
+1430
+00:57:47,760 --> 00:57:51,660
+depois acabou por falhar Eu descobri uma
+
+1431
+00:57:49,920 --> 00:57:53,700
+nova classe antibióticos estudar
+
+1432
+00:57:51,660 --> 00:57:55,559
+evolução não tinha nada a ver com nada
+
+1433
+00:57:53,700 --> 00:57:58,619
+mais uma vez e tentei desenvolver
+
+1434
+00:57:55,559 --> 00:58:00,720
+realmente e o nicho que fazia sentido um
+
+1435
+00:57:58,619 --> 00:58:02,819
+dos nichos era defesa biológica e
+
+1436
+00:58:00,720 --> 00:58:04,740
+comecei a colaborar com força militar
+
+1437
+00:58:02,819 --> 00:58:06,980
+para tentar desenvolver e fazer os
+
+1438
+00:58:04,740 --> 00:58:06,980
+estudos
+
+1439
+00:58:09,859 --> 00:58:15,420
+quando os políticos americanos recebiam
+
+1440
+00:58:13,440 --> 00:58:18,420
+cartinhas com pó branco levantax sim
+
+1441
+00:58:15,420 --> 00:58:20,520
+portanto isso são ataque são um ataque
+
+1442
+00:58:18,420 --> 00:58:23,460
+são bactéria e que é muito fácil fazer
+
+1443
+00:58:20,520 --> 00:58:26,640
+armas biológicas ou seja tu de
+
+1444
+00:58:23,460 --> 00:58:28,980
+bombardear as redes sejam bombas sejam
+
+1445
+00:58:26,640 --> 00:58:31,140
+coisas dirigidas para criar doenças no
+
+1446
+00:58:28,980 --> 00:58:32,640
+inimigo portanto Isto é no som de guerra
+
+1447
+00:58:31,140 --> 00:58:34,440
+biológica os americanos têm um medo que
+
+1448
+00:58:32,640 --> 00:58:37,020
+se pegam nisto porque eles foram dos
+
+1449
+00:58:34,440 --> 00:58:40,920
+maiores investidores nessa área foram
+
+1450
+00:58:37,020 --> 00:58:42,900
+isso fizeram não normalmente não porque
+
+1451
+00:58:40,920 --> 00:58:44,960
+ele agora realmente se lembrar eu acho
+
+1452
+00:58:42,900 --> 00:58:46,980
+que
+
+1453
+00:58:44,960 --> 00:58:49,819
+continuaram o programa dele aumentar
+
+1454
+00:58:46,980 --> 00:58:49,819
+mais biológicas
+
+1455
+00:58:54,079 --> 00:58:57,380
+da Conspiração
+
+1456
+00:58:59,480 --> 00:59:03,359
+dá uma garrafa de vinho daqui a três
+
+1457
+00:59:01,680 --> 00:59:06,960
+copos eu começo a união mas agora não
+
+1458
+00:59:03,359 --> 00:59:10,740
+consigo nem irritou divertido Sem dúvida
+
+1459
+00:59:06,960 --> 00:59:14,579
+mas porque eles desenvolveram estas
+
+1460
+00:59:10,740 --> 00:59:16,079
+armas tem tanto muito medo delas e na
+
+1461
+00:59:14,579 --> 00:59:18,059
+altura pensei que estava uma ótima coisa
+
+1462
+00:59:16,079 --> 00:59:20,220
+eu tenho aqui um antibiótico que parece
+
+1463
+00:59:18,059 --> 00:59:22,940
+proteger contra um dos agentes com os
+
+1464
+00:59:20,220 --> 00:59:26,359
+americanos fizeram um up anizen
+
+1465
+00:59:22,940 --> 00:59:26,359
+afirmaram aí no mar
+
+1466
+00:59:26,480 --> 00:59:33,500
+é minha é uma uma outra bactéria e que é
+
+1467
+00:59:32,400 --> 00:59:36,059
+ótimo
+
+1468
+00:59:33,500 --> 00:59:37,339
+estudar sobre Guerra biológica é um tema
+
+1469
+00:59:36,059 --> 00:59:40,319
+horrível
+
+1470
+00:59:37,339 --> 00:59:42,299
+e muito mais prevalente que a gente sabe
+
+1471
+00:59:40,319 --> 00:59:43,799
+vocês sabem que nós temos três
+
+1472
+00:59:42,299 --> 00:59:45,920
+laboratórios de fazer biológica em
+
+1473
+00:59:43,799 --> 00:59:45,920
+Portugal
+
+1474
+00:59:48,200 --> 00:59:54,780
+eu conheço-os bem porque acabei com eles
+
+1475
+00:59:51,599 --> 00:59:57,000
+são pessoas extraordinárias uma enorme
+
+1476
+00:59:54,780 --> 00:59:59,460
+Tecnicamente super sofisticados trabalha
+
+1477
+00:59:57,000 --> 01:00:01,160
+muito perto de vocês e que sempre que
+
+1478
+00:59:59,460 --> 01:00:04,319
+aparece aqui alguma coisa
+
+1479
+01:00:01,160 --> 01:00:07,200
+há uma um bicho qualquer que foi tratado
+
+1480
+01:00:04,319 --> 01:00:08,760
+um upgrade uma doença qualquer tu não os
+
+1481
+01:00:07,200 --> 01:00:11,119
+vês Mas eles estão lá mas não vem aqui
+
+1482
+01:00:08,760 --> 01:00:11,119
+do nosso escritório
+
+1483
+01:00:11,359 --> 01:00:14,940
+é uma coisa por acaso como cidadão
+
+1484
+01:00:13,799 --> 01:00:16,380
+portuguesa eu fiquei estranhamente
+
+1485
+01:00:14,940 --> 01:00:18,839
+surpreendido saber que eles existiam
+
+1486
+01:00:16,380 --> 01:00:21,480
+como existiam e o grau de prontidão que
+
+1487
+01:00:18,839 --> 01:00:23,700
+tem mas na altura eu tentei desenvolver
+
+1488
+01:00:21,480 --> 01:00:25,799
+um antibiótico e o canal que tinha era
+
+1489
+01:00:23,700 --> 01:00:27,780
+para defesa biológica Ou seja que era
+
+1490
+01:00:25,799 --> 01:00:29,339
+para o estado os militares de estarem
+
+1491
+01:00:27,780 --> 01:00:31,079
+prontos casos houvesse uma ataque
+
+1492
+01:00:29,339 --> 01:00:33,720
+terrorista que é o grande medo de
+
+1493
+01:00:31,079 --> 01:00:36,420
+ataques terroristas com armas biológicas
+
+1494
+01:00:33,720 --> 01:00:37,680
+que houvesse uma prontidão para termos
+
+1495
+01:00:36,420 --> 01:00:41,099
+antibióticos prontos para dar à
+
+1496
+01:00:37,680 --> 01:00:45,020
+população toda e foi esse canal que eu
+
+1497
+01:00:41,099 --> 01:00:45,020
+tentei desenvolver mas quando algumas
+
+1498
+01:00:49,880 --> 01:00:53,480
+chata durante 8 dias fica totalmente
+
+1499
+01:00:52,200 --> 01:00:56,099
+incapacitado
+
+1500
+01:00:53,480 --> 01:00:58,799
+que é o que se calhar uma arma biológica
+
+1501
+01:00:56,099 --> 01:01:00,780
+boa não é que tem capacito porque uma
+
+1502
+01:00:58,799 --> 01:01:03,720
+pessoa incapacitada é ela que não
+
+1503
+01:01:00,780 --> 01:01:06,900
+funciona mais os outros todos
+
+1504
+01:01:03,720 --> 01:01:06,900
+[Música]
+
+1505
+01:01:07,640 --> 01:01:12,260
+enquanto estás vivo Também estás a
+
+1506
+01:01:10,020 --> 01:01:12,260
+propagar
+
+1507
+01:01:20,420 --> 01:01:26,059
+o convite
+
+1508
+01:01:22,700 --> 01:01:28,260
+mas há muitas dessas doenças
+
+1509
+01:01:26,059 --> 01:01:30,680
+que esteja a Tentar algo errado porque
+
+1510
+01:01:28,260 --> 01:01:33,299
+já já passaram tantos anos
+
+1511
+01:01:30,680 --> 01:01:34,920
+mas na altura o coiso foi porque eu
+
+1512
+01:01:33,299 --> 01:01:36,540
+trabalhei com os militares mesmo que
+
+1513
+01:01:34,920 --> 01:01:39,420
+fosse de memótica defesa fazer
+
+1514
+01:01:36,540 --> 01:01:41,579
+antibióticos para para preparação caso
+
+1515
+01:01:39,420 --> 01:01:43,380
+houvesse ataque sempre aí fora eu vim
+
+1516
+01:01:41,579 --> 01:01:44,520
+era nojento que eu tava a fazer porque
+
+1517
+01:01:43,380 --> 01:01:48,420
+estava a trabalhar com os militares
+
+1518
+01:01:44,520 --> 01:01:49,980
+militares tão mal definição isto era já
+
+1519
+01:01:48,420 --> 01:01:51,960
+agora por curiosidade para se preparar
+
+1520
+01:01:49,980 --> 01:01:56,160
+para um ataque desses o que tem que se
+
+1521
+01:01:51,960 --> 01:01:58,440
+produzir os medicamentos e pelos em stop
+
+1522
+01:01:56,160 --> 01:02:00,660
+você tem que se identificar Qual é o
+
+1523
+01:01:58,440 --> 01:02:02,460
+composto com que vamos combater não é e
+
+1524
+01:02:00,660 --> 01:02:05,240
+se houvesse um ataque no centro de
+
+1525
+01:02:02,460 --> 01:02:09,799
+Lisboa com a gente químico
+
+1526
+01:02:05,240 --> 01:02:12,859
+eh essa equipa ia lá a sua
+
+1527
+01:02:09,799 --> 01:02:15,359
+o seu stock né o seu Armazém procurar
+
+1528
+01:02:12,859 --> 01:02:17,420
+prateleira que tem os medicamentos para
+
+1529
+01:02:15,359 --> 01:02:19,380
+aquela gente biológicos específico
+
+1530
+01:02:17,420 --> 01:02:21,140
+e distribuir pela pelas pessoas
+
+1531
+01:02:19,380 --> 01:02:23,700
+infectadas
+
+1532
+01:02:21,140 --> 01:02:25,500
+existem felizmente Nós não sabemos delas
+
+1533
+01:02:23,700 --> 01:02:28,040
+não Fantástico que eles existem
+
+1534
+01:02:25,500 --> 01:02:31,260
+Fantástico temos esse laboratório
+
+1535
+01:02:28,040 --> 01:02:33,540
+e Fantástico temos essas reservas é pena
+
+1536
+01:02:31,260 --> 01:02:35,839
+não temos reservas de trigo isso é outro
+
+1537
+01:02:33,540 --> 01:02:35,839
+tema né
+
+1538
+01:02:37,339 --> 01:02:42,780
+mas são aquelas coisas que
+
+1539
+01:02:40,500 --> 01:02:45,180
+para a população em geral quando Nós
+
+1540
+01:02:42,780 --> 01:02:47,640
+pensamos nelas é um grande desperdício
+
+1541
+01:02:45,180 --> 01:02:49,740
+de dinheiro já parece um uma coisa
+
+1542
+01:02:47,640 --> 01:02:52,700
+altamente Improvável aconteceu só que
+
+1543
+01:02:49,740 --> 01:02:56,359
+quando acontece né se não estás pronto É
+
+1544
+01:02:52,700 --> 01:02:58,740
+pode ser Olha que aconteceu
+
+1545
+01:02:56,359 --> 01:03:01,040
+a gente depois não é foi a gente
+
+1546
+01:02:58,740 --> 01:03:01,040
+biológico
+
+1547
+01:03:02,720 --> 01:03:08,780
+e baldes e baldes antibióticos não
+
+1548
+01:03:05,220 --> 01:03:11,220
+usamos só no caso a Alemanha tem
+
+1549
+01:03:08,780 --> 01:03:15,480
+centenas e centenas e centenas de
+
+1550
+01:03:11,220 --> 01:03:17,460
+tanques e agora que a que eles são
+
+1551
+01:03:15,480 --> 01:03:18,780
+necessários não funcionam precisam ser
+
+1552
+01:03:17,460 --> 01:03:20,940
+tudo arranjado E por aí fora e portanto
+
+1553
+01:03:18,780 --> 01:03:23,280
+Eles não têm um stock piloto funcional e
+
+1554
+01:03:20,940 --> 01:03:24,839
+portanto você entrasse por ali aquelas
+
+1555
+01:03:23,280 --> 01:03:28,260
+coisas estavam variadas não não
+
+1556
+01:03:24,839 --> 01:03:32,940
+esperavam nada portanto mas nós achamos
+
+1557
+01:03:28,260 --> 01:03:35,220
+que fazer munições de armamento e por aí
+
+1558
+01:03:32,940 --> 01:03:37,980
+fora faz sentido é a preparação para uma
+
+1559
+01:03:35,220 --> 01:03:40,559
+guerra agora isto é a mesma coisa certo
+
+1560
+01:03:37,980 --> 01:03:42,180
+que não é só uma preparação para um
+
+1561
+01:03:40,559 --> 01:03:43,940
+ataque biológico mas é a preparação para
+
+1562
+01:03:42,180 --> 01:03:46,260
+problemas de saúde que vão ser cada vez
+
+1563
+01:03:43,940 --> 01:03:48,260
+alterações climáticas mas também a arte
+
+1564
+01:03:46,260 --> 01:03:50,760
+dinâmicas muita gente cada vez há mais
+
+1565
+01:03:48,260 --> 01:03:52,619
+acumulação de pessoas nos mais urbanos
+
+1566
+01:03:50,760 --> 01:03:54,660
+as pessoas vivem cada vez mais próximas
+
+1567
+01:03:52,619 --> 01:03:57,420
+nós estamos a mudar completamente o que
+
+1568
+01:03:54,660 --> 01:03:59,400
+é o sistema humano e temos Isto vai te
+
+1569
+01:03:57,420 --> 01:04:02,400
+trazer novas doenças o covid é um
+
+1570
+01:03:59,400 --> 01:04:04,740
+exemplo mas as outras vão aparecer uns
+
+1571
+01:04:02,400 --> 01:04:07,740
+anos antes
+
+1572
+01:04:04,740 --> 01:04:10,040
+Isso vai ser é a nova realidade das
+
+1573
+01:04:07,740 --> 01:04:12,740
+megacidades
+
+1574
+01:04:10,040 --> 01:04:15,599
+civilizações
+
+1575
+01:04:12,740 --> 01:04:17,760
+da nossa população tá cada vez estamos a
+
+1576
+01:04:15,599 --> 01:04:19,819
+crescer acho que ainda não estamos a
+
+1577
+01:04:17,760 --> 01:04:22,619
+crescer
+
+1578
+01:04:19,819 --> 01:04:24,660
+vamos começar a crescer mas realmente
+
+1579
+01:04:22,619 --> 01:04:26,579
+este este tipo de Preparações e este
+
+1580
+01:04:24,660 --> 01:04:29,040
+tipo de catástrofes que acontecem são
+
+1581
+01:04:26,579 --> 01:04:31,260
+aquele tipo de coisas que nós em geral
+
+1582
+01:04:29,040 --> 01:04:34,319
+nunca pensamos em não é isso não nos
+
+1583
+01:04:31,260 --> 01:04:37,799
+lembramos delas quando elas acontecem se
+
+1584
+01:04:34,319 --> 01:04:40,440
+nós há em 2010 tivéssemos falado que o
+
+1585
+01:04:37,799 --> 01:04:44,720
+estado e a gastar 1000 milhões de euros
+
+1586
+01:04:40,440 --> 01:04:44,720
+para se preparar para uma pandemia né
+
+1587
+01:04:47,059 --> 01:04:53,040
+não sei mas há partida diria que sim mas
+
+1588
+01:04:50,819 --> 01:04:54,720
+quando aconteceu não tavas preparados né
+
+1589
+01:04:53,040 --> 01:04:57,260
+Toda a gente Caiu porque não estamos
+
+1590
+01:04:54,720 --> 01:04:57,260
+preparado
+
+1591
+01:04:59,780 --> 01:05:03,839
+equipamentos de respiração pá pá pá pá
+
+1592
+01:05:02,339 --> 01:05:07,460
+pá pá pá mas também não sabias Qual era
+
+1593
+01:05:03,839 --> 01:05:07,460
+uma coisa completamente diferente
+
+1594
+01:05:08,839 --> 01:05:13,140
+olha diz uma coisa e coisa que são as
+
+1595
+01:05:11,520 --> 01:05:15,900
+tendências que tu tens visto portanto tu
+
+1596
+01:05:13,140 --> 01:05:18,660
+estás numa área mais empreendedora da
+
+1597
+01:05:15,900 --> 01:05:19,980
+ciência mas não completamente Quais são
+
+1598
+01:05:18,660 --> 01:05:22,079
+as áreas que tu vês com potencial
+
+1599
+01:05:19,980 --> 01:05:24,119
+incrível para os próximos uma duas
+
+1600
+01:05:22,079 --> 01:05:26,520
+décadas que tu achas que vão
+
+1601
+01:05:24,119 --> 01:05:28,740
+revolucionar ou que tem um espaço muito
+
+1602
+01:05:26,520 --> 01:05:31,799
+grande para o aparecimento de novas
+
+1603
+01:05:28,740 --> 01:05:33,299
+startups novos negócios Hã eu diria que
+
+1604
+01:05:31,799 --> 01:05:38,700
+há uma que tem a ver com o empoderamento
+
+1605
+01:05:33,299 --> 01:05:40,859
+e o do indivíduo nós até hoje nós
+
+1606
+01:05:38,700 --> 01:05:43,619
+tínhamos sempre aquela noção de quando
+
+1607
+01:05:40,859 --> 01:05:45,359
+precisamos cuidar de médico temos um uma
+
+1608
+01:05:43,619 --> 01:05:47,040
+relação diferencial temos que nos
+
+1609
+01:05:45,359 --> 01:05:49,160
+dirigir a terminar tipo profissionais
+
+1610
+01:05:47,040 --> 01:05:52,559
+com as quais temos uma relação
+
+1611
+01:05:49,160 --> 01:05:54,780
+diferencial de de conhecimento que é uma
+
+1612
+01:05:52,559 --> 01:05:56,520
+assimetria de conhecimento e que nos vão
+
+1613
+01:05:54,780 --> 01:05:58,140
+fazer procedimentos que nós não teríamos
+
+1614
+01:05:56,520 --> 01:06:00,420
+acesso para outro modo
+
+1615
+01:05:58,140 --> 01:06:02,280
+eu acho que está a mudar muito e a todos
+
+1616
+01:06:00,420 --> 01:06:05,160
+os modelos de negócio que empoderem a
+
+1617
+01:06:02,280 --> 01:06:07,500
+pessoa para gerir a sua doença quando
+
+1618
+01:06:05,160 --> 01:06:10,140
+for esse o caso sem sair do seu sofá
+
+1619
+01:06:07,500 --> 01:06:11,579
+porque tenho medo dele é medicina por
+
+1620
+01:06:10,140 --> 01:06:14,460
+escolha o médico me apetece quando quero
+
+1621
+01:06:11,579 --> 01:06:17,160
+tentar marcar uma consulta um grupo
+
+1622
+01:06:14,460 --> 01:06:18,540
+privado de saúde meses daí e da altura
+
+1623
+01:06:17,160 --> 01:06:20,400
+começa a procura eu quero arranjar um
+
+1624
+01:06:18,540 --> 01:06:23,280
+médico equivalente não é portanto coisas
+
+1625
+01:06:20,400 --> 01:06:24,980
+como facilitem o ter acesso aos
+
+1626
+01:06:23,280 --> 01:06:27,900
+profissionais de saúde que eu quero
+
+1627
+01:06:24,980 --> 01:06:29,940
+aos cuidados de saúde que eu quero eu
+
+1628
+01:06:27,900 --> 01:06:32,880
+estou só a falar em doença ainda porque
+
+1629
+01:06:29,940 --> 01:06:35,099
+agora consegui fazer um raio x mais
+
+1630
+01:06:32,880 --> 01:06:36,599
+perto ou por conseguir fazer um exame
+
+1631
+01:06:35,099 --> 01:06:38,579
+que manda o kit para eu fazer uma
+
+1632
+01:06:36,599 --> 01:06:39,960
+colheita em casa uma das últimas coisas
+
+1633
+01:06:38,579 --> 01:06:41,640
+que eu fiz na minha empresa anterior foi
+
+1634
+01:06:39,960 --> 01:06:44,460
+um kit para fazer as microgramas
+
+1635
+01:06:41,640 --> 01:06:46,680
+intestinais em casa ou seja tu fazes uma
+
+1636
+01:06:44,460 --> 01:06:48,839
+análise mas já não precisas de estar a
+
+1637
+01:06:46,680 --> 01:06:51,140
+fazer uma colheita em casa faz entregar
+
+1638
+01:06:48,839 --> 01:06:53,400
+e depois recebe o
+
+1639
+01:06:51,140 --> 01:06:55,319
+resultado em casa portanto tudo que
+
+1640
+01:06:53,400 --> 01:06:58,079
+sejam deles negócio que permita-me
+
+1641
+01:06:55,319 --> 01:06:59,640
+indevido primeiro
+
+1642
+01:06:58,079 --> 01:07:03,299
+a minha doença de uma forma mais
+
+1643
+01:06:59,640 --> 01:07:04,980
+confortável e e depois a minha saúde uma
+
+1644
+01:07:03,299 --> 01:07:07,319
+forma eu posso ser um agente a minha
+
+1645
+01:07:04,980 --> 01:07:09,180
+saúde pois já não interessa se são
+
+1646
+01:07:07,319 --> 01:07:11,640
+testes diagnósticos são ferramentas
+
+1647
+01:07:09,180 --> 01:07:13,559
+digitais se é um serviço de alguém que
+
+1648
+01:07:11,640 --> 01:07:15,359
+vai bater à porta e que te põe eu acho
+
+1649
+01:07:13,559 --> 01:07:17,819
+que genericamente estação do
+
+1650
+01:07:15,359 --> 01:07:20,220
+empoderamento do indivíduo na saúde e
+
+1651
+01:07:17,819 --> 01:07:22,760
+aquela ideia que a saúde deixou de ser
+
+1652
+01:07:20,220 --> 01:07:26,160
+uma coisa feita por médicos
+
+1653
+01:07:22,760 --> 01:07:27,240
+e passou-se e que nós temos a
+
+1654
+01:07:26,160 --> 01:07:29,400
+possibilidade de fazer saúde e não
+
+1655
+01:07:27,240 --> 01:07:33,680
+doença ou seja sermos agentes da nossa
+
+1656
+01:07:29,400 --> 01:07:33,680
+saúde portanto há modelos
+
+1657
+01:07:36,619 --> 01:07:41,700
+Veja uma empresa Como suporte realçar em
+
+1658
+01:07:40,200 --> 01:07:45,480
+português né O que é que eles estão a
+
+1659
+01:07:41,700 --> 01:07:46,680
+fazer então a tirar o tou a fazer
+
+1660
+01:07:45,480 --> 01:07:50,099
+desaparecer professores de saúde
+
+1661
+01:07:46,680 --> 01:07:52,140
+portanto a pessoa treinar fisioterapeuta
+
+1662
+01:07:50,099 --> 01:07:55,980
+que estava a acompanhar a pessoa num
+
+1663
+01:07:52,140 --> 01:07:58,020
+exercício guiado agora a pessoa tem está
+
+1664
+01:07:55,980 --> 01:07:59,880
+a ser guiada através
+
+1665
+01:07:58,020 --> 01:08:01,619
+olha não tás ele vai levanta mais o
+
+1666
+01:07:59,880 --> 01:08:03,119
+braço por aí fora e depois ainda por
+
+1667
+01:08:01,619 --> 01:08:04,260
+cima transforma tudo isto em dados que
+
+1668
+01:08:03,119 --> 01:08:06,180
+pode ser analisado com um profissional
+
+1669
+01:08:04,260 --> 01:08:07,619
+de saúde obviamente já não vai ser um
+
+1670
+01:08:06,180 --> 01:08:10,559
+médico normal porque o médico não sabe
+
+1671
+01:08:07,619 --> 01:08:12,780
+analisar os dados que surgiram de 10
+
+1672
+01:08:10,559 --> 01:08:15,780
+pessoas treinos é um profissional
+
+1673
+01:08:12,780 --> 01:08:19,799
+diferente não é exatamente tudo tudo o
+
+1674
+01:08:15,780 --> 01:08:22,160
+que permita a facilitar dar poder ao
+
+1675
+01:08:19,799 --> 01:08:22,160
+indivíduo
+
+1676
+01:08:23,779 --> 01:08:30,719
+as máquinas vão ser ferramenta pelo qual
+
+1677
+01:08:27,299 --> 01:08:33,080
+nós vamos fazer que os médicos no futuro
+
+1678
+01:08:30,719 --> 01:08:35,460
+não vão ter a importância que tem hoje e
+
+1679
+01:08:33,080 --> 01:08:38,540
+muitas expressões médicas estão em vias
+
+1680
+01:08:35,460 --> 01:08:40,679
+de extensão durante uns tempos
+
+1681
+01:08:38,540 --> 01:08:43,040
+médicos à palestras sobre o aniversário
+
+1682
+01:08:40,679 --> 01:08:46,819
+depois deixaram convidar por causa disso
+
+1683
+01:08:43,040 --> 01:08:46,819
+sempre vocês não têm futuro
+
+1684
+01:08:47,660 --> 01:08:52,739
+ou então era uma péssimo pela estrada
+
+1685
+01:08:49,799 --> 01:08:54,359
+não sei mas eu não acho todas as
+
+1686
+01:08:52,739 --> 01:08:56,160
+profissões vamos aparecer e vai ser um
+
+1687
+01:08:54,359 --> 01:08:57,719
+processo Grande a cirurgia está a falar
+
+1688
+01:08:56,160 --> 01:08:59,940
+cada vez mais robótica
+
+1689
+01:08:57,719 --> 01:09:02,179
+porque a máquina consegue ser um
+
+1690
+01:08:59,940 --> 01:09:04,679
+movimento muito mais preciso porque nós
+
+1691
+01:09:02,179 --> 01:09:07,980
+conseguimos planificar uma cirurgia de
+
+1692
+01:09:04,679 --> 01:09:09,900
+uma forma muito melhor e hoje não tenho
+
+1693
+01:09:07,980 --> 01:09:11,239
+o cansaço a máquina Olha que eu trabalho
+
+1694
+01:09:09,900 --> 01:09:14,839
+com cirurgiões fazem
+
+1695
+01:09:11,239 --> 01:09:14,839
+12 horas seguidas
+
+1696
+01:09:17,600 --> 01:09:24,000
+mas já usam máquinas para partes e
+
+1697
+01:09:20,400 --> 01:09:26,520
+portanto para partes da cirurgia vão
+
+1698
+01:09:24,000 --> 01:09:28,440
+usar cada vez mais máquinas e no final
+
+1699
+01:09:26,520 --> 01:09:30,359
+vão só estar agora faz isso e faz aquilo
+
+1700
+01:09:28,440 --> 01:09:32,120
+e levantar a mandar portanto Isto vai
+
+1701
+01:09:30,359 --> 01:09:34,620
+ser um processo gradual
+
+1702
+01:09:32,120 --> 01:09:37,560
+mas aí já estamos a falar na medicina
+
+1703
+01:09:34,620 --> 01:09:40,460
+propriamente dita geral é um bocado de
+
+1704
+01:09:37,560 --> 01:09:43,620
+robótica não é repara tu tás na área de
+
+1705
+01:09:40,460 --> 01:09:44,640
+análises portanto a parte Clínica né no
+
+1706
+01:09:43,620 --> 01:09:47,339
+fundo daquilo que permite fazer o
+
+1707
+01:09:44,640 --> 01:09:50,160
+diagnóstico o diagnóstico hoje tem muito
+
+1708
+01:09:47,339 --> 01:09:51,239
+mais peso do que tinha há 20 anos atrás
+
+1709
+01:09:50,160 --> 01:09:53,460
+não é
+
+1710
+01:09:51,239 --> 01:09:56,699
+Portanto o diagnóstico ponto de vista de
+
+1711
+01:09:53,460 --> 01:09:59,340
+análise temos muito mais análise hoje do
+
+1712
+01:09:56,699 --> 01:10:00,840
+que antigamente sem dúvida e os médicos
+
+1713
+01:09:59,340 --> 01:10:02,219
+estão muito mais limitados em termos as
+
+1714
+01:10:00,840 --> 01:10:03,660
+suas decisões Porque a partir do momento
+
+1715
+01:10:02,219 --> 01:10:06,239
+que o diagnóstico que é feito por
+
+1716
+01:10:03,660 --> 01:10:07,219
+terceiros não é portanto por quem faz o
+
+1717
+01:10:06,239 --> 01:10:10,140
+diagnóstico
+
+1718
+01:10:07,219 --> 01:10:12,060
+esse serviço quando chega ao médico ele
+
+1719
+01:10:10,140 --> 01:10:14,660
+tem procedimento eu tenho que seguir
+
+1720
+01:10:12,060 --> 01:10:14,660
+aquele procedimento
+
+1721
+01:10:16,760 --> 01:10:22,140
+não fazer aquilo que está nas está no
+
+1722
+01:10:19,920 --> 01:10:24,300
+livro ainda portanto isso pode fazer uma
+
+1723
+01:10:22,140 --> 01:10:26,880
+máquina portanto a partir do momento que
+
+1724
+01:10:24,300 --> 01:10:29,719
+tem o diagnóstico qualquer máquina que
+
+1725
+01:10:26,880 --> 01:10:29,719
+diz o que é que tem que ser feito
+
+1726
+01:10:31,280 --> 01:10:34,400
+e agora
+
+1727
+01:10:36,140 --> 01:10:42,500
+ressonância aquela coisa deixa-me cá por
+
+1728
+01:10:39,239 --> 01:10:44,699
+dentro a ver se dói faz lá logo
+
+1729
+01:10:42,500 --> 01:10:46,940
+que os médicos estão enterrar a sua
+
+1730
+01:10:44,699 --> 01:10:46,940
+profissão
+
+1731
+01:10:48,199 --> 01:10:52,679
+nós já tivemos uma grande profissão
+
+1732
+01:10:51,239 --> 01:10:54,320
+corredor de cavalos hoje em dias há
+
+1733
+01:10:52,679 --> 01:10:57,320
+precisamos de poucos
+
+1734
+01:10:54,320 --> 01:10:57,320
+alguns
+
+1735
+01:10:57,380 --> 01:11:01,340
+mais bem pagos é uma profissão
+
+1736
+01:11:02,100 --> 01:11:05,940
+nós não estamos no ponto onde
+
+1737
+01:11:04,260 --> 01:11:08,100
+conseguimos tirar o médico porque quando
+
+1738
+01:11:05,940 --> 01:11:11,100
+o ser humano continua a ser um bicho
+
+1739
+01:11:08,100 --> 01:11:13,140
+muito complexo quanto entras no no
+
+1740
+01:11:11,100 --> 01:11:15,000
+consultório médico o médico olhar para
+
+1741
+01:11:13,140 --> 01:11:16,860
+ti se for uma médica a sério não for
+
+1742
+01:11:15,000 --> 01:11:18,800
+apenas ali um técnico de máquinas que é
+
+1743
+01:11:16,860 --> 01:11:21,000
+muitos desses jovens são
+
+1744
+01:11:18,800 --> 01:11:22,260
+técnicas médica assim os médicos à moda
+
+1745
+01:11:21,000 --> 01:11:23,699
+antiga infelizmente Olha eu quando
+
+1746
+01:11:22,260 --> 01:11:25,980
+escolho o médico recuso meio o médico
+
+1747
+01:11:23,699 --> 01:11:27,719
+jovem o primeiro médico que já tenham
+
+1748
+01:11:25,980 --> 01:11:30,719
+visto que a experiência é a melhor é a
+
+1749
+01:11:27,719 --> 01:11:32,400
+melhor é o melhor ensino mas ele vai
+
+1750
+01:11:30,719 --> 01:11:34,699
+olhar para ti e há coisas que tu não
+
+1751
+01:11:32,400 --> 01:11:38,040
+vais dizer mas que ele viu
+
+1752
+01:11:34,699 --> 01:11:40,500
+que Tu disseste Francisco quando
+
+1753
+01:11:38,040 --> 01:11:42,300
+sentaste ou sentaste meio de lado para
+
+1754
+01:11:40,500 --> 01:11:43,860
+falar coisas que ele tá a ver e portanto
+
+1755
+01:11:42,300 --> 01:11:47,040
+se chegares à máquina Tu vais dizer à
+
+1756
+01:11:43,860 --> 01:11:50,100
+máquina e dizer assim Eh pá dói na
+
+1757
+01:11:47,040 --> 01:11:51,960
+cabeça dói nisso não sei quando E vais
+
+1758
+01:11:50,100 --> 01:11:53,580
+apenas dar um conjunto variáveis não são
+
+1759
+01:11:51,960 --> 01:11:56,000
+suficientes para definir qual é a
+
+1760
+01:11:53,580 --> 01:11:56,000
+natureza do problema
+
+1761
+01:11:57,620 --> 01:12:04,620
+da máquina ela já já foste completamente
+
+1762
+01:12:02,040 --> 01:12:05,940
+por todos os sensores e mais alguns e
+
+1763
+01:12:04,620 --> 01:12:08,420
+que vão dizer o que é que tem nós
+
+1764
+01:12:05,940 --> 01:12:08,420
+existem
+
+1765
+01:12:17,659 --> 01:12:22,440
+melhores conferências de umas feiras de
+
+1766
+01:12:20,219 --> 01:12:24,679
+saúde do mundo eu fui lá vender o meu
+
+1767
+01:12:22,440 --> 01:12:27,600
+peixe e
+
+1768
+01:12:24,679 --> 01:12:29,760
+uma feira fantástica do pai 130.000
+
+1769
+01:12:27,600 --> 01:12:31,920
+visitantes quer dizer isto é uma coisa
+
+1770
+01:12:29,760 --> 01:12:34,260
+assustadora de gente toda a gente é um
+
+1771
+01:12:31,920 --> 01:12:36,420
+bazar de de tecnologia médica é
+
+1772
+01:12:34,260 --> 01:12:38,820
+verdadeiramente investimento mas eu já
+
+1773
+01:12:36,420 --> 01:12:40,560
+tive lá antes no passado e uma das
+
+1774
+01:12:38,820 --> 01:12:42,540
+coisas que vi são máquinas São sensores
+
+1775
+01:12:40,560 --> 01:12:45,719
+altamente complexa mas parece uma cabine
+
+1776
+01:12:42,540 --> 01:12:47,460
+telefónica tu entras lá e aquilo tenta
+
+1777
+01:12:45,719 --> 01:12:49,260
+fazer tudo e mais alguma coisa ainda não
+
+1778
+01:12:47,460 --> 01:12:50,699
+vê todo dia é possível portanto a
+
+1779
+01:12:49,260 --> 01:12:53,880
+tecnologia existe ainda precisa ser
+
+1780
+01:12:50,699 --> 01:12:55,500
+treinada por fora mas aqui quando Vocês
+
+1781
+01:12:53,880 --> 01:12:58,920
+perguntaram treinos eu disse um treino
+
+1782
+01:12:55,500 --> 01:13:02,040
+que é a ideia de tudo que empoderar o
+
+1783
+01:12:58,920 --> 01:13:03,860
+indivíduo e o tornar menos dependente de
+
+1784
+01:13:02,040 --> 01:13:07,140
+desconforto outras pessoas e para fora
+
+1785
+01:13:03,860 --> 01:13:09,120
+mas agora vai e isto é muito tecnológico
+
+1786
+01:13:07,140 --> 01:13:11,040
+mas há um outro treino que eu acho que
+
+1787
+01:13:09,120 --> 01:13:13,130
+tem mais a ver com o contato humano
+
+1788
+01:13:11,040 --> 01:13:14,699
+por muito que
+
+1789
+01:13:13,130 --> 01:13:16,980
+[Música]
+
+1790
+01:13:14,699 --> 01:13:19,140
+tu gosta de usar uma app para gerir a
+
+1791
+01:13:16,980 --> 01:13:20,480
+tua dieta e para fora não tem nada a ver
+
+1792
+01:13:19,140 --> 01:13:23,520
+com olhar
+
+1793
+01:13:20,480 --> 01:13:25,739
+nutricionista nos olhos e dizer eu que
+
+1794
+01:13:23,520 --> 01:13:27,480
+mesmos bolachas ontem não devia e tu
+
+1795
+01:13:25,739 --> 01:13:29,760
+dizes o telefone com toda a naturalidade
+
+1796
+01:13:27,480 --> 01:13:32,640
+que pronto com mais umas bolachas ou até
+
+1797
+01:13:29,760 --> 01:13:35,780
+fins que não ou mas Notícias isso olha
+
+1798
+01:13:32,640 --> 01:13:35,780
+para ti e disse tenho certeza
+
+1799
+01:13:36,199 --> 01:13:43,199
+não engana e aqui uma dimensão humana
+
+1800
+01:13:39,179 --> 01:13:45,000
+que nós vamos precisar cada vez é uma
+
+1801
+01:13:43,199 --> 01:13:48,179
+coisa que faz imensa confusão eu chego
+
+1802
+01:13:45,000 --> 01:13:51,480
+ao Dubai quer fazer o check-in e não há
+
+1803
+01:13:48,179 --> 01:13:53,880
+pessoas é tudo eu estou a vir para
+
+1804
+01:13:51,480 --> 01:13:56,159
+Lisboa e tem que ir uma máquina pôr as
+
+1805
+01:13:53,880 --> 01:13:58,020
+máquinas eu ponho as fitas faço tudo que
+
+1806
+01:13:56,159 --> 01:14:00,600
+na nossa vida nós estamos a tirar estas
+
+1807
+01:13:58,020 --> 01:14:02,340
+profissões de baixa especialização que
+
+1808
+01:14:00,600 --> 01:14:05,159
+eram contacto humano que nós tínhamos no
+
+1809
+01:14:02,340 --> 01:14:07,199
+dia a dia então a desaparecer eu já vou
+
+1810
+01:14:05,159 --> 01:14:09,480
+a Supermercado eu já me organizo para
+
+1811
+01:14:07,199 --> 01:14:10,860
+não ter equipado para o TP para a
+
+1812
+01:14:09,480 --> 01:14:12,840
+senhora passar as coisas vão mais vezes
+
+1813
+01:14:10,860 --> 01:14:14,699
+mas sou eu que passo tudo já pessoal
+
+1814
+01:14:12,840 --> 01:14:17,940
+para não tentar ali perder tempo mas eu
+
+1815
+01:14:14,699 --> 01:14:19,380
+perdi um contacto mano e a medida que
+
+1816
+01:14:17,940 --> 01:14:22,380
+nós perdemos todos esses bocadinhos
+
+1817
+01:14:19,380 --> 01:14:24,239
+contacto mano nosso dia a dia começa e
+
+1818
+01:14:22,380 --> 01:14:26,100
+numa cidade onde que exigem cada vez
+
+1819
+01:14:24,239 --> 01:14:28,679
+mais nós no nosso trabalho cada vez mais
+
+1820
+01:14:26,100 --> 01:14:30,540
+horas cada vez mais focados
+
+1821
+01:14:28,679 --> 01:14:32,940
+o profissional médico vai ter um papel
+
+1822
+01:14:30,540 --> 01:14:34,679
+um bocadinho diferente que é o parar e
+
+1823
+01:14:32,940 --> 01:14:36,320
+fazer de pensar sobre o que é que é do
+
+1824
+01:14:34,679 --> 01:14:38,219
+saúde a tua interação com as máquinas
+
+1825
+01:14:36,320 --> 01:14:40,020
+garantir que estás aqui as honesto
+
+1826
+01:14:38,219 --> 01:14:41,340
+contigo mesmo com as máquinas portanto
+
+1827
+01:14:40,020 --> 01:14:43,020
+eu acho que há todo um conjunto de
+
+1828
+01:14:41,340 --> 01:14:44,520
+profissões novas que estão a surgir que
+
+1829
+01:14:43,020 --> 01:14:46,159
+não são profissões técnicas são
+
+1830
+01:14:44,520 --> 01:14:49,500
+professores de empatia
+
+1831
+01:14:46,159 --> 01:14:51,540
+eu não teria muito jeito para essas o
+
+1832
+01:14:49,500 --> 01:14:54,320
+segundo treino Estás a dizer é as
+
+1833
+01:14:51,540 --> 01:14:54,320
+profissões da empatia
+
+1834
+01:14:54,440 --> 01:15:01,030
+e o terceiro treino nada estranho
+
+1835
+01:14:57,820 --> 01:15:01,030
+[Risadas]
+
+1836
+01:15:02,420 --> 01:15:08,420
+é na realidade
+
+1837
+01:15:04,940 --> 01:15:08,420
+eu não
+
+1838
+01:15:10,040 --> 01:15:15,840
+olha não imediato
+
+1839
+01:15:12,980 --> 01:15:18,300
+eu agora falando das coisas muito nós
+
+1840
+01:15:15,840 --> 01:15:20,900
+estamos a ter análises
+
+1841
+01:15:18,300 --> 01:15:23,280
+e análise de imagem análise de sangue
+
+1842
+01:15:20,900 --> 01:15:25,800
+biológicos em geral cada vez mais
+
+1843
+01:15:23,280 --> 01:15:28,100
+poderosas eu diria que os próximos 10
+
+1844
+01:15:25,800 --> 01:15:30,480
+anos vão ser muito dominados por isto
+
+1845
+01:15:28,100 --> 01:15:32,040
+porque nós vamos conseguir ver cada vez
+
+1846
+01:15:30,480 --> 01:15:34,500
+mais nós estamos a começar a ver cada
+
+1847
+01:15:32,040 --> 01:15:36,900
+vez mais portanto há um ensaio Clínico
+
+1848
+01:15:34,500 --> 01:15:40,860
+está a ser corrido de uma empresa que é
+
+1849
+01:15:36,900 --> 01:15:43,260
+cruel que chama líquida que teta 50
+
+1850
+01:15:40,860 --> 01:15:46,760
+cancros muito antes de eles serem
+
+1851
+01:15:43,260 --> 01:15:49,199
+visíveis alguma coisa e
+
+1852
+01:15:46,760 --> 01:15:51,300
+nós estamos a desenvolver uma muito
+
+1853
+01:15:49,199 --> 01:15:52,580
+específica uma análise clínicas do
+
+1854
+01:15:51,300 --> 01:15:55,620
+fígado
+
+1855
+01:15:52,580 --> 01:15:57,540
+parecer que tem que levante que é muito
+
+1856
+01:15:55,620 --> 01:15:59,699
+muito sensível para garantir que a
+
+1857
+01:15:57,540 --> 01:16:01,140
+pessoa não desenvolvendo eu acho eu vejo
+
+1858
+01:15:59,699 --> 01:16:03,120
+que esta minha área é uma área que vai
+
+1859
+01:16:01,140 --> 01:16:07,820
+estar a crescer muito e vai estar e é
+
+1860
+01:16:03,120 --> 01:16:07,820
+uma área que naturalmente é driver é
+
+1861
+01:16:07,880 --> 01:16:12,060
+motivada motivo é muito por pelos
+
+1862
+01:16:10,380 --> 01:16:14,400
+pequenas empresas que fazem inovação e
+
+1863
+01:16:12,060 --> 01:16:16,699
+depois são compradas pelas grandes e
+
+1864
+01:16:14,400 --> 01:16:19,260
+depois tudo que é
+
+1865
+01:16:16,699 --> 01:16:21,360
+e agora falando só especificamente no
+
+1866
+01:16:19,260 --> 01:16:23,580
+cancro nós estamos a começar a ter um
+
+1867
+01:16:21,360 --> 01:16:25,440
+conjunto de tratamentos biológicos que
+
+1868
+01:16:23,580 --> 01:16:26,659
+começam a ter Promessas de serem
+
+1869
+01:16:25,440 --> 01:16:28,520
+curativos
+
+1870
+01:16:26,659 --> 01:16:30,780
+biológicos
+
+1871
+01:16:28,520 --> 01:16:34,020
+significa que não vais pôr apenas um
+
+1872
+01:16:30,780 --> 01:16:37,199
+composto químico vai expor células
+
+1873
+01:16:34,020 --> 01:16:39,060
+dentro das pessoas às tratar e quando
+
+1874
+01:16:37,199 --> 01:16:40,800
+pois essas células hoje em dia temos aí
+
+1875
+01:16:39,060 --> 01:16:41,659
+uma nova terapia que é uma coisa mas
+
+1876
+01:16:40,800 --> 01:16:44,960
+assim
+
+1877
+01:16:41,659 --> 01:16:44,960
+elas humanas
+
+1878
+01:16:46,900 --> 01:16:53,580
+[Música]
+
+1879
+01:16:48,560 --> 01:16:56,040
+e neste momento houve recentemente um
+
+1880
+01:16:53,580 --> 01:16:57,840
+ensaio Clínico pequeno que acabou onde
+
+1881
+01:16:56,040 --> 01:17:00,560
+se curou um cancing incurável com este
+
+1882
+01:16:57,840 --> 01:17:00,560
+tipo de células
+
+1883
+01:17:01,280 --> 01:17:07,820
+biológicas em geral é um que vai desde
+
+1884
+01:17:04,260 --> 01:17:10,800
+anticorpos até células são
+
+1885
+01:17:07,820 --> 01:17:13,739
+nós vamos antecipo para os próximos 10
+
+1886
+01:17:10,800 --> 01:17:15,540
+anos uma grande revolução no campo e que
+
+1887
+01:17:13,739 --> 01:17:17,100
+nós possamos começar a ter esperança de
+
+1888
+01:17:15,540 --> 01:17:19,739
+curar mais doenças hoje conseguimos
+
+1889
+01:17:17,100 --> 01:17:24,000
+curar muitas tipicamente de forma
+
+1890
+01:17:19,739 --> 01:17:27,440
+cirúrgica se for apanhado cedo viu não
+
+1891
+01:17:24,000 --> 01:17:31,020
+vamos curar o câncer não existe o câncer
+
+1892
+01:17:27,440 --> 01:17:32,520
+diferentes mas acho que vamos começar a
+
+1893
+01:17:31,020 --> 01:17:34,199
+curar
+
+1894
+01:17:32,520 --> 01:17:35,340
+eu estou muito entusiasmada acho que é
+
+1895
+01:17:34,199 --> 01:17:37,520
+uma altura muito gira para estar a
+
+1896
+01:17:35,340 --> 01:17:40,380
+trabalhar nesta área
+
+1897
+01:17:37,520 --> 01:17:41,760
+muito fixe muito obrigado por teres
+
+1898
+01:17:40,380 --> 01:17:45,360
+vindo teres partilhado conosco aqui
+
+1899
+01:17:41,760 --> 01:17:46,500
+tanto conhecimento eu aprendi muito se
+
+1900
+01:17:45,360 --> 01:17:47,820
+tu ainda estás aqui a ouvir a
+
+1901
+01:17:46,500 --> 01:17:49,679
+provavelmente também aprender e
+
+1902
+01:17:47,820 --> 01:17:51,780
+provavelmente também conheço alguém que
+
+1903
+01:17:49,679 --> 01:17:53,340
+também precisa de aprender ou gostava de
+
+1904
+01:17:51,780 --> 01:17:55,440
+aprender ou que tu gostavas que ele
+
+1905
+01:17:53,340 --> 01:17:57,960
+aprendesse e portanto partilhei esse
+
+1906
+01:17:55,440 --> 01:18:00,300
+episódio com essa pessoa e nós para a
+
+1907
+01:17:57,960 --> 01:18:02,280
+semana estamos de volta convidado é mais
+
+1908
+01:18:00,300 --> 01:18:10,359
+ou menos obrigada
+
+1909
+01:18:02,280 --> 01:18:10,359
+[Música]
+
+1910
+01:18:20,290 --> 01:18:23,409
+[Música]
+

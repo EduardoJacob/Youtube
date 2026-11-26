@@ -1,0 +1,11 @@
+#284 A ECONOMIA CIRCULAR NÃO FUNCIONA c Ricardo Morgado
+1. Economia Circular versus Modelo Linear: A distinção entre a lógica de extrair-usar-descartar e os modelos de reutilização e reciclagem.
+2. Incentivos Financeiros como Motor Principal: O papel do preço e da rentabilidade na adoção de práticas circulares, superando apenas a consciência ecológica.
+3. Reciclagem versus Recondicionamento: A diferença entre processar materiais para novos produtos e estender a vida útil de produtos eletrónicos e outros.
+4. Adaptação dos Modelos de Negócio das Marcas: Como grandes empresas integram programas de trade-in, reparação e venda de produtos recondicionados.
+5. Evolução da Startup Lupa OS: O caso de estudo da empresa que passou de livros escolares para soluções empresariais de circularidade.
+6. Necessidade de Sistemas ERP Específicos: A criação de software especializado para gerir fluxos complexos e produtos únicos na economia circular.
+7. Integração de Inteligência Artificial: O uso de IA para acelerar operações como a avaliação de inventário e gestão de chamadas em centros de suporte.
+8. Impacto da Escassez de Recursos Geopolíticos: Como a restrição de acesso a matérias-primas obriga as economias a reestruturarem-se para circularidade.
+9. Desafios entre Startups e Negócios Estáveis: A diferença na escalabilidade, risco e ciclo de vendas entre criar um produto inovador versus prestar serviços.
+10. Tendências de Consumo e Geração Z: O aumento do interesse em produtos recondicionados e a mudança no comportamento de compra dos consumidores mais jovens.

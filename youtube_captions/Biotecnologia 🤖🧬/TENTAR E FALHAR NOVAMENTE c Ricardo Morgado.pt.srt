@@ -1,0 +1,3640 @@
+1
+00:00:00,000 --> 00:00:02,880
+Olha, mas eu eu acho que esta história
+
+2
+00:00:01,560 --> 00:00:04,160
+do Book in Loop OS é engraçada,
+
+3
+00:00:02,880 --> 00:00:05,680
+especialmente em contexto para as
+
+4
+00:00:04,160 --> 00:00:08,040
+pessoas que não conhecem a história
+
+5
+00:00:05,680 --> 00:00:11,240
+inicial, que tem a ver com não é o o
+
+6
+00:00:08,040 --> 00:00:11,800
+Loop OS, é o Book in Loop.
+
+7
+00:00:11,240 --> 00:00:13,760
+>> Hum.
+
+8
+00:00:11,800 --> 00:00:16,760
+>> Foi assim que esta história começou.
+
+9
+00:00:13,760 --> 00:00:18,800
+No fundo com verem um desperdício
+
+10
+00:00:16,760 --> 00:00:20,560
+gigantesco das famílias portuguesas que
+
+11
+00:00:18,800 --> 00:00:22,680
+era na altura em que se gastava
+
+12
+00:00:20,560 --> 00:00:23,360
+centenas de euros em livros
+
+13
+00:00:22,680 --> 00:00:24,720
+>> Sim.
+
+14
+00:00:23,360 --> 00:00:26,560
+>> para a escola
+
+15
+00:00:24,720 --> 00:00:27,480
+todo o início do semestre, todo o início
+
+16
+00:00:26,560 --> 00:00:29,040
+do ano.
+
+17
+00:00:27,480 --> 00:00:31,280
+O ano letivo ia começar e lá iam as
+
+18
+00:00:29,040 --> 00:00:33,880
+famílias todas comprar os livros.
+
+19
+00:00:31,280 --> 00:00:36,360
+Ah, os livros todos novos e depois no
+
+20
+00:00:33,880 --> 00:00:37,800
+final do ano os livros novos perdiam-se,
+
+21
+00:00:36,360 --> 00:00:39,320
+ficavam em casa, ficavam, muitas vezes
+
+22
+00:00:37,800 --> 00:00:40,400
+ficavam guardados em casa, não é?
+
+23
+00:00:39,320 --> 00:00:42,080
+>> Sim. Nós
+
+24
+00:00:40,400 --> 00:00:43,200
+>> E vocês montaram um sistema no fundo que
+
+25
+00:00:42,080 --> 00:00:44,200
+permitia essa troca.
+
+26
+00:00:43,200 --> 00:00:46,360
+>> de livros usados. Eu ainda tenho lá
+
+27
+00:00:44,200 --> 00:00:47,880
+alguns vossos. O
+
+28
+00:00:46,360 --> 00:00:50,960
+>> Pois devias ter dado ao Book in Loop.
+
+29
+00:00:47,880 --> 00:00:53,280
+>> Nós lançamos a em 2016 ou 2017 a a Book
+
+30
+00:00:50,960 --> 00:00:56,520
+in Loop, que foi na altura fundada por
+
+31
+00:00:53,280 --> 00:00:58,000
+dois dos meus dos meus dos meus sócios,
+
+32
+00:00:56,520 --> 00:00:59,280
+ah, que na altura estavam a sair da da
+
+33
+00:00:58,000 --> 00:01:01,280
+escola secundária, o Manuel e o
+
+34
+00:00:59,280 --> 00:01:02,800
+Bernardo, ah, e perceberam que havia ali
+
+35
+00:01:01,280 --> 00:01:04,239
+uma coisa que não fazia muito sentido,
+
+36
+00:01:02,800 --> 00:01:06,720
+que era todos os todos os anos era
+
+37
+00:01:04,239 --> 00:01:08,680
+preciso gastar 200 euros em em manuais
+
+38
+00:01:06,720 --> 00:01:09,960
+escolares, quando esses livros por lei
+
+39
+00:01:08,680 --> 00:01:11,680
+tinham que ser adotados durante seis
+
+40
+00:01:09,960 --> 00:01:13,520
+anos e as taxas de reutilização eram
+
+41
+00:01:11,680 --> 00:01:14,920
+baixíssimas. Então o Book in Loop era
+
+42
+00:01:13,520 --> 00:01:16,680
+uma ideia super simples.
+
+43
+00:01:14,920 --> 00:01:18,400
+>> também de x em x tempo aquilo era
+
+44
+00:01:16,680 --> 00:01:19,760
+preciso atualizar o manual, pá.
+
+45
+00:01:18,400 --> 00:01:20,960
+>> As editoras tentaram fazer tudo o que
+
+46
+00:01:19,760 --> 00:01:22,800
+puderam para nos deitar abaixo na
+
+47
+00:01:20,960 --> 00:01:24,480
+altura, ah, depois acabaram por ganhar o
+
+48
+00:01:22,800 --> 00:01:26,800
+jogo de outra forma, mas lá podemos
+
+49
+00:01:24,480 --> 00:01:28,680
+podemos ir lá mais à frente. Mas
+
+50
+00:01:26,800 --> 00:01:30,000
+>> Claro, vocês estavam a a roubar a mexer
+
+51
+00:01:28,680 --> 00:01:31,360
+no queijo deles.
+
+52
+00:01:30,000 --> 00:01:32,560
+>> Mas era uma ideia tão simples quanto com
+
+53
+00:01:31,360 --> 00:01:35,520
+uma aplicação com a aplicação da Book in
+
+54
+00:01:32,560 --> 00:01:37,160
+Loop, eu apontando para o livro, o
+
+55
+00:01:35,520 --> 00:01:38,320
+no para o código de barras, o livro
+
+56
+00:01:37,160 --> 00:01:39,800
+conseguia saber se esse livro ainda era
+
+57
+00:01:38,320 --> 00:01:41,840
+utilizado no próximo ano ou não e se o
+
+58
+00:01:39,800 --> 00:01:43,800
+podia vender e podia portanto vender os
+
+59
+00:01:41,840 --> 00:01:44,040
+livros e comprar os do ano os do ano
+
+60
+00:01:43,800 --> 00:01:46,160
+seguinte.
+
+61
+00:01:44,040 --> 00:01:47,800
+>> A ideia é simples e não só era simples,
+
+62
+00:01:46,160 --> 00:01:49,360
+como eu garanto que milhares de
+
+63
+00:01:47,800 --> 00:01:51,520
+portugueses tiveram essa ideia. E esta é
+
+64
+00:01:49,360 --> 00:01:53,200
+daquelas típicas ideias
+
+65
+00:01:51,520 --> 00:01:55,480
+que nós na Alise e Põe recebemos de vez
+
+66
+00:01:53,200 --> 00:01:56,480
+em quando, não é? Esta já não, porque já
+
+67
+00:01:55,480 --> 00:01:58,560
+vamos ver porquê, porque já foi
+
+68
+00:01:56,480 --> 00:02:01,400
+resolvido o problema, mas outras tipo
+
+69
+00:01:58,560 --> 00:02:02,880
+esta que é recorrentemente há uma ideia.
+
+70
+00:02:01,400 --> 00:02:04,760
+E tu quando analisas a ideia, a ideia
+
+71
+00:02:02,880 --> 00:02:06,240
+faz sentido, tu acabaste de explicar,
+
+72
+00:02:04,760 --> 00:02:08,280
+pá, a ideia dos livros fazia todo o
+
+73
+00:02:06,240 --> 00:02:10,320
+sentido, mas quantas pessoas e quantas
+
+74
+00:02:08,280 --> 00:02:11,640
+startups tentaram lançar
+
+75
+00:02:10,320 --> 00:02:13,600
+essa solução?
+
+76
+00:02:11,640 --> 00:02:14,520
+E nenhuma conseguiu.
+
+77
+00:02:13,600 --> 00:02:15,959
+>> Pois, não não
+
+78
+00:02:14,520 --> 00:02:17,400
+>> in Loop houve uma altura que estava
+
+79
+00:02:15,959 --> 00:02:18,840
+bastante viral em Portugal, não é,
+
+80
+00:02:17,400 --> 00:02:20,520
+bastante grande
+
+81
+00:02:18,840 --> 00:02:22,240
+e conseguiu.
+
+82
+00:02:20,520 --> 00:02:24,800
+Mas muitas não conseguiram, não é?
+
+83
+00:02:22,240 --> 00:02:27,160
+>> Certo, eu não tenho dúvidas que o
+
+84
+00:02:24,800 --> 00:02:28,280
+conseguiram porque o modelo era simples
+
+85
+00:02:27,160 --> 00:02:32,080
+de utilizar,
+
+86
+00:02:28,280 --> 00:02:33,680
+era vantajoso para todos e a operação
+
+87
+00:02:32,080 --> 00:02:35,080
+era era exequível.
+
+88
+00:02:33,680 --> 00:02:36,800
+>> Ou seja, é pá, o mérito não está na
+
+89
+00:02:35,080 --> 00:02:37,000
+ideia, nunca, não é? Já já falamos muito
+
+90
+00:02:36,800 --> 00:02:39,040
+sobre isso.
+
+91
+00:02:37,000 --> 00:02:40,440
+>> ideia, a ideia dos bancos, os bancos de
+
+92
+00:02:39,040 --> 00:02:42,080
+reutilização
+
+93
+00:02:40,440 --> 00:02:43,080
+>> haviam todos os todos os concelhos nos
+
+94
+00:02:42,080 --> 00:02:44,160
+bancos de reutilização.
+
+95
+00:02:43,080 --> 00:02:46,160
+>> ela tinha boa história, porque aquela
+
+96
+00:02:44,160 --> 00:02:46,880
+foi o primeiro, a primeira contratação
+
+97
+00:02:46,160 --> 00:02:48,400
+da empresa.
+
+98
+00:02:46,880 --> 00:02:49,120
+>> Verdade, eu na altura o
+
+99
+00:02:48,400 --> 00:02:52,200
+>> causa disso.
+
+100
+00:02:49,120 --> 00:02:54,840
+>> fui contratado quando o o Bernardo fez
+
+101
+00:02:52,200 --> 00:02:55,040
+18 anos. Ah, e convenceu-me a deixar a
+
+102
+00:02:54,840 --> 00:02:56,720
+minha
+
+103
+00:02:55,040 --> 00:02:57,680
+>> Tu tinhas 18 anos, agora já podes
+
+104
+00:02:56,720 --> 00:02:59,320
+contratar alguém.
+
+105
+00:02:57,680 --> 00:03:00,880
+>> Quando exatamente, com 18 anos já posso
+
+106
+00:02:59,320 --> 00:03:03,200
+contratar, já tenho possibilidade para
+
+107
+00:03:00,880 --> 00:03:05,160
+isso. Convenceu-me a a deixar a minha a
+
+108
+00:03:03,200 --> 00:03:06,400
+minha carreira recente, mas já era já lá
+
+109
+00:03:05,160 --> 00:03:08,560
+estava há alguns anos na indústria
+
+110
+00:03:06,400 --> 00:03:10,160
+farmacêutica para para ir vender livros.
+
+111
+00:03:08,560 --> 00:03:11,560
+Ah, na altura não foi fácil explicar aos
+
+112
+00:03:10,160 --> 00:03:13,040
+meus pais, mas eles
+
+113
+00:03:11,560 --> 00:03:14,880
+>> Quer dizer, tu estavas a vender
+
+114
+00:03:13,040 --> 00:03:16,680
+medicamentos, passaste a vender livros.
+
+115
+00:03:14,880 --> 00:03:18,080
+>> Eu comecei na parte da produção, para
+
+116
+00:03:16,680 --> 00:03:20,640
+investigação, produção, depois estava na
+
+117
+00:03:18,080 --> 00:03:21,440
+parte de de de venda de medicamentos,
+
+118
+00:03:20,640 --> 00:03:23,760
+ah, não é?
+
+119
+00:03:21,440 --> 00:03:25,800
+>> e foste vender em vez de vender
+
+120
+00:03:23,760 --> 00:03:26,400
+medicamentos novos, foste vender livros
+
+121
+00:03:25,800 --> 00:03:27,800
+velhos.
+
+122
+00:03:26,400 --> 00:03:28,680
+>> É verdade, muito interessante.
+
+123
+00:03:27,800 --> 00:03:29,959
+>> Livros usados.
+
+124
+00:03:28,680 --> 00:03:31,760
+>> Mas pronto, por que é que a história é
+
+125
+00:03:29,959 --> 00:03:33,280
+interessante? Porque às tantas, depois
+
+126
+00:03:31,760 --> 00:03:34,720
+de andarem a batalhar durante vários
+
+127
+00:03:33,280 --> 00:03:36,480
+anos com o mercado,
+
+128
+00:03:34,720 --> 00:03:37,760
+fizeram uma grande parceria com o
+
+129
+00:03:36,480 --> 00:03:39,160
+Continente, não é engano, não é? Foi uma
+
+130
+00:03:37,760 --> 00:03:40,760
+das coisas que deu um grande boost de
+
+131
+00:03:39,160 --> 00:03:41,720
+recolha de livros.
+
+132
+00:03:40,760 --> 00:03:43,680
+>> As pessoas podiam entregar os livros em
+
+133
+00:03:41,720 --> 00:03:45,160
+qualquer loja Continente.
+
+134
+00:03:43,680 --> 00:03:46,800
+>> Pronto, e este é um tema interessante
+
+135
+00:03:45,160 --> 00:03:48,239
+para a nossa questão, ah, a nossa
+
+136
+00:03:46,800 --> 00:03:49,680
+discussão circular,
+
+137
+00:03:48,239 --> 00:03:51,120
+que é esse é o problema, era o problema
+
+138
+00:03:49,680 --> 00:03:52,320
+do negócio, foi o que o Continente
+
+139
+00:03:51,120 --> 00:03:54,520
+resolveu.
+
+140
+00:03:52,320 --> 00:03:56,080
+É no canal a distribuição, a recolha,
+
+141
+00:03:54,520 --> 00:03:57,880
+analisar os livros, dizer às pessoas que
+
+142
+00:03:56,080 --> 00:04:00,880
+têm que deixar em algum sítio.
+
+143
+00:03:57,880 --> 00:04:02,480
+Toda aquela logística, não é? Cansativa.
+
+144
+00:04:00,880 --> 00:04:04,840
+Ah, e que o Continente vos ajudou a
+
+145
+00:04:02,480 --> 00:04:06,440
+resolver um parcialmente, porque também
+
+146
+00:04:04,840 --> 00:04:07,959
+não teriam se juntado se já não houvesse
+
+147
+00:04:06,440 --> 00:04:09,840
+aqui uma atração interessante.
+
+148
+00:04:07,959 --> 00:04:11,360
+>> Sim, sim, sim. O Continente que permitiu
+
+149
+00:04:09,840 --> 00:04:13,959
+foi que em qualquer lado as pessoas
+
+150
+00:04:11,360 --> 00:04:15,680
+pudessem ir a um Continente e levavam um
+
+151
+00:04:13,959 --> 00:04:17,079
+código, e lá no no serviço de apoio ao
+
+152
+00:04:15,680 --> 00:04:19,640
+cliente podiam deixar
+
+153
+00:04:17,079 --> 00:04:21,519
+as caixas com os livros. Nós recolhíamos
+
+154
+00:04:19,640 --> 00:04:23,160
+aquilo tudo, ah, e depois ia para o
+
+155
+00:04:21,519 --> 00:04:25,000
+centro logístico para ser analisado,
+
+156
+00:04:23,160 --> 00:04:27,640
+separado, etc., para depois preparar as
+
+157
+00:04:25,000 --> 00:04:28,840
+encomendas para o ano letivo seguinte.
+
+158
+00:04:27,640 --> 00:04:30,080
+>> OK. O que é que vocês faziam? Vocês
+
+159
+00:04:28,840 --> 00:04:31,840
+recolhiam aquilo tudo, mandavam tudo
+
+160
+00:04:30,080 --> 00:04:33,440
+para um armazém, depois tinha um gajo a
+
+161
+00:04:31,840 --> 00:04:35,000
+folhear os livros todos e outro com uma
+
+162
+00:04:33,440 --> 00:04:37,600
+borracha a apagar os exercícios.
+
+163
+00:04:35,000 --> 00:04:39,360
+>> Mas não apagavam os livros. Os livros já
+
+164
+00:04:37,600 --> 00:04:40,680
+não tinham espaços para escrever,
+
+165
+00:04:39,360 --> 00:04:41,800
+exatamente por isso havia os livros de
+
+166
+00:04:40,680 --> 00:04:43,000
+exercício, que isso era uma coisa à
+
+167
+00:04:41,800 --> 00:04:45,040
+parte, mas os manuais escolares já não
+
+168
+00:04:43,000 --> 00:04:46,200
+tinham parte para para escrever. Mas
+
+169
+00:04:45,040 --> 00:04:48,520
+sim, tinha um processo que era
+
+170
+00:04:46,200 --> 00:04:50,000
+certificado pela Universidade de Aveiro
+
+171
+00:04:48,520 --> 00:04:51,080
+para nós selecionarmos livros que
+
+172
+00:04:50,000 --> 00:04:53,160
+estavam em bom estado, estavam em mau
+
+173
+00:04:51,080 --> 00:04:54,160
+estado, se o livro estivesse
+
+174
+00:04:53,160 --> 00:04:55,919
+Sim, na altura foi a Universidade de
+
+175
+00:04:54,160 --> 00:04:57,840
+Aveiro.
+
+176
+00:04:55,919 --> 00:04:59,720
+Não, não, o processo era certificado
+
+177
+00:04:57,840 --> 00:05:01,480
+pela Universidade de Aveiro, mas não era
+
+178
+00:04:59,720 --> 00:05:02,640
+era no armazém de Aveiro. Foi no armazém
+
+179
+00:05:01,480 --> 00:05:04,680
+e nós tivemos vários parceiros
+
+180
+00:05:02,640 --> 00:05:07,440
+logísticos, o último penso que foi o
+
+181
+00:05:04,680 --> 00:05:09,960
+CTT, que foi quem quem fazia o o
+
+182
+00:05:07,440 --> 00:05:12,400
+processo. Mas depois esse negócio, de um
+
+183
+00:05:09,960 --> 00:05:14,960
+dia para o outro acabou.
+
+184
+00:05:12,400 --> 00:05:14,960
+Porque
+
+185
+00:05:15,000 --> 00:05:20,000
+porque uma medida política, ah,
+
+186
+00:05:17,560 --> 00:05:22,320
+em 2019 fez com que os manuais escolares
+
+187
+00:05:20,000 --> 00:05:23,880
+passassem a ser gratuitos para todos os
+
+188
+00:05:22,320 --> 00:05:25,480
+alunos do primeiro ao 12º ano.
+
+189
+00:05:23,880 --> 00:05:27,480
+>> Portanto, o governo destruiu, roubou-vos
+
+190
+00:05:25,480 --> 00:05:29,919
+a ideia, não
+
+191
+00:05:27,480 --> 00:05:32,000
+>> O O governo resolveu um problema que nós
+
+192
+00:05:29,919 --> 00:05:32,960
+tínhamos identificado. Ah, e obviamente
+
+193
+00:05:32,000 --> 00:05:34,480
+que
+
+194
+00:05:32,960 --> 00:05:36,280
+para nós, ah,
+
+195
+00:05:34,480 --> 00:05:37,919
+pera aí, ele resolveu um problema e
+
+196
+00:05:36,280 --> 00:05:40,520
+criou outro.
+
+197
+00:05:37,919 --> 00:05:42,720
+Porque resolveu o problema de que as
+
+198
+00:05:40,520 --> 00:05:45,000
+pessoas passassem a ter acesso a livros
+
+199
+00:05:42,720 --> 00:05:46,720
+mais baratos. Mais barato do que grátis
+
+200
+00:05:45,000 --> 00:05:49,320
+Não há, é? Não é?
+
+201
+00:05:46,720 --> 00:05:51,040
+Pronto, mas mas criou outro que
+
+202
+00:05:49,320 --> 00:05:52,680
+provavelmente agora os livros já não são
+
+203
+00:05:51,040 --> 00:05:54,320
+tão aproveitados.
+
+204
+00:05:52,680 --> 00:05:56,160
+>> Não, porque criou paralelamente criou
+
+205
+00:05:54,320 --> 00:05:56,480
+também um um sistema de reutilização.
+
+206
+00:05:56,160 --> 00:05:59,200
+>> OK.
+
+207
+00:05:56,480 --> 00:06:02,320
+>> Mas na na na na nas escolas. Eu não sei
+
+208
+00:05:59,200 --> 00:06:03,520
+taxas mas mas as duas medidas estavam
+
+209
+00:06:02,320 --> 00:06:04,720
+>> os teus livros deste ano não
+
+210
+00:06:03,520 --> 00:06:05,120
+>> entregar não recebe o próximo ano,
+
+211
+00:06:04,720 --> 00:06:05,440
+exatamente.
+
+212
+00:06:05,120 --> 00:06:06,320
+>> OK.
+
+213
+00:06:05,440 --> 00:06:08,080
+>> E portanto eu acho que resolveram o
+
+214
+00:06:06,320 --> 00:06:10,400
+problema, mas de facto para nós que é
+
+215
+00:06:08,080 --> 00:06:12,480
+uma startup com dois ou três anos, que
+
+216
+00:06:10,400 --> 00:06:14,480
+achava que tinha encontrado ali um
+
+217
+00:06:12,480 --> 00:06:15,600
+modelo de negócio que crescia de ano
+
+218
+00:06:14,480 --> 00:06:18,240
+para ano, para ter uma noção, nós no
+
+219
+00:06:15,600 --> 00:06:20,160
+primeiro ano recompramos a a parte dos
+
+220
+00:06:18,240 --> 00:06:23,000
+nossos investidores, ou seja, no final
+
+221
+00:06:20,160 --> 00:06:27,200
+do primeiro ano de operação eh o negócio
+
+222
+00:06:23,000 --> 00:06:28,600
+era de facto muito rentável, eh e
+
+223
+00:06:27,200 --> 00:06:30,120
+e de um momento para o outro deixamos
+
+224
+00:06:28,600 --> 00:06:30,600
+deixamos de ter esse deixamos de ter
+
+225
+00:06:30,120 --> 00:06:31,760
+mercado.
+
+226
+00:06:30,600 --> 00:06:33,000
+>> Espera, mas como é que era rentável se
+
+227
+00:06:31,760 --> 00:06:34,000
+vocês estavam a vender coisas velhas?
+
+228
+00:06:33,000 --> 00:06:35,240
+Explica lá isso. Como é que o vosso
+
+229
+00:06:34,000 --> 00:06:38,680
+negócio era rentável?
+
+230
+00:06:35,240 --> 00:06:40,960
+>> Era fácil, nós comprávamos os livros eh
+
+231
+00:06:38,680 --> 00:06:42,440
+20% do PVP.
+
+232
+00:06:40,960 --> 00:06:43,840
+>> Ou seja, eu comprava um livro comprava
+
+233
+00:06:42,440 --> 00:06:45,720
+um livro a 100
+
+234
+00:06:43,840 --> 00:06:47,680
+e depois usei-o durante o ano inteiro e
+
+235
+00:06:45,720 --> 00:06:51,040
+no final do ano e vendo-vos a 20.
+
+236
+00:06:47,680 --> 00:06:56,400
+>> Exatamente. Eh ou seja, 20% do do do do
+
+237
+00:06:51,040 --> 00:06:59,640
+PVP eh e depois nós eh vendíamos a 40%
+
+238
+00:06:56,400 --> 00:07:01,760
+do PVP. Portanto, ficamos com 20% eh da
+
+239
+00:06:59,640 --> 00:07:03,640
+da margem de um de um de um de um livro,
+
+240
+00:07:01,760 --> 00:07:04,360
+ou seja, 4 euros por livro, mais ou
+
+241
+00:07:03,640 --> 00:07:08,120
+menos.
+
+242
+00:07:04,360 --> 00:07:08,720
+Eh e e e portanto era um era um modelo
+
+243
+00:07:08,120 --> 00:07:09,880
+perfeitamente
+
+244
+00:07:08,720 --> 00:07:11,400
+>> é uma questão de escola, não é?
+
+245
+00:07:09,880 --> 00:07:12,000
+>> É uma questão de número de livros.
+
+246
+00:07:11,400 --> 00:07:13,720
+>> Exato.
+
+247
+00:07:12,000 --> 00:07:15,760
+>> logístico, não há processo logístico
+
+248
+00:07:13,720 --> 00:07:17,880
+mais barato do que tratar papel,
+
+249
+00:07:15,760 --> 00:07:20,000
+portanto, todos os dias eh os jornais e
+
+250
+00:07:17,880 --> 00:07:22,000
+as revistas vão e vêm, portanto, o custo
+
+251
+00:07:20,000 --> 00:07:23,160
+logístico da da operação era era
+
+252
+00:07:22,000 --> 00:07:25,440
+relativamente
+
+253
+00:07:23,160 --> 00:07:28,160
+baixo. Eh como era uma operação super
+
+254
+00:07:25,440 --> 00:07:30,680
+consolidada, ou seja, havia a recolha
+
+255
+00:07:28,160 --> 00:07:32,240
+entre junho e julho e depois a a
+
+256
+00:07:30,680 --> 00:07:33,040
+distribuição das encomendas em setembro.
+
+257
+00:07:32,240 --> 00:07:34,480
+>> itens, não é?
+
+258
+00:07:33,040 --> 00:07:37,080
+>> São poucos são poucas referências,
+
+259
+00:07:34,480 --> 00:07:41,000
+portanto, eh era um negócio eh
+
+260
+00:07:37,080 --> 00:07:43,440
+mesmo muito eh muito
+
+261
+00:07:41,000 --> 00:07:46,080
+eh não não não vou dizer simples, mas
+
+262
+00:07:43,440 --> 00:07:48,440
+eh, eh, que bastante
+
+263
+00:07:46,080 --> 00:07:49,160
+exequível. Eh, mas pronto.
+
+264
+00:07:48,440 --> 00:07:49,800
+>> Bom.
+
+265
+00:07:49,160 --> 00:07:50,640
+>> Era um bom negócio.
+
+266
+00:07:49,800 --> 00:07:52,280
+>> Era um bom negócio.
+
+267
+00:07:50,640 --> 00:07:54,120
+>> Era um negócio que resolvia um problema
+
+268
+00:07:52,280 --> 00:07:55,920
+real da sociedade, não é? Resolvia um
+
+269
+00:07:54,120 --> 00:07:57,680
+problema às pessoas para terem acesso a
+
+270
+00:07:55,920 --> 00:07:58,819
+conhecimento e dava dinheiro.
+
+271
+00:07:57,680 --> 00:07:59,920
+>> Sim. Era um bom negócio. E nós
+
+272
+00:07:58,819 --> 00:08:01,240
+[limpando a garganta] quando começamos,
+
+273
+00:07:59,920 --> 00:08:02,720
+quando nós começamos não tínhamos noção
+
+274
+00:08:01,240 --> 00:08:03,760
+que estávamos a fazer economia circular
+
+275
+00:08:02,720 --> 00:08:05,960
+ou o que é que fosse. Nós estávamos a
+
+276
+00:08:03,760 --> 00:08:07,160
+resolver o problema dos livros escolares
+
+277
+00:08:05,960 --> 00:08:08,120
+e era esse o
+
+278
+00:08:07,160 --> 00:08:09,440
+o objetivo.
+
+279
+00:08:08,120 --> 00:08:11,800
+>> problema que vocês estavam a resolver
+
+280
+00:08:09,440 --> 00:08:13,320
+não era economia circular. O vosso pitch
+
+281
+00:08:11,800 --> 00:08:15,040
+não era dizer a uma família: "Olha,
+
+282
+00:08:13,320 --> 00:08:16,400
+agora vamos salvar o planeta juntos
+
+283
+00:08:15,040 --> 00:08:18,560
+enquanto tu vais continuar a gastar 200
+
+284
+00:08:16,400 --> 00:08:20,040
+euros por ano em livro". Não é. Vais
+
+285
+00:08:18,560 --> 00:08:22,000
+deixar de gastar 200 euros por ano e
+
+286
+00:08:20,040 --> 00:08:23,000
+vais gastar 100 ou 80, né?
+
+287
+00:08:22,000 --> 00:08:24,640
+>> É. Ok.
+
+288
+00:08:23,000 --> 00:08:25,040
+>> Pois. Neste caso não era 100 ou 80, até
+
+289
+00:08:24,640 --> 00:08:25,720
+era menos.
+
+290
+00:08:25,040 --> 00:08:26,919
+>> Era 40 mais ou menos.
+
+291
+00:08:25,720 --> 00:08:28,800
+>> Mas aqui também é uma lição
+
+292
+00:08:26,919 --> 00:08:31,440
+interessante, eh,
+
+293
+00:08:28,800 --> 00:08:32,960
+aqui está um um tema interessante que é
+
+294
+00:08:31,440 --> 00:08:34,320
+como é que uma externalidade, uma
+
+295
+00:08:32,960 --> 00:08:35,919
+decisão, neste caso foi uma decisão
+
+296
+00:08:34,320 --> 00:08:37,680
+política, não é?
+
+297
+00:08:35,919 --> 00:08:38,479
+Eh, acaba com o negócio. Destrói o
+
+298
+00:08:37,680 --> 00:08:40,039
+negócio completamente.
+
+299
+00:08:38,479 --> 00:08:42,120
+>> Sim. Eh, às vezes é uma decisão
+
+300
+00:08:40,039 --> 00:08:44,200
+tecnológica, não é? Eh, uma Google
+
+301
+00:08:42,120 --> 00:08:46,080
+qualquer da vida lançar um
+
+302
+00:08:44,200 --> 00:08:46,960
+uma funcionalidade e arrebenta com
+
+303
+00:08:46,080 --> 00:08:48,480
+>> Ou concorrência.
+
+304
+00:08:46,960 --> 00:08:51,240
+>> com dezenas de startups, não é?
+
+305
+00:08:48,480 --> 00:08:53,520
+>> Às vezes é só fotografia a cores ou
+
+306
+00:08:51,240 --> 00:08:54,680
+ou uma impressora ou um gajo inventa uma
+
+307
+00:08:53,520 --> 00:08:56,440
+prensa.
+
+308
+00:08:54,680 --> 00:08:58,080
+>> Aprendemos, eh,
+
+309
+00:08:56,440 --> 00:08:59,120
+na altura e na altura ficamos um bocado:
+
+310
+00:08:58,080 --> 00:08:59,880
+"Agora o que é que vamos fazer agora,
+
+311
+00:08:59,120 --> 00:09:01,120
+não é?"
+
+312
+00:08:59,880 --> 00:09:03,560
+>> Ou seja, o gajo pode ter um negócio
+
+313
+00:09:01,120 --> 00:09:05,480
+excelente, a funcionar tudo bem.
+
+314
+00:09:03,560 --> 00:09:05,880
+E de repente
+
+315
+00:09:05,480 --> 00:09:07,040
+acabou.
+
+316
+00:09:05,880 --> 00:09:09,680
+>> E não só, sabes? Há uma característica
+
+317
+00:09:07,040 --> 00:09:12,120
+muito interessante na área dos livros e
+
+318
+00:09:09,680 --> 00:09:14,200
+do papel e da impressão do papel que é
+
+319
+00:09:12,120 --> 00:09:16,160
+um negócio que está constantemente a
+
+320
+00:09:14,200 --> 00:09:18,160
+levar porrada. É uma cena incrível. Eh,
+
+321
+00:09:16,160 --> 00:09:20,800
+se tu fores ver desde o Gutenberg, desde
+
+322
+00:09:18,160 --> 00:09:22,360
+os os os monges, né, que escreviam,
+
+323
+00:09:20,800 --> 00:09:24,720
+depois o Gutenberg, é pá, se tu fores
+
+324
+00:09:22,360 --> 00:09:25,600
+ver todas as evoluções até à Amazon,
+
+325
+00:09:24,720 --> 00:09:27,440
+até à
+
+326
+00:09:25,600 --> 00:09:28,920
+Book in Loop, né? Pá, os livros estão,
+
+327
+00:09:27,440 --> 00:09:30,080
+parece aquela coisa do, ah, os livros já
+
+328
+00:09:28,920 --> 00:09:31,360
+não há nada a inventar. E
+
+329
+00:09:30,080 --> 00:09:34,920
+recorrentemente começam a aparecer
+
+330
+00:09:31,360 --> 00:09:36,240
+negócios, mas um a maior loja do mundo
+
+331
+00:09:34,920 --> 00:09:36,760
+começou a vender livros.
+
+332
+00:09:36,240 --> 00:09:37,960
+>> E e
+
+333
+00:09:36,760 --> 00:09:40,160
+>> O livro é uma coisa muito interessante.
+
+334
+00:09:37,960 --> 00:09:41,760
+>> Sim, nós, é, aliás, a única
+
+335
+00:09:40,160 --> 00:09:43,520
+a única semelhança que temos até hoje
+
+336
+00:09:41,760 --> 00:09:44,120
+com a Amazon, é que começamos pelo
+
+337
+00:09:43,520 --> 00:09:45,320
+>> pelos livros.
+
+338
+00:09:44,120 --> 00:09:47,160
+>> pelos livros, pelos livros. [risadas]
+
+339
+00:09:45,320 --> 00:09:48,000
+Então, também nós também vendemos livros
+
+340
+00:09:47,160 --> 00:09:49,120
+no Bital, que na loja
+
+341
+00:09:48,000 --> 00:09:51,000
+>> Também vendemos livros no Bital, que
+
+342
+00:09:49,120 --> 00:09:52,280
+vendemos o Pense em Grande Faz Agora e
+
+343
+00:09:51,000 --> 00:09:53,080
+vendemos o Aprender a Aprender a
+
+344
+00:09:52,280 --> 00:09:55,000
+Aprender com a Natureza.
+
+345
+00:09:53,080 --> 00:09:56,840
+>> E posso dizer que o mercado de livros
+
+346
+00:09:55,000 --> 00:10:00,000
+usados, não dos escolares, agora está a
+
+347
+00:09:56,840 --> 00:10:02,200
+crescer bastante na, ah, na Europa.
+
+348
+00:10:00,000 --> 00:10:04,000
+Lojas de, de livros usados digitais e e
+
+349
+00:10:02,200 --> 00:10:05,640
+até no próprio retalho, naquelas marcas
+
+350
+00:10:04,000 --> 00:10:07,080
+que nós estamos habituados a
+
+351
+00:10:05,640 --> 00:10:08,880
+ver. Aí é normal, é provável que
+
+352
+00:10:07,080 --> 00:10:09,920
+consigamos, que continuemos, começamos a
+
+353
+00:10:08,880 --> 00:10:10,960
+ver mais, mais modelos.
+
+354
+00:10:09,920 --> 00:10:11,880
+>> Vamos ver o renascimento das
+
+355
+00:10:10,960 --> 00:10:13,320
+alfarrabistas, sim.
+
+356
+00:10:11,880 --> 00:10:14,720
+>> É, exatamente.
+
+357
+00:10:13,320 --> 00:10:16,840
+>> É isso e depois escrever livros à mão,
+
+358
+00:10:14,720 --> 00:10:18,520
+ainda não viram essa trend? Compraste um
+
+359
+00:10:16,840 --> 00:10:19,520
+livro escrito à mão?
+
+360
+00:10:18,520 --> 00:10:19,720
+>> Não.
+
+361
+00:10:19,520 --> 00:10:21,080
+É?
+
+362
+00:10:19,720 --> 00:10:22,000
+>> Imagina comprares Os Maias escritos à
+
+363
+00:10:21,080 --> 00:10:22,600
+mão.
+
+364
+00:10:22,000 --> 00:10:24,160
+Deve ser grande cena.
+
+365
+00:10:22,600 --> 00:10:25,240
+>> Depende de quem é que, de quem é a
+
+366
+00:10:24,160 --> 00:10:26,400
+letra.
+
+367
+00:10:25,240 --> 00:10:27,280
+>> Imagina.
+
+368
+00:10:26,400 --> 00:10:29,640
+>> Se for do Mário
+
+369
+00:10:27,280 --> 00:10:30,960
+>> business. Olha aí mais um negócio.
+
+370
+00:10:29,640 --> 00:10:31,427
+Então, mas vamos lá destruir o negócio
+
+371
+00:10:30,960 --> 00:10:32,120
+outra vez, já destruímos
+
+372
+00:10:31,427 --> 00:10:33,600
+[limpando a garganta] algumas vezes.
+
+373
+00:10:32,120 --> 00:10:34,840
+Então, o Book in Loop, está tudo a
+
+374
+00:10:33,600 --> 00:10:36,880
+correr bem, vocês estão focados só
+
+375
+00:10:34,840 --> 00:10:38,440
+naquilo. Vem o governo e diz: "Bom,
+
+376
+00:10:36,880 --> 00:10:39,880
+agora vamos mudar aqui as regras e,
+
+377
+00:10:38,440 --> 00:10:41,080
+portanto, este Book in Loop deixa de ser
+
+378
+00:10:39,880 --> 00:10:42,680
+necessário porque as pessoas deixam os
+
+379
+00:10:41,080 --> 00:10:44,280
+livros nas escolas e as escolas é que
+
+380
+00:10:42,680 --> 00:10:45,839
+tratam disso tudo, dessa logística toda,
+
+381
+00:10:44,280 --> 00:10:47,160
+não precisam de ir ao Continente".
+
+382
+00:10:45,839 --> 00:10:48,680
+Isso dá uma trabalheira ter que levar os
+
+383
+00:10:47,160 --> 00:10:50,960
+livros para o Continente. E vocês, de um
+
+384
+00:10:48,680 --> 00:10:52,680
+dia para o outro, literalmente
+
+385
+00:10:50,960 --> 00:10:53,760
+porque assim, vocês ouvem a notícia,
+
+386
+00:10:52,680 --> 00:10:55,400
+depois aquilo ainda dá um tempo até
+
+387
+00:10:53,760 --> 00:10:55,960
+implementar a lei, mas tu sabes que vais
+
+388
+00:10:55,400 --> 00:10:57,520
+morrer, não é?
+
+389
+00:10:55,960 --> 00:10:59,839
+>> sim, sim, sim, nós tentamos, obviamente,
+
+390
+00:10:57,520 --> 00:11:00,720
+tivemos reuniões com o governo na
+
+391
+00:10:59,839 --> 00:11:02,760
+ah,
+
+392
+00:11:00,720 --> 00:11:04,240
+para, pelo menos, perceber como é que
+
+393
+00:11:02,760 --> 00:11:06,080
+parte da nossa,
+
+394
+00:11:04,240 --> 00:11:07,960
+do nosso know-how, da nossa tecnologia
+
+395
+00:11:06,080 --> 00:11:09,200
+ou não ser utilizada,
+
+396
+00:11:07,960 --> 00:11:11,800
+mas pronto, na,
+
+397
+00:11:09,200 --> 00:11:13,720
+na altura, não,
+
+398
+00:11:11,800 --> 00:11:15,760
+nós não, de facto, não, não sei se foi
+
+399
+00:11:13,720 --> 00:11:17,800
+essa a razão ou não, mas, de facto, as,
+
+400
+00:11:15,760 --> 00:11:18,960
+as, as,
+
+401
+00:11:17,800 --> 00:11:20,400
+ah,
+
+402
+00:11:18,960 --> 00:11:22,720
+as editoras tiveram aqui um papel muito
+
+403
+00:11:20,400 --> 00:11:24,120
+grande para fechar, para,
+
+404
+00:11:22,720 --> 00:11:25,839
+para que o,
+
+405
+00:11:24,120 --> 00:11:27,360
+para permitirem que o Estado fizesse,
+
+406
+00:11:25,839 --> 00:11:28,560
+fizesse este, este novo modelo, porque
+
+407
+00:11:27,360 --> 00:11:31,120
+para elas também,
+
+408
+00:11:28,560 --> 00:11:31,960
+ou seja, elas tiveram, em contrapartida,
+
+409
+00:11:31,120 --> 00:11:34,560
+ah,
+
+410
+00:11:31,960 --> 00:11:37,520
+garantir que todos os anos há uma cota
+
+411
+00:11:34,560 --> 00:11:39,520
+que é, que de de de compras de de de
+
+412
+00:11:37,520 --> 00:11:40,960
+livros que os que o Estado faz,
+
+413
+00:11:39,520 --> 00:11:42,640
+eh, e portanto, não sei se contará
+
+414
+00:11:40,960 --> 00:11:44,280
+contribuído ou não para nós podermos
+
+415
+00:11:42,640 --> 00:11:46,440
+estar no sistema, mas a verdade é que
+
+416
+00:11:44,280 --> 00:11:47,440
+não não
+
+417
+00:11:46,440 --> 00:11:49,080
+não
+
+418
+00:11:47,440 --> 00:11:51,280
+não fomos tidos nem nem achados.
+
+419
+00:11:49,080 --> 00:11:54,600
+>> formalidade. Mas diz-me uma coisa,
+
+420
+00:11:51,280 --> 00:11:56,160
+eh, este esta esta reciclagem, diremos
+
+421
+00:11:54,600 --> 00:11:58,120
+assim, dos livros, atingia qual
+
+422
+00:11:56,160 --> 00:12:00,000
+percentagem? Tens ideia?
+
+423
+00:11:58,120 --> 00:12:02,320
+>> Na altura quando
+
+424
+00:12:00,000 --> 00:12:05,200
+Na altura quando nós começamos, eh, os
+
+425
+00:12:02,320 --> 00:12:06,280
+dados que havia eram menos de 15% 15%.
+
+426
+00:12:05,200 --> 00:12:07,680
+Eu não sei, eu sei quantos nós estávamos
+
+427
+00:12:06,280 --> 00:12:08,720
+a circular, nós estávamos a circular no
+
+428
+00:12:07,680 --> 00:12:10,640
+no
+
+429
+00:12:08,720 --> 00:12:12,000
+no final estávamos cerca de 300.000
+
+430
+00:12:10,640 --> 00:12:13,640
+livros, uma coisa assim.
+
+431
+00:12:12,000 --> 00:12:14,280
+>> Tens ideia de qual era a
+
+432
+00:12:13,640 --> 00:12:16,640
+cota?
+
+433
+00:12:14,280 --> 00:12:18,240
+>> hum, milhões de livros. Não sei qual é
+
+434
+00:12:16,640 --> 00:12:19,600
+que era a cota, não
+
+435
+00:12:18,240 --> 00:12:21,800
+que nós tínhamos, não não sei. Mas sei
+
+436
+00:12:19,600 --> 00:12:24,400
+que nós começamos com o primeiro ano com
+
+437
+00:12:21,800 --> 00:12:25,840
+10 ou ou 20.000 livros e depois foi um
+
+438
+00:12:24,400 --> 00:12:26,800
+crescimento ano para ano
+
+439
+00:12:25,840 --> 00:12:27,960
+brutal.
+
+440
+00:12:26,800 --> 00:12:29,560
+>> Isto também é interessante, não é? Ou
+
+441
+00:12:27,960 --> 00:12:30,600
+seja, eh,
+
+442
+00:12:29,560 --> 00:12:32,280
+nós
+
+443
+00:12:30,600 --> 00:12:33,480
+nos negócios às vezes acontece aquela
+
+444
+00:12:32,280 --> 00:12:35,480
+coisa que é
+
+445
+00:12:33,480 --> 00:12:36,880
+tu tens incumbentes, tens empresas que
+
+446
+00:12:35,480 --> 00:12:37,839
+estão a ganhar dinheiro numa determinada
+
+447
+00:12:36,880 --> 00:12:39,560
+área
+
+448
+00:12:37,839 --> 00:12:41,520
+e depois chega alguém com uma ideia
+
+449
+00:12:39,560 --> 00:12:44,280
+disruptiva
+
+450
+00:12:41,520 --> 00:12:46,320
+e começa, porque encontra efetivamente
+
+451
+00:12:44,280 --> 00:12:49,120
+ali uma brecha no mercado
+
+452
+00:12:46,320 --> 00:12:51,200
+e começa a crescer e a ganhar, não é?
+
+453
+00:12:49,120 --> 00:12:52,720
+Portanto, e as empresas incumbentes não
+
+454
+00:12:51,200 --> 00:12:53,600
+acham que aquilo seja uma ameaça.
+
+455
+00:12:52,720 --> 00:12:54,440
+>> Não é relevante, é muito
+
+456
+00:12:53,600 --> 00:12:55,480
+>> Não é relevante, é muito pequeno.
+
+457
+00:12:54,440 --> 00:12:57,680
+>> Olha aquele rato.
+
+458
+00:12:55,480 --> 00:12:59,280
+>> Exatamente. Epa, quando o rato começa a
+
+459
+00:12:57,680 --> 00:13:00,000
+chegar à
+
+460
+00:12:59,280 --> 00:13:01,440
+ao estômago, não é?
+
+461
+00:13:00,000 --> 00:13:02,800
+>> Quando o o rato fica do tamanho de uma
+
+462
+00:13:01,440 --> 00:13:04,480
+capivara, já não dá para ignorar.
+
+463
+00:13:02,800 --> 00:13:07,160
+>> Pronto, aí já não dá para ignorar. E
+
+464
+00:13:04,480 --> 00:13:08,920
+efetivamente aí tomam-se medidas, eh,
+
+465
+00:13:07,160 --> 00:13:11,360
+disruptivas que podem alterar
+
+466
+00:13:08,920 --> 00:13:13,480
+completamente todo o negócio.
+
+467
+00:13:11,360 --> 00:13:14,600
+Eu não sei se aconteceu aqui uma coisa
+
+468
+00:13:13,480 --> 00:13:16,600
+desse tipo,
+
+469
+00:13:14,600 --> 00:13:19,520
+mas para isso vocês já teriam que ter um
+
+470
+00:13:16,600 --> 00:13:21,800
+volume bastante significativo
+
+471
+00:13:19,520 --> 00:13:23,240
+que valesse a pena às editoras, de
+
+472
+00:13:21,800 --> 00:13:26,000
+alguma forma,
+
+473
+00:13:23,240 --> 00:13:27,880
+dizer, OK, é melhor nós prescindirmos de
+
+474
+00:13:26,000 --> 00:13:29,800
+uma parte da
+
+475
+00:13:27,880 --> 00:13:31,800
+do negócio, não é?
+
+476
+00:13:29,800 --> 00:13:34,400
+Ou seja, haver uma parte que o que o que
+
+477
+00:13:31,800 --> 00:13:36,960
+o próprio governo vai reciclar
+
+478
+00:13:34,400 --> 00:13:38,120
+eh, do que eventualmente começarmos a
+
+479
+00:13:36,960 --> 00:13:41,320
+perder quase tudo, não é?
+
+480
+00:13:38,120 --> 00:13:43,640
+>> Eh, exato. E eu, pronto, já não não
+
+481
+00:13:41,320 --> 00:13:45,240
+não saiu com os termos finais de dessa
+
+482
+00:13:43,640 --> 00:13:46,720
+>> é que para o para o para o para o para o
+
+483
+00:13:45,240 --> 00:13:47,920
+consumidor foi ótimo.
+
+484
+00:13:46,720 --> 00:13:49,080
+Foi ótimo para o
+
+485
+00:13:47,920 --> 00:13:49,400
+>> Poupava
+
+486
+00:13:49,080 --> 00:13:49,840
+oito
+
+487
+00:13:49,400 --> 00:13:51,880
+>> Em vez de
+
+488
+00:13:49,840 --> 00:13:55,040
+>> poupava 80% com o Book in Loop, passou a
+
+489
+00:13:51,880 --> 00:13:55,640
+poupar 100% com com o estado.
+
+490
+00:13:55,040 --> 00:13:56,520
+Está bom?
+
+491
+00:13:55,640 --> 00:13:57,760
+>> Pagamos nós.
+
+492
+00:13:56,520 --> 00:13:59,200
+>> E nós aprendemos uma lição.
+
+493
+00:13:57,760 --> 00:14:00,480
+>> 80% que poupava.
+
+494
+00:13:59,200 --> 00:14:03,320
+>> Não, poupava 80. Se fizesses os dois
+
+495
+00:14:00,480 --> 00:14:04,040
+processos, poupavas 20% na venda e 60%
+
+496
+00:14:03,320 --> 00:14:04,600
+na na na
+
+497
+00:14:04,040 --> 00:14:05,280
+>> OK, OK, OK.
+
+498
+00:14:04,600 --> 00:14:07,440
+>> na na compra.
+
+499
+00:14:05,280 --> 00:14:09,560
+>> Dessas teus livros e comprasse, ganhavas
+
+500
+00:14:07,440 --> 00:14:11,760
+20% mais.
+
+501
+00:14:09,560 --> 00:14:13,000
+OK. E vocês, sentados ali e coiso, como
+
+502
+00:14:11,760 --> 00:14:15,200
+é que vocês pensaram sobre isto?
+
+503
+00:14:13,000 --> 00:14:16,920
+Começaram a pensar. Hum, OK. Então já
+
+504
+00:14:15,200 --> 00:14:17,920
+não podemos fazer livros.
+
+505
+00:14:16,920 --> 00:14:18,360
+>> Sim, depois pensamos, o que é que
+
+506
+00:14:17,920 --> 00:14:19,800
+fazemos?
+
+507
+00:14:18,360 --> 00:14:21,680
+>> Não podemos ficar parados
+
+508
+00:14:19,800 --> 00:14:24,760
+>> Não podemos ficar parados.
+
+509
+00:14:21,680 --> 00:14:24,960
+Eh, nós, desde o início que achávamos
+
+510
+00:14:24,760 --> 00:14:26,560
+que o
+
+511
+00:14:24,960 --> 00:14:28,640
+>> fazer isto tudo resultar era o framework
+
+512
+00:14:26,560 --> 00:14:29,560
+que tínhamos montado, tanto digital de
+
+513
+00:14:28,640 --> 00:14:30,440
+de de
+
+514
+00:14:29,560 --> 00:14:33,360
+de
+
+515
+00:14:30,440 --> 00:14:35,560
+portanto de sistemas eh, como da da
+
+516
+00:14:33,360 --> 00:14:37,880
+operação. Então decidimos experimentar
+
+517
+00:14:35,560 --> 00:14:41,000
+outro mercado e lançamos eh eh Baby
+
+518
+00:14:37,880 --> 00:14:43,280
+Loop, eh, o mesmo o mesmo conceito, mas
+
+519
+00:14:41,000 --> 00:14:44,360
+com material de puericultura. Eh, e uma
+
+520
+00:14:43,280 --> 00:14:46,800
+vez mais o era
+
+521
+00:14:44,360 --> 00:14:47,120
+>> Já se chamava Baby Loop, não era Baby in
+
+522
+00:14:46,800 --> 00:14:48,440
+Loop.
+
+523
+00:14:47,120 --> 00:14:50,400
+>> Não, aí foi
+
+524
+00:14:48,440 --> 00:14:51,560
+foi uma discussão, mas depois porque
+
+525
+00:14:50,400 --> 00:14:52,880
+o Baby in Loop parecia que estávamos a
+
+526
+00:14:51,560 --> 00:14:54,360
+mandar um bebé
+
+527
+00:14:52,880 --> 00:14:56,680
+>> vais meter o baby no loop.
+
+528
+00:14:54,360 --> 00:14:59,160
+>> E e lançamos a Baby Loop em 2019. Mais
+
+529
+00:14:56,680 --> 00:15:01,520
+uma vez com o telefone, eh
+
+530
+00:14:59,160 --> 00:15:04,280
+umas fotografias, respondia, recebia uma
+
+531
+00:15:01,520 --> 00:15:05,720
+uma uma valorização, uma cotação.
+
+532
+00:15:04,280 --> 00:15:07,839
+Podia entregar um num continente
+
+533
+00:15:05,720 --> 00:15:10,480
+qualquer, o produto era recolhido, era
+
+534
+00:15:07,839 --> 00:15:12,400
+limpo, fotografado, ficava à venda no no
+
+535
+00:15:10,480 --> 00:15:13,960
+no marketplace da Baby Loop eh e era um
+
+536
+00:15:12,400 --> 00:15:16,080
+modelo também circular.
+
+537
+00:15:13,960 --> 00:15:18,200
+E também o o modelo funcionava bastante
+
+538
+00:15:16,080 --> 00:15:20,520
+bem. Qual é que foi o
+
+539
+00:15:18,200 --> 00:15:23,080
+o grande problema eh desse modelo de
+
+540
+00:15:20,520 --> 00:15:24,800
+negócio era eh era a escala. Não, não
+
+541
+00:15:23,080 --> 00:15:26,520
+nascem bebés em Portugal. Nascem, em
+
+542
+00:15:24,800 --> 00:15:27,960
+Portugal. nascem, nascem 80.000
+
+543
+00:15:26,520 --> 00:15:29,760
+>> por ano. Nascem poucos bebés em
+
+544
+00:15:27,960 --> 00:15:30,280
+>> Nascem poucos bebés em Portugal, 80.000
+
+545
+00:15:29,760 --> 00:15:31,640
+por ano.
+
+546
+00:15:30,280 --> 00:15:33,720
+>> era a escala, que era no sentido que há
+
+547
+00:15:31,640 --> 00:15:35,440
+muitas SQUs, ou seja, há muitos
+
+548
+00:15:33,720 --> 00:15:37,440
+>> Não, nem, nem, nem nem por isso. Há
+
+549
+00:15:35,440 --> 00:15:40,160
+bastante, há bastante consolidação até
+
+550
+00:15:37,440 --> 00:15:42,120
+na, na, nas referências de, e nas marcas
+
+551
+00:15:40,160 --> 00:15:44,240
+para puericultura, sobretudo as mais
+
+552
+00:15:42,120 --> 00:15:45,440
+médias, altas.
+
+553
+00:15:44,240 --> 00:15:46,800
+>> Já sabes que aqueles brinquedos de
+
+554
+00:15:45,440 --> 00:15:47,920
+plástico cheios de cores, já sabes que é
+
+555
+00:15:46,800 --> 00:15:49,080
+da Chicco.
+
+556
+00:15:47,920 --> 00:15:50,080
+>> Ah.
+
+557
+00:15:49,080 --> 00:15:51,840
+>> Estás a começar por ele.
+
+558
+00:15:50,080 --> 00:15:53,920
+>> Estás louco. Ah.
+
+559
+00:15:51,840 --> 00:15:54,920
+>> Esteve, houve um, há um, eu ainda
+
+560
+00:15:53,920 --> 00:15:56,320
+>> passar os
+
+561
+00:15:54,920 --> 00:15:57,600
+>> Eu ainda tenho lá um deck que
+
+562
+00:15:56,320 --> 00:15:59,080
+apresentamos, penso eu na altura ao
+
+563
+00:15:57,600 --> 00:16:01,280
+Ganhos para apresentar ao Wells, por
+
+564
+00:15:59,080 --> 00:16:03,480
+causa da, da, da, da, não se chamava
+
+565
+00:16:01,280 --> 00:16:05,400
+Geriatric in Loop, mas era, mas era um
+
+566
+00:16:03,480 --> 00:16:07,400
+nome assim parecido.
+
+567
+00:16:05,400 --> 00:16:09,840
+>> Mas de facto era um, ou seja, era um
+
+568
+00:16:07,400 --> 00:16:11,480
+problema de escala. 80.000, ah,
+
+569
+00:16:09,840 --> 00:16:12,520
+bebés em, em Portugal fazem com
+
+570
+00:16:11,480 --> 00:16:13,400
+>> há mais velhos que bebés.
+
+571
+00:16:12,520 --> 00:16:14,240
+>> Há mais velhos que bebés, isso é
+
+572
+00:16:13,400 --> 00:16:16,640
+verdade.
+
+573
+00:16:14,240 --> 00:16:19,080
+Fazem com que,
+
+574
+00:16:16,640 --> 00:16:20,080
+ah, mesmo tendo uma cota de mercado
+
+575
+00:16:19,080 --> 00:16:21,480
+interessante, que é de
+
+576
+00:16:20,080 --> 00:16:22,640
+>> para a chegar.
+
+577
+00:16:21,480 --> 00:16:25,680
+>> Ah,
+
+578
+00:16:22,640 --> 00:16:27,760
+não era assim tão, tão, tão
+
+579
+00:16:25,680 --> 00:16:29,000
+Não, nunca seria equiparável aos livros,
+
+580
+00:16:27,760 --> 00:16:30,120
+ou à questão que tínhamos com os livros.
+
+581
+00:16:29,000 --> 00:16:32,080
+Então percebemos que rapidamente
+
+582
+00:16:30,120 --> 00:16:34,600
+>> Desculpa, é, é engraçado porque, ou não
+
+583
+00:16:32,080 --> 00:16:35,520
+tem piada nenhuma, mas é, à partida
+
+584
+00:16:34,600 --> 00:16:37,440
+parece que o negócio é muito
+
+585
+00:16:35,520 --> 00:16:39,760
+interessante, porque
+
+586
+00:16:37,440 --> 00:16:40,920
+ah, quando tu tens um filho, tens que
+
+587
+00:16:39,760 --> 00:16:43,520
+comprar uma data
+
+588
+00:16:40,920 --> 00:16:45,320
+de tretas, uma data de cenas.
+
+589
+00:16:43,520 --> 00:16:46,560
+Que tu não sabias que é que existiam. Tu
+
+590
+00:16:45,320 --> 00:16:47,640
+não sabias que aquelas coisas existiam
+
+591
+00:16:46,560 --> 00:16:48,360
+no mundo, mas a partir do momento em que
+
+592
+00:16:47,640 --> 00:16:49,760
+tens uma criança,
+
+593
+00:16:48,360 --> 00:16:50,000
+>> coisa? De repente descobres uma data de
+
+594
+00:16:49,760 --> 00:16:52,080
+coisas.
+
+595
+00:16:50,000 --> 00:16:53,000
+>> uma coisa interessante nós, os, maior
+
+596
+00:16:52,080 --> 00:16:54,000
+parte das nossas
+
+597
+00:16:53,000 --> 00:16:55,360
+>> Precisas de uma data de coisas.
+
+598
+00:16:54,000 --> 00:16:56,080
+>> Precisas daquilo, senão não dá para
+
+599
+00:16:55,360 --> 00:16:57,560
+criar uma criança.
+
+600
+00:16:56,080 --> 00:17:01,000
+>> Sabes uma coisa interessante desse
+
+601
+00:16:57,560 --> 00:17:02,760
+negócio é que eram as, os produtos dos
+
+602
+00:17:01,000 --> 00:17:04,839
+dos primeiros filhos
+
+603
+00:17:02,760 --> 00:17:06,120
+que eram depois trazidos depois em
+
+604
+00:17:04,839 --> 00:17:07,920
+compras para os segundos filhos. O que
+
+605
+00:17:06,120 --> 00:17:10,640
+eu quero dizer com isto? Raramente, era
+
+606
+00:17:07,920 --> 00:17:12,240
+muito baixa a taxa de, de, de pais
+
+607
+00:17:10,640 --> 00:17:13,400
+compravam para o primeiro filho. Como
+
+608
+00:17:12,240 --> 00:17:15,520
+era o primeiro que tinha de andar tudo
+
+609
+00:17:13,400 --> 00:17:17,079
+novo, era aquela coisa da segurança,
+
+610
+00:17:15,520 --> 00:17:18,760
+tudo mais. Para o segundo e para o
+
+611
+00:17:17,079 --> 00:17:20,280
+terceiro filho
+
+612
+00:17:18,760 --> 00:17:21,959
+>> Já não estava.
+
+613
+00:17:20,280 --> 00:17:23,600
+Já podia ser e também devias ter o
+
+614
+00:17:21,959 --> 00:17:25,199
+contrário que é as pessoas comprarem
+
+615
+00:17:23,600 --> 00:17:26,720
+para o primeiro filho e depois não
+
+616
+00:17:25,199 --> 00:17:27,439
+venderem porque vão ter o segundo
+
+617
+00:17:26,720 --> 00:17:29,080
+>> Exato.
+
+618
+00:17:27,439 --> 00:17:30,680
+>> Ou se calhar vamos ter o segundo filho.
+
+619
+00:17:29,080 --> 00:17:32,480
+E se tivermos, se tivermos mais vale
+
+620
+00:17:30,680 --> 00:17:34,240
+guardar as coisas todas.
+
+621
+00:17:32,480 --> 00:17:35,640
+>> É negócio entrar, era bastante emocional
+
+622
+00:17:34,240 --> 00:17:37,000
+e
+
+623
+00:17:35,640 --> 00:17:38,480
+a decisão não era só racional, era
+
+624
+00:17:37,000 --> 00:17:39,000
+também bastante e
+
+625
+00:17:38,480 --> 00:17:40,000
+emocional.
+
+626
+00:17:39,000 --> 00:17:42,520
+>> Ou seja, isto para dizer o quê? Que à
+
+627
+00:17:40,000 --> 00:17:43,840
+partida a ideia do Baby Loop
+
+628
+00:17:42,520 --> 00:17:45,560
+faz bué sentido.
+
+629
+00:17:43,840 --> 00:17:47,360
+Parece fazer bué sentido.
+
+630
+00:17:45,560 --> 00:17:49,000
+E é interessante cair por água por causa
+
+631
+00:17:47,360 --> 00:17:50,520
+de 80.000 bebés.
+
+632
+00:17:49,000 --> 00:17:53,240
+>> Sim, ele cai por água porque nós
+
+633
+00:17:50,520 --> 00:17:54,960
+percebemos que para fazer 12 loops.
+
+634
+00:17:53,240 --> 00:17:57,600
+Não, ele cai por, ele cai por água
+
+635
+00:17:54,960 --> 00:17:58,880
+porque nós, ah,
+
+636
+00:17:57,600 --> 00:18:00,560
+percebemos que para escalar aquele
+
+637
+00:17:58,880 --> 00:18:02,760
+modelo de modelo de negócio teria que
+
+638
+00:18:00,560 --> 00:18:03,760
+ser expandido para outros países e teria
+
+639
+00:18:02,760 --> 00:18:05,360
+que ser provavelmente expandido para
+
+640
+00:18:03,760 --> 00:18:07,920
+outros, para outros mercados, seja o
+
+641
+00:18:05,360 --> 00:18:09,040
+Sports in Loop, o Geriatric Loop, etc.
+
+642
+00:18:07,920 --> 00:18:10,840
+E que
+
+643
+00:18:09,040 --> 00:18:13,040
+para esse tipo de negócio, o que nós
+
+644
+00:18:10,840 --> 00:18:15,000
+íamos precisar mais era de, ah, de
+
+645
+00:18:13,040 --> 00:18:17,040
+dinheiro para logística, mas para muito
+
+646
+00:18:15,000 --> 00:18:18,800
+marketing, muito branding, ou seja, para
+
+647
+00:18:17,040 --> 00:18:21,240
+sermos marketplace, não é?
+
+648
+00:18:18,800 --> 00:18:23,160
+E o que nós éramos bons era, ah, e acho
+
+649
+00:18:21,240 --> 00:18:24,720
+eu que somos, a fazer a tecnologia.
+
+650
+00:18:23,160 --> 00:18:26,800
+>> Não, vocês chegaram à conclusão que era
+
+651
+00:18:24,720 --> 00:18:27,960
+mais fácil fazer um negócio business to
+
+652
+00:18:26,800 --> 00:18:29,200
+business.
+
+653
+00:18:27,960 --> 00:18:31,400
+>> Na altura não tínhamos, não tínhamos a
+
+654
+00:18:29,200 --> 00:18:33,640
+certeza se era e e e e não foi logo
+
+655
+00:18:31,400 --> 00:18:36,160
+imediato, ou seja, aliás, o Loop OS é
+
+656
+00:18:33,640 --> 00:18:40,680
+algo que aparece depois em 2020,
+
+657
+00:18:36,160 --> 00:18:42,480
+isto foi em 2019. E o Loop OS só em 2023
+
+658
+00:18:40,680 --> 00:18:45,200
+é que começa a ser,
+
+659
+00:18:42,480 --> 00:18:46,320
+ah, desenvolvido. Ah, não foi assim tão,
+
+660
+00:18:45,200 --> 00:18:48,160
+tão,
+
+661
+00:18:46,320 --> 00:18:49,880
+tão, tão óbvio que,
+
+662
+00:18:48,160 --> 00:18:52,040
+ah, que seria mais fácil
+
+663
+00:18:49,880 --> 00:18:54,280
+ter uma proposta para B2B do que, do
+
+664
+00:18:52,040 --> 00:18:57,880
+que, do que B2C. Mas o que acontece é
+
+665
+00:18:54,280 --> 00:19:00,520
+que em 2019, 2020 foi o Covid, não é?
+
+666
+00:18:57,880 --> 00:19:02,720
+Ah, e nós tínhamos em casa uma série de
+
+667
+00:19:00,520 --> 00:19:05,240
+engenheiros, ah, informáticos muito
+
+668
+00:19:02,720 --> 00:19:07,920
+competentes. Ah,
+
+669
+00:19:05,240 --> 00:19:08,920
+e então começamos a fazer, ah, projetos
+
+670
+00:19:07,920 --> 00:19:11,000
+de software
+
+671
+00:19:08,920 --> 00:19:12,440
+para variadíssimas indústrias e e áreas.
+
+672
+00:19:11,000 --> 00:19:15,200
+>> Ah, porque aí deve ter surgido também um
+
+673
+00:19:12,440 --> 00:19:18,120
+problema grave, que era a questão das
+
+674
+00:19:15,200 --> 00:19:19,040
+desinfecções dos produtos, essa treta
+
+675
+00:19:18,120 --> 00:19:20,400
+toda, não é?
+
+676
+00:19:19,040 --> 00:19:21,840
+>> Ah, também um pouco, também tínhamos que
+
+677
+00:19:20,400 --> 00:19:22,080
+pôr lá que era desinfetado, tínhamos lá
+
+678
+00:19:21,840 --> 00:19:23,400
+um
+
+679
+00:19:22,080 --> 00:19:24,640
+>> Sim, sim, sim, sim. E tínhamos tínhamos
+
+680
+00:19:23,400 --> 00:19:26,000
+que fazer vários vídeos e posts a dizer
+
+681
+00:19:24,640 --> 00:19:28,000
+que com o que desinfetamos, é verdade.
+
+682
+00:19:26,000 --> 00:19:28,480
+As pessoas ficaram com receio de comprar
+
+683
+00:19:28,000 --> 00:19:29,360
+material.
+
+684
+00:19:28,480 --> 00:19:31,000
+>> Sim, sim, sim. Acho que na altura
+
+685
+00:19:29,360 --> 00:19:31,960
+tivemos uma quebra um bocado por causa
+
+686
+00:19:31,000 --> 00:19:32,840
+por causa disso.
+
+687
+00:19:31,960 --> 00:19:33,680
+>> Pois, eu acho que houve uma quebra em
+
+688
+00:19:32,840 --> 00:19:34,120
+tudo, não
+
+689
+00:19:33,680 --> 00:19:35,400
+>> É.
+
+690
+00:19:34,120 --> 00:19:36,840
+>> Mas pá, talvez foi outro tipo de quebra.
+
+691
+00:19:35,400 --> 00:19:37,960
+OK, então o que vocês disseram foi OK,
+
+692
+00:19:36,840 --> 00:19:40,400
+não vamos vender livros, como é que nós
+
+693
+00:19:37,960 --> 00:19:42,360
+podemos adaptar? Primeiro pensaram numa
+
+694
+00:19:40,400 --> 00:19:43,320
+alternativa ao livro, não é?
+
+695
+00:19:42,360 --> 00:19:45,160
+Portanto, OK, não podemos vender livros,
+
+696
+00:19:43,320 --> 00:19:46,160
+vamos vender coisas para bebés.
+
+697
+00:19:45,160 --> 00:19:47,720
+E depois começaram a pensar numa
+
+698
+00:19:46,160 --> 00:19:48,160
+alteração mesmo do próprio modelo, não
+
+699
+00:19:47,720 --> 00:19:48,560
+é?
+
+700
+00:19:48,160 --> 00:19:50,960
+>> Sim.
+
+701
+00:19:48,560 --> 00:19:53,480
+>> Porque vender B2B, vender empresas como
+
+702
+00:19:50,960 --> 00:19:55,240
+a Fnac, que estamos a falar, etc., já
+
+703
+00:19:53,480 --> 00:19:56,520
+são vendas
+
+704
+00:19:55,240 --> 00:19:57,960
+provavelmente demoram muito mais tempo,
+
+705
+00:19:56,520 --> 00:19:59,080
+não é? O ciclo de vendas é superior.
+
+706
+00:19:57,960 --> 00:20:01,040
+>> bastante longo.
+
+707
+00:19:59,080 --> 00:20:02,240
+Sim, como estava a dizer, nós no Covid,
+
+708
+00:20:01,040 --> 00:20:03,560
+eh,
+
+709
+00:20:02,240 --> 00:20:05,960
+começamos a desenvolver software para
+
+710
+00:20:03,560 --> 00:20:08,640
+variadíssimas áreas, saúde, banca,
+
+711
+00:20:05,960 --> 00:20:11,600
+logística, retalho, eh, e escalamos a
+
+712
+00:20:08,640 --> 00:20:15,360
+empresa, penso que em dois anos, de
+
+713
+00:20:11,600 --> 00:20:17,280
+20 e poucas pessoas para 150, ou
+
+714
+00:20:15,360 --> 00:20:20,640
+eh, e aí estamos a desenvo- tornamos um
+
+715
+00:20:17,280 --> 00:20:22,120
+um pouco uma um uma uma uma uma software
+
+716
+00:20:20,640 --> 00:20:24,000
+house, uma uma empresa de Enterprise
+
+717
+00:20:22,120 --> 00:20:25,200
+Solutions, a desenvolver várias várias
+
+718
+00:20:24,000 --> 00:20:26,800
+coisas.
+
+719
+00:20:25,200 --> 00:20:27,960
+Ainda com os negócios de circularidade,
+
+720
+00:20:26,800 --> 00:20:29,160
+o o
+
+721
+00:20:27,960 --> 00:20:31,800
+dentro e também fazemos algumas
+
+722
+00:20:29,160 --> 00:20:33,480
+plataformas à medida, alguns programas
+
+723
+00:20:31,800 --> 00:20:35,120
+de trading, algumas coisas para para
+
+724
+00:20:33,480 --> 00:20:38,920
+alguns clientes.
+
+725
+00:20:35,120 --> 00:20:42,120
+Mas em 2020, no final de 2022, eh,
+
+726
+00:20:38,920 --> 00:20:44,120
+eh, decidimos então dividir a empresa em
+
+727
+00:20:42,120 --> 00:20:45,760
+duas empresas, que é o que acontece
+
+728
+00:20:44,120 --> 00:20:47,880
+hoje. Temos a Loop Future
+
+729
+00:20:45,760 --> 00:20:48,960
+e a Loop OS. A Loop Future, que é a
+
+730
+00:20:47,880 --> 00:20:51,600
+nossa
+
+731
+00:20:48,960 --> 00:20:54,120
+eh, empresa de Enterprise Solutions, é
+
+732
+00:20:51,600 --> 00:20:55,360
+uma uma uma consultora de software, que
+
+733
+00:20:54,120 --> 00:20:58,320
+hoje tem
+
+734
+00:20:55,360 --> 00:21:00,000
+tem quase 400 pessoas e tem operações em
+
+735
+00:20:58,320 --> 00:21:03,120
+Portugal, na
+
+736
+00:21:00,000 --> 00:21:03,960
+na na no UK, na Índia,
+
+737
+00:21:03,120 --> 00:21:07,040
+eh,
+
+738
+00:21:03,960 --> 00:21:09,400
+na Suíça, eh, e que
+
+739
+00:21:07,040 --> 00:21:10,560
+e e que, portanto, desenvolve software
+
+740
+00:21:09,400 --> 00:21:13,120
+para vários
+
+741
+00:21:10,560 --> 00:21:14,000
+stacks tecno, tecno, à medida, sim, em
+
+742
+00:21:13,120 --> 00:21:15,920
+vários, em vários tipos
+
+743
+00:21:14,000 --> 00:21:19,480
+>> Não é produto, é mesmo desenvolvimento.
+
+744
+00:21:15,920 --> 00:21:21,520
+>> isso. E o Lupos, que é a nossa a empresa
+
+745
+00:21:19,480 --> 00:21:23,720
+de produto e onde aí
+
+746
+00:21:21,520 --> 00:21:26,040
+desenvolvemos e vendemos, implementamos
+
+747
+00:21:23,720 --> 00:21:27,440
+o o o o nosso o nosso produto
+
+748
+00:21:26,040 --> 00:21:29,240
+>> complementam-se, não é? No fundo podes
+
+749
+00:21:27,440 --> 00:21:31,760
+fazer projetos
+
+750
+00:21:29,240 --> 00:21:32,840
+ah, muito específicos na Future,
+
+751
+00:21:31,760 --> 00:21:34,200
+ah,
+
+752
+00:21:32,840 --> 00:21:36,320
+e para implementar, por exemplo, na
+
+753
+00:21:34,200 --> 00:21:37,720
+vossa plataforma uma Lupos, que é um
+
+754
+00:21:36,320 --> 00:21:42,160
+ERP, no fundo.
+
+755
+00:21:37,720 --> 00:21:45,120
+>> Qual foi a motivação de o fazer? Foi foi
+
+756
+00:21:42,160 --> 00:21:47,040
+procurar financiamento
+
+757
+00:21:45,120 --> 00:21:48,160
+ah, em serviços para desenvolver
+
+758
+00:21:47,040 --> 00:21:50,960
+produto?
+
+759
+00:21:48,160 --> 00:21:51,840
+Foi isso? Que vos fez fazer desenvolver,
+
+760
+00:21:50,960 --> 00:21:52,760
+começar a desenvolver
+
+761
+00:21:51,840 --> 00:21:54,040
+>> naturalmente, não foi?
+
+762
+00:21:52,760 --> 00:21:56,160
+>> Ou seja, a certa altura nós tínhamos um
+
+763
+00:21:54,040 --> 00:21:56,440
+negócio que era, estava que que,
+
+764
+00:21:56,160 --> 00:21:57,640
+entretanto,
+
+765
+00:21:56,440 --> 00:21:59,400
+>> Vocês precisavam de desenvolver produto,
+
+766
+00:21:57,640 --> 00:21:59,920
+mas não tinham dinheiro. Será isso?
+
+767
+00:21:59,400 --> 00:22:01,840
+>> Nós nós
+
+768
+00:21:59,920 --> 00:22:02,440
+>> Então vocês vendem serviços para para
+
+769
+00:22:01,840 --> 00:22:03,840
+clientes?
+
+770
+00:22:02,440 --> 00:22:05,600
+>> Nós começamos a desenvolver serviços,
+
+771
+00:22:03,840 --> 00:22:08,600
+começamos a construir um negócio negócio
+
+772
+00:22:05,600 --> 00:22:10,440
+a partir daí, um negócio ah, bastante
+
+773
+00:22:08,600 --> 00:22:12,080
+bastante bastante rentável. Chegamos a
+
+774
+00:22:10,440 --> 00:22:14,200
+uma altura em que percebemos que para
+
+775
+00:22:12,080 --> 00:22:16,240
+fazer serviços e produto
+
+776
+00:22:14,200 --> 00:22:18,440
+na mesma ah, na mesma empresa e o
+
+777
+00:22:16,240 --> 00:22:19,320
+produto a depender simplesmente dos do
+
+778
+00:22:18,440 --> 00:22:21,960
+do
+
+779
+00:22:19,320 --> 00:22:23,960
+das dos proveitos dos serviços não fazia
+
+780
+00:22:21,960 --> 00:22:26,160
+muito muito sentido. Era preciso separar
+
+781
+00:22:23,960 --> 00:22:29,000
+as coisas e torná-las autónomas. Tanto
+
+782
+00:22:26,160 --> 00:22:31,360
+que as duas empresas hoje, ah, apesar de
+
+783
+00:22:29,000 --> 00:22:34,080
+serem empresas irmãs, de de de dos
+
+784
+00:22:31,360 --> 00:22:37,200
+fundadores serem serem serem os mesmos,
+
+785
+00:22:34,080 --> 00:22:39,240
+têm ah, completamente diferentes modelos
+
+786
+00:22:37,200 --> 00:22:41,120
+de, ou seja, diferentes teses de de de
+
+787
+00:22:39,240 --> 00:22:43,520
+investimento, investidores ah,
+
+788
+00:22:41,120 --> 00:22:45,360
+diferentes e uma não alimenta não
+
+789
+00:22:43,520 --> 00:22:47,160
+alimenta a outra. Foi exatamente para
+
+790
+00:22:45,360 --> 00:22:49,200
+isso, para que uma não tivesse
+
+791
+00:22:47,160 --> 00:22:51,640
+responsabilidade sobre a outra e a outra
+
+792
+00:22:49,200 --> 00:22:54,000
+de produto tivesse que provar no mercado
+
+793
+00:22:51,640 --> 00:22:56,400
+que de facto há mercado e que para além
+
+794
+00:22:54,000 --> 00:22:57,880
+de haver mercado consegue e executar um
+
+795
+00:22:56,400 --> 00:22:59,840
+produto que o mercado queira. E,
+
+796
+00:22:57,880 --> 00:23:00,920
+portanto, elas não Foi exatamente para
+
+797
+00:22:59,840 --> 00:23:04,120
+responder a esse problema que era não
+
+798
+00:23:00,920 --> 00:23:06,720
+ter os serviços a financiar o produto,
+
+799
+00:23:04,120 --> 00:23:09,160
+foi tirar a limpo o produto, ah,
+
+800
+00:23:06,720 --> 00:23:10,400
+ah, há espaço no mercado ou não? Agora,
+
+801
+00:23:09,160 --> 00:23:11,560
+por que é que tomamos esta decisão?
+
+802
+00:23:10,400 --> 00:23:13,800
+Tomamos esta decisão porque de facto
+
+803
+00:23:11,560 --> 00:23:15,520
+desde sempre quisemos fazer um produto
+
+804
+00:23:13,800 --> 00:23:17,200
+para circularidade, foi assim que nós,
+
+805
+00:23:15,520 --> 00:23:19,040
+que nós, que nós nascemos,
+
+806
+00:23:17,200 --> 00:23:20,760
+ah, mas demorou muito tempo até
+
+807
+00:23:19,040 --> 00:23:22,600
+percebermos que talvez esse produto
+
+808
+00:23:20,760 --> 00:23:24,160
+fosse esta categoria de software muito
+
+809
+00:23:22,600 --> 00:23:24,880
+específica que funcionasse para isto,
+
+810
+00:23:24,160 --> 00:23:25,800
+para isto, para aquilo.
+
+811
+00:23:24,880 --> 00:23:27,000
+>> Também se calhar não conseguias fazer
+
+812
+00:23:25,800 --> 00:23:28,560
+essa categoria de software muito
+
+813
+00:23:27,000 --> 00:23:29,360
+específica se não tivesses passado pelos
+
+814
+00:23:28,560 --> 00:23:30,000
+outros produtos primeiro.
+
+815
+00:23:29,360 --> 00:23:31,080
+>> Exatamente.
+
+816
+00:23:30,000 --> 00:23:32,320
+>> Sem dúvida, não
+
+817
+00:23:31,080 --> 00:23:33,880
+>> Mas acho que isto é um excelente exemplo
+
+818
+00:23:32,320 --> 00:23:35,240
+do que que é,
+
+819
+00:23:33,880 --> 00:23:37,120
+às vezes eu tenho, temos dificuldade em
+
+820
+00:23:35,240 --> 00:23:38,840
+falar sobre o que que são startups e o
+
+821
+00:23:37,120 --> 00:23:40,880
+que que são negócios, não é? Acho que
+
+822
+00:23:38,840 --> 00:23:42,360
+aqui tens um exemplo muito claro
+
+823
+00:23:40,880 --> 00:23:43,520
+sobre duas empresas em que uma é uma
+
+824
+00:23:42,360 --> 00:23:44,360
+startup e a outra é um negócio.
+
+825
+00:23:43,520 --> 00:23:46,520
+>> Sim.
+
+826
+00:23:44,360 --> 00:23:48,240
+>> Portanto, como é uma startup, ah, a Loop
+
+827
+00:23:46,520 --> 00:23:50,840
+OS é uma startup,
+
+828
+00:23:48,240 --> 00:23:52,120
+ah, para já, já levantou capital de
+
+829
+00:23:50,840 --> 00:23:53,640
+investidores
+
+830
+00:23:52,120 --> 00:23:53,880
+profissionais de startups, não
+
+831
+00:23:53,640 --> 00:23:55,760
+>> Certo.
+
+832
+00:23:53,880 --> 00:23:57,200
+>> Portanto, são os venture capital,
+
+833
+00:23:55,760 --> 00:23:59,240
+os fundos de venture capital que
+
+834
+00:23:57,200 --> 00:24:01,280
+investem em startups que têm este, este
+
+835
+00:23:59,240 --> 00:24:02,640
+perfil de risco, normalmente ligado a um
+
+836
+00:24:01,280 --> 00:24:03,760
+produto porque tem uma escalabilidade
+
+837
+00:24:02,640 --> 00:24:05,840
+diferente.
+
+838
+00:24:03,760 --> 00:24:07,200
+E a outra foi que ganharam o Startup
+
+839
+00:24:05,840 --> 00:24:08,720
+World Cup, que é uma competição de
+
+840
+00:24:07,200 --> 00:24:10,440
+startups internacional, já agora,
+
+841
+00:24:08,720 --> 00:24:12,440
+portanto, existe uma uma competição em
+
+842
+00:24:10,440 --> 00:24:14,120
+cada região, nós temos uma, uma
+
+843
+00:24:12,440 --> 00:24:15,920
+competição em Portugal,
+
+844
+00:24:14,120 --> 00:24:18,480
+ah, nós também tivemos lá a apoiar o
+
+845
+00:24:15,920 --> 00:24:18,720
+evento e tu tiveste lá a participar.
+
+846
+00:24:18,480 --> 00:24:19,560
+>> Sim.
+
+847
+00:24:18,720 --> 00:24:22,600
+>> Ah,
+
+848
+00:24:19,560 --> 00:24:24,080
+e acabaram por ganhar e depois
+
+849
+00:24:22,600 --> 00:24:25,920
+quem ganha em cada uma das regiões
+
+850
+00:24:24,080 --> 00:24:26,920
+depois vai a uma, um pitch final em
+
+851
+00:24:25,920 --> 00:24:27,720
+Silicon Valley, não é?
+
+852
+00:24:26,920 --> 00:24:29,240
+>> É verdade.
+
+853
+00:24:27,720 --> 00:24:30,040
+>> Foi lá que foi, é verdade, foste mesmo a
+
+854
+00:24:29,240 --> 00:24:30,491
+um pitch final.
+
+855
+00:24:30,040 --> 00:24:31,600
+>> mesmo.
+
+856
+00:24:30,491 --> 00:24:31,920
+>> [risadas]
+
+857
+00:24:31,600 --> 00:24:32,800
+>> Como é que
+
+858
+00:24:31,920 --> 00:24:34,360
+>> Fiz mais que um até.
+
+859
+00:24:32,800 --> 00:24:36,480
+>> Sim, é que é o pitch da startup, não é?
+
+860
+00:24:34,360 --> 00:24:37,800
+Portanto, Silicon Valley é o berço da
+
+861
+00:24:36,480 --> 00:24:40,360
+startup.
+
+862
+00:24:37,800 --> 00:24:41,880
+Ah, é onde estão muitas das startups que
+
+863
+00:24:40,360 --> 00:24:43,600
+nós conhecemos e onde
+
+864
+00:24:41,880 --> 00:24:44,800
+muitas tiveram sucesso, nomes que nós
+
+865
+00:24:43,600 --> 00:24:46,280
+conhecemos.
+
+866
+00:24:44,800 --> 00:24:48,240
+E essas empresas vão para lá fazer
+
+867
+00:24:46,280 --> 00:24:49,600
+pitches, que é no fundo, tens poucos
+
+868
+00:24:48,240 --> 00:24:50,960
+minutos para explicar a um investidor
+
+869
+00:24:49,600 --> 00:24:52,960
+por que é que a tua ideia vai mudar o
+
+870
+00:24:50,960 --> 00:24:54,640
+mundo e ele vai despejar milhões na tua
+
+871
+00:24:52,960 --> 00:24:55,280
+empresa, quando tu ainda não faturaste
+
+872
+00:24:54,640 --> 00:24:56,000
+um euro,
+
+873
+00:24:55,280 --> 00:24:57,400
+>> não é?
+
+874
+00:24:56,000 --> 00:24:58,480
+>> É esta a lógica de Silicon Valley. O que
+
+875
+00:24:57,400 --> 00:24:59,600
+é que tu
+
+876
+00:24:58,480 --> 00:25:00,760
+>> Sim, assim, eu posso falar
+
+877
+00:24:59,600 --> 00:25:02,760
+>> para esta lógica?
+
+878
+00:25:00,760 --> 00:25:06,440
+>> Eu posso falar pela lógica, pela lógica
+
+879
+00:25:02,760 --> 00:25:08,720
+do evento, foi no, o evento foram 100 em
+
+880
+00:25:06,440 --> 00:25:10,760
+startups selecionadas no mundo todo e as
+
+881
+00:25:08,720 --> 00:25:12,520
+100 durante uma tarde
+
+882
+00:25:10,760 --> 00:25:14,080
+ah, para o mesmo júri, tiveram que fazer
+
+883
+00:25:12,520 --> 00:25:15,400
+pitch kits de 2 minutos.
+
+884
+00:25:14,080 --> 00:25:18,400
+>> Coitado do júri.
+
+885
+00:25:15,400 --> 00:25:19,840
+>> Nós fomos 80, 80 e tal, portanto eu eu
+
+886
+00:25:18,400 --> 00:25:20,600
+não sei se o júri me estava a ouvir ou
+
+887
+00:25:19,840 --> 00:25:23,320
+não,
+
+888
+00:25:20,600 --> 00:25:26,320
+ah, porque ah, aquilo era demasiado
+
+889
+00:25:23,320 --> 00:25:28,160
+intenso e e depois dessas, dessas 100
+
+890
+00:25:26,320 --> 00:25:29,800
+são selecionadas, há um evento final,
+
+891
+00:25:28,160 --> 00:25:32,160
+são selecionadas 10.
+
+892
+00:25:29,800 --> 00:25:33,880
+Dessas 10, convém dizer que
+
+893
+00:25:32,160 --> 00:25:37,560
+só uma é que era
+
+894
+00:25:33,880 --> 00:25:39,720
+europeia, que era uma espanhola, ah,
+
+895
+00:25:37,560 --> 00:25:40,800
+o resto era tudo americano, asiático,
+
+896
+00:25:39,720 --> 00:25:42,400
+ah,
+
+897
+00:25:40,800 --> 00:25:45,080
+de Israel duas,
+
+898
+00:25:42,400 --> 00:25:47,640
+ah, e tudo num, num stage já muito mais
+
+899
+00:25:45,080 --> 00:25:49,880
+avançado, ou seja, séries
+
+900
+00:25:47,640 --> 00:25:52,120
+A's ou B's para a frente de muitos, de
+
+901
+00:25:49,880 --> 00:25:54,720
+muitos, de muitos, de muitos milhões,
+
+902
+00:25:52,120 --> 00:25:55,720
+mas foi, foi muito bom para ter acesso,
+
+903
+00:25:54,720 --> 00:25:57,000
+ou seja,
+
+904
+00:25:55,720 --> 00:25:58,880
+apesar de ter sido muito intenso ouvir
+
+905
+00:25:57,000 --> 00:26:01,240
+aqueles 100 pitchs no, no, num dia,
+
+906
+00:25:58,880 --> 00:26:02,400
+viu-se lá de facto ideias incríveis e é
+
+907
+00:26:01,240 --> 00:26:04,000
+um, é um
+
+908
+00:26:02,400 --> 00:26:04,440
+é, há coisas mesmo fantásticas que se
+
+909
+00:26:04,000 --> 00:26:08,520
+podem fazer.
+
+910
+00:26:04,440 --> 00:26:08,520
+>> ouviste 99, um tiveste tu que dar.
+
