@@ -38,7 +38,7 @@
 minifunctions::sourcefolder("functions")
 rstudiotools::showinfo()
 
-# rstudiotools::displaymedia()
+rstudiotools::displaymedia("screenshots")
 
 YOUTUBE_CHANNEL_ID = Sys.getenv("YOUTUBE_CHANNEL_ID")
 
