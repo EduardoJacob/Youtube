@@ -56,14 +56,6 @@ minifunctions::printdataframe(TugaStone,expand_images = TRUE)
 # List Subscribers
 # subscribers = tuber::list_subscriptions(channel_id = YOUTUBE_CHANNEL_ID)
 
-# Access all my videos (BUG) ----
-# all_videos = GET_CHANNEL_VIDEOS(YOUTUBE_CHANNEL_ID)
-# Check for duplicates - there's a bug in the API that sometimes returns duplicated videos, and also missing videos
-# all_videos[duplicated(all_videos$video_id),]
-# length(unique(all_videos$video_id))
-
-
-
 # Access my Playlists ----
 playlists = GET_CHANNEL_PLAYLISTS(YOUTUBE_CHANNEL_ID,exclude_playlists = c("Family","Music"))
 videos = GET_VIDEOS_FROM_PLAYLISTS(playlists)

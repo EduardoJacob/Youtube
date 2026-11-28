@@ -35,11 +35,14 @@ rstudiotools::displaymedia()
 rstudiotools::setcwd()
 
 
-# prompt = "Review the project and update claude.md to reflect the current architecture and recent changes."
-# terminal_id = rstudiotools::terminal(prompt, terminal_id = terminal_id)
-terminal_id = rstudiotools::terminal("qual a capital de El Salvador ?", terminal_id = terminal_id)
+# Start LM Studio ----
+rstudiotools::terminal(command="./powershell/LMstudioStart.ps1",caption="LMstudio")
 
-rstudiotools::terminal(command="opencode",caption="opencode",verbose=T)
+# Start opencode which runs on LM Studio ----
+rstudiotools::terminal(command="opencode",caption="opencode")
+
+prompt = "Analyze the main scripts in the folder 'scripts' and analyze all the functions in the folder 'functions' and create a summary of the project in English. The summary should be in markdown format and saved in a file called 'project_summary.md' in the root folder of the project."
+rstudiotools::terminal(command=prompt,caption="opencode")
 
 
 
