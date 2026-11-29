@@ -23,7 +23,9 @@ rstudiotools::showinfo()
 
 minifunctions::imagegrid("P:/DISKD/Youtube R Programming/AppLogos")
 
-source("youtubeFunctions.R")
+# Load Functions ----
+minifunctions::sourcefolder("functions")
+
 
 # rstudiotools::displaymedia()
 

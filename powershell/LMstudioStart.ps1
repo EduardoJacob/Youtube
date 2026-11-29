@@ -1,6 +1,9 @@
 
-param (
-    [string]$ModelName = "qwen/qwen3.5-9b"
+# qwen/qwen3.5-9b
+# qwen/qwen3.8-27b
+
+param (  
+    [string]$ModelName = "qwen/qwen3.8-27b"
 )
 
 # Get the current status from lms

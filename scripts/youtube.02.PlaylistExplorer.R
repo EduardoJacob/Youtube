@@ -10,10 +10,20 @@ TugaStone = AUTHENTICATE_TUBER()
 minifunctions::printdataframe(TugaStone,expand_images = T)
 
 # Select Playlist to Process ---- 
-playlist = "PLSg3H9hyA_HU" # Matematica
-playlist = "PLFnYrWTRU6bg" # Explain
-playlist = "PLRbCt61PaxX2d0_QXh6Qi6_jAQd66fmcI" # R Programming
-playlist = "PLJXXAitj1PMAQNZiAe-TRLof3wky4kMT8" # Bitalk
+playlists = c(
+  "Matematica" = "PLFnYrWTRU6bg",
+  "R Programming" = "PLRbCt61PaxX2d0_QXh6Qi6_jAQd66fmcI",
+  "Explain" = "PLFnYrWTRU6bg",
+  "Bitalk" = "PLJXXAitj1PMAQNZiAe-TRLof3wky4kMT8"
+)
+
+playlist = utils::select.list(
+  choices=names(playlists),
+  title = "Select Playlist",
+  graphics = TRUE
+)
+
+playlist = playlists[playlist]
 playlist_title = GET_PLAYLIST_TITLE(playlist)
 playlist_title = SANITIZE_FILENAME(playlist_title)
 
