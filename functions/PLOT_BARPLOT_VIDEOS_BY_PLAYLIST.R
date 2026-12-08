@@ -1,5 +1,5 @@
 
-PLOT_BARPLOT_VIDEOS_BY_PLAYLIST = function() {
+PLOT_BARPLOT_VIDEOS_BY_PLAYLIST = function(videos) {
   # Neither ggplot2 nor normal barplot supports color emojis
   videos_by_playlist = data.frame(table(videos$playlist_title))
   names(videos_by_playlist) = c("playlist_title","Count")

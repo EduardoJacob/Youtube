@@ -1,20 +1,20 @@
  
-rstudiotools::showinfo()
 
 # Load Functions ----
 minifunctions::sourcefolder("functions")
 
 
-# Access my profile ----
-TugaStone = AUTHENTICATE_TUBER()
-minifunctions::printdataframe(TugaStone,expand_images = T)
+# Authenticate with YouTube API ----
+AUTHENTICATE_TUBER()
+
 
 # Select Playlist to Process ---- 
 playlists = c(
   "Matematica" = "PLFnYrWTRU6bg",
   "R Programming" = "PLRbCt61PaxX2d0_QXh6Qi6_jAQd66fmcI",
   "Explain" = "PLFnYrWTRU6bg",
-  "Bitalk" = "PLJXXAitj1PMAQNZiAe-TRLof3wky4kMT8"
+  "Bitalk" = "PLJXXAitj1PMAQNZiAe-TRLof3wky4kMT8",
+  "Primordial Wave Channel Playlist" = "UUM028OLkd_r-10aOZ-KeF5w"
 )
 
 playlist = utils::select.list(
@@ -34,6 +34,7 @@ captions = GET_CAPTIONS_FROM_PLAYLIST(playlist)
 videos = GET_VIDEOS_FROM_PLAYLISTS(data.frame(playlist_id=playlist, playlist_title=playlist_title))
 videos = MERGE_VIDEOS_WITH_CAPTIONS(videos,captions)
 videos$video_title = SANITIZE_FILENAME(videos$video_title)
+table(videos$language)
 
 # Download Thumbnails and Plot Thumbnails Grid ----
 DOWNLOAD_THUMBNAILS(videos)

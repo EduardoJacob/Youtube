@@ -1,7 +1,12 @@
 
-PROCESS_INFINIFACTORY_VIDEOS = function() {
+PROCESS_INFINIFACTORY_VIDEOS = function(videos) {
   
   infinifactory = subset(videos, grepl("Infinifactory",playlist_title))
+  if ( nrow(infinifactory) == 0 ) {
+    message("No Infinifactory videos found in the provided data frame.")
+    return( invisible() )
+  }
+  
   # Convert Video Title to Title Case
   infinifactory$video_title = tools::toTitleCase(tolower(infinifactory$video_title))
   

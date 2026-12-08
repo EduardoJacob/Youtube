@@ -1,0 +1,196 @@
+1
+00:00:10,100 --> 00:00:15,400
+Attention.
+
+2
+00:00:11,100 --> 00:00:15,400
+>> Contact 2 2 3 suspect my 10 20 IS
+
+3
+00:00:16,700 --> 00:00:19,800
+>> COME THROUGH HERE, QUICKLY.
+
+4
+00:00:22,400 --> 00:00:25,800
+GO.
+
+5
+00:00:23,300 --> 00:00:25,800
+NOW.
+
+6
+00:00:29,200 --> 00:00:33,300
+>> Over here. Ha, no you don't.
+
+7
+00:00:40,200 --> 00:00:43,500
+>> Dr. Friedman, I presume.
+
+8
+00:00:51,100 --> 00:00:55,000
+We'd better hurry.
+
+9
+00:00:53,500 --> 00:00:56,800
+The combine can be slow to wake, but
+
+10
+00:00:55,000 --> 00:00:59,300
+once they're up, you don't want to get
+
+11
+00:00:56,800 --> 00:00:59,300
+in their way.
+
+12
+00:01:05,100 --> 00:01:08,700
+Dr. Kleiner said you'd be coming this
+
+13
+00:01:06,500 --> 00:01:08,700
+way.
+
+14
+00:01:09,300 --> 00:01:13,600
+I don't think it occurred to him that
+
+15
+00:01:10,600 --> 00:01:13,600
+you might not have a map.
+
+16
+00:01:19,000 --> 00:01:22,000
+I'm Alex Vance.
+
+17
+00:01:23,100 --> 00:01:28,200
+My father worked with you
+
+18
+00:01:25,200 --> 00:01:28,200
+back in Black Mesa.
+
+19
+00:01:30,200 --> 00:01:34,100
+Hm. Here, let me buy you a drink.
+
+20
+00:01:39,800 --> 00:01:44,800
+Oh, and by the way,
+
+21
+00:01:41,600 --> 00:01:44,800
+it's nice to finally meet you.
+
+22
+00:02:05,592 --> 00:02:08,092
+>> Lamar?
+
+23
+00:02:11,001 --> 00:02:13,021
+[snorts]
+
+24
+00:02:17,192 --> 00:02:20,692
+My goodness.
+
+25
+00:02:18,892 --> 00:02:22,492
+Gordon Freeman.
+
+26
+00:02:20,692 --> 00:02:23,592
+It really is you, isn't it?
+
+27
+00:02:22,492 --> 00:02:25,892
+Barney,
+
+28
+00:02:23,592 --> 00:02:26,892
+I will let you do the honors.
+
+29
+00:02:25,892 --> 00:02:30,492
+>> Barney,
+
+30
+00:02:26,892 --> 00:02:30,492
+you're not an animal person, are you?
+
+31
+00:02:31,592 --> 00:02:34,492
+>> Uh
+
+32
+00:02:33,092 --> 00:02:37,192
+that thing
+
+33
+00:02:34,492 --> 00:02:37,192
+is no animal.
+
+34
+00:02:42,692 --> 00:02:48,692
+NO. NO.
+
+35
+00:02:45,492 --> 00:02:48,692
+THOSE ARE QUITE FRAGILE.
+
+36
+00:03:01,592 --> 00:03:07,592
+I HAVE modified your HEV suit to draw
+
+37
+00:03:04,292 --> 00:03:10,892
+power from combine energy outlets.
+
+38
+00:03:07,592 --> 00:03:10,892
+Go ahead, Gordon. Charge your suit.
+
+39
+00:03:31,292 --> 00:03:35,692
+>> Are you ready, Isaac?
+
+40
+00:03:33,092 --> 00:03:39,392
+>> Yes. Yes, Eli. You will never guess who
+
+41
+00:03:35,692 --> 00:03:39,392
+found his way into our lab this morning.
+
+42
+00:03:40,992 --> 00:03:45,492
+>> That's not who I think it is, is it?
+
+43
+00:03:43,292 --> 00:03:47,392
+>> Indeed it is. And it's our intention to
+
+44
+00:03:45,492 --> 00:03:50,562
+send him packing straight away in the
+
+45
+00:03:47,392 --> 00:03:51,692
+company of your lovely daughter.
+
+46
+00:03:50,562 --> 00:03:53,292
+>> [snorts]
+
+47
+00:03:51,692 --> 00:03:55,392
+>> Are you ready for us, Dad?
+
+48
+00:03:53,292 --> 00:03:58,092
+>> We're all ready on this end.
+
+49
+00:03:55,392 --> 00:03:58,092
+>> Then let's do it.
+

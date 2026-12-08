@@ -1,5 +1,5 @@
 
-PLOT_PIECHART_VIDEOS_BY_PLAYLIST = function() {
+PLOT_PIECHART_VIDEOS_BY_PLAYLIST = function(videos) {
   # Neither ggplot2 nor normal barplot supports color emojis
   videos_by_playlist = data.frame(table(videos$playlist_title))
   names(videos_by_playlist) = c("playlist_title","Count")
@@ -18,6 +18,6 @@ PLOT_PIECHART_VIDEOS_BY_PLAYLIST = function() {
       margin = list(l = 50, r = 50, b = 50, t = 80) # Increases margins (in pixels)
     )
   
-  # Display the plot
+  # Display the plot 
   p
 }

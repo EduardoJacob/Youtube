@@ -1,0 +1,5 @@
+Use Chrome Devtools to:
+1. Open my youtube channel https://www.youtube.com/@tugastone
+2. Click in the "...more" link
+3. Make a Screen capture of the popup that appears at 2.
+4. Save the image as tugastone.jpg at the "screenshots" folder

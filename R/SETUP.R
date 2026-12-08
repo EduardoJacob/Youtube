@@ -1,8 +1,5 @@
 
-
 rstudiotools::showinfo()
-
-
 
 usethis::use_git_ignore("tools/")
 
@@ -22,11 +19,10 @@ rstudiotools::displaymedia("screenshots")
 rstudiotools::terminal(command="./powershell/LMstudioStart.ps1",caption="LMstudio")
 
 # Start opencode which runs on LM Studio ----
+# https://opencode.ai/docs
 rstudiotools::terminal(command="opencode",caption="opencode")
 
-# Request Project Summarization 
-prompt = "Analyze the main scripts in the folder 'scripts' and analyze all the functions in the folder 'functions' and create a summary of the project in English. The summary should be in markdown format and saved in a file called 'project_summary.md' in the root folder of the project."
-rstudiotools::terminal(command=prompt,caption="opencode")
+
 
 
 

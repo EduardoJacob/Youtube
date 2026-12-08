@@ -1,5 +1,5 @@
 
-EVOLUTION_OF_MY_VIEWS = function(fromDate="2018-10-20") {
+EVOLUTION_OF_VIEWS = function(videos,fromDate="2018-10-20") {
   
   # Start working with YTAnalytics package 
   token = AUTHENTICATE_YTANALYTICS()
@@ -62,7 +62,7 @@ EVOLUTION_OF_MY_VIEWS = function(fromDate="2018-10-20") {
     
     plotly::layout (
       title = list(
-        text = "Cumulative Views and Uploads Over Time, for TugaStone Youtube Channel",
+        text = "Cumulative Views and Uploads Over Time",
         font = list(size = 24),
         y = 0.93,
         x = 0.5,

@@ -1,0 +1,120 @@
+1
+00:00:05,100 --> 00:00:07,900
+Initializing me.
+
+2
+00:00:11,300 --> 00:00:13,700
+>> Okay.
+
+3
+00:00:14,300 --> 00:00:20,200
+>> Gordon, would you mind plugging us in?
+
+4
+00:00:16,400 --> 00:00:20,200
+>> Hey, yeah, about that cat.
+
+5
+00:00:29,800 --> 00:00:35,000
+>> Well, did it work?
+
+6
+00:00:32,099 --> 00:00:35,000
+>> See for yourself.
+
+7
+00:00:40,300 --> 00:00:45,000
+>> Hi, Dad.
+
+8
+00:00:41,100 --> 00:00:45,000
+>> It's your turn, Gordon. Go right ahead.
+
+9
+00:01:06,100 --> 00:01:09,300
+>> What's the meaning of this?
+
+10
+00:01:27,300 --> 00:01:31,500
+>> Hey, Gordon.
+
+11
+00:01:29,600 --> 00:01:33,800
+The Citadel's on full alert. I've never
+
+12
+00:01:31,500 --> 00:01:35,700
+seen it lit up like that.
+
+13
+00:01:33,800 --> 00:01:37,100
+Get out of City 17 as fast as you can,
+
+14
+00:01:35,700 --> 00:01:39,400
+Gordon.
+
+15
+00:01:37,100 --> 00:01:43,200
+Oh, and before I forget,
+
+16
+00:01:39,400 --> 00:01:43,200
+can you drop this back in Black Mesa?
+
+17
+00:01:45,900 --> 00:01:50,300
+>> Good luck out there, buddy. You're going
+
+18
+00:01:47,800 --> 00:01:50,300
+to need it.
+
+19
+00:02:28,392 --> 00:02:34,592
+>> Vital signs critical. Major fracture
+
+20
+00:02:31,892 --> 00:02:34,592
+detected.
+
+21
+00:02:39,992 --> 00:02:43,092
+>> Good god.
+
+22
+00:02:41,292 --> 00:02:44,192
+Guess those sirens are for you, huh?
+
+23
+00:02:43,092 --> 00:02:45,392
+Look, we're just the lookout for the
+
+24
+00:02:44,192 --> 00:02:46,792
+underground railroad station is right
+
+25
+00:02:45,392 --> 00:02:48,492
+around the corner. They'll get you
+
+26
+00:02:46,792 --> 00:02:49,892
+started on the right foot. Meanwhile,
+
+27
+00:02:48,492 --> 00:02:51,092
+let my Vortigaunt friend here give you a
+
+28
+00:02:49,892 --> 00:02:52,992
+jolt to get you going.
+
+29
+00:02:51,092 --> 00:02:56,292
+>> The Freeman
+
+30
+00:02:52,992 --> 00:02:56,292
+accepts a charge.
+

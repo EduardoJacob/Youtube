@@ -1,0 +1,20 @@
+1
+00:00:14,440 --> 00:00:20,840
+Welcome to the [music] HEV Mark V
+
+2
+00:00:18,640 --> 00:00:23,800
+protective system
+
+3
+00:00:20,840 --> 00:00:25,280
+for use in hazardous environment [music]
+
+4
+00:00:23,800 --> 00:00:30,440
+conditions.
+
+5
+00:00:25,280 --> 00:00:30,440
+Power level is 25.
+

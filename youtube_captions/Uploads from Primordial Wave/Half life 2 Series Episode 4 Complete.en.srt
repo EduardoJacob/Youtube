@@ -1,0 +1,128 @@
+1
+00:00:00,400 --> 00:00:06,600
+Warning. Hazardous radiation levels
+
+2
+00:00:03,700 --> 00:00:06,600
+detected.
+
+3
+00:00:22,000 --> 00:00:26,000
+>> Black Mesa East to Station 6, do you
+
+4
+00:00:23,800 --> 00:00:28,000
+read? Dr. Freeman is on his way down
+
+5
+00:00:26,000 --> 00:00:30,000
+river. Lend him the airboat and give him
+
+6
+00:00:28,000 --> 00:00:32,099
+all the help you can. Repeat. Gordon
+
+7
+00:00:30,000 --> 00:00:35,600
+Freeman has returned. It is critical he
+
+8
+00:00:32,099 --> 00:00:35,600
+reaches Black Mesa East.
+
+9
+00:00:36,700 --> 00:00:40,700
+>> Hey.
+
+10
+00:00:37,800 --> 00:00:40,700
+You're Freeman, aren't you?
+
+11
+00:00:40,900 --> 00:00:43,700
+We've got some ammo in those crates over
+
+12
+00:00:42,400 --> 00:00:45,000
+there.
+
+13
+00:00:43,700 --> 00:00:47,400
+Help yourself to supplies and keep
+
+14
+00:00:45,000 --> 00:00:47,400
+moving.
+
+15
+00:00:57,100 --> 00:01:00,500
+>> Hey, Dr. Freeman. I've been hoping you'd
+
+16
+00:00:59,100 --> 00:01:02,100
+show up.
+
+17
+00:01:00,500 --> 00:01:04,500
+Got this airboat all gassed up and ready
+
+18
+00:01:02,100 --> 00:01:04,500
+to go.
+
+19
+00:02:16,192 --> 00:02:18,992
+>> We've got something.
+
+20
+00:02:19,292 --> 00:02:23,292
+Okay, it's human.
+
+21
+00:02:21,092 --> 00:02:25,892
+Hello?
+
+22
+00:02:23,292 --> 00:02:27,892
+Take it easy in there. You're safe now.
+
+23
+00:02:25,892 --> 00:02:29,992
+>> Dr. Freeman?
+
+24
+00:02:27,892 --> 00:02:32,492
+>> Gordon Freeman?
+
+25
+00:02:29,992 --> 00:02:32,492
+Is that you?
+
+26
+00:02:38,392 --> 00:02:42,192
+>> Eli,
+
+27
+00:02:39,492 --> 00:02:45,092
+look who I found in the air lock.
+
+28
+00:02:42,192 --> 00:02:45,092
+>> Gordon Freeman.
+
+29
+00:02:46,792 --> 00:02:51,492
+Let me get a look at you.
+
+30
+00:02:49,092 --> 00:02:54,092
+My god, you haven't changed one ever,
+
+31
+00:02:51,492 --> 00:02:57,592
+man. I've been saying all along Gordon
+
+32
+00:02:54,092 --> 00:02:57,592
+would come when the time is right.
+

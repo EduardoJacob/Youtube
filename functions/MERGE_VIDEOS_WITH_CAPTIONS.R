@@ -22,7 +22,7 @@ MERGE_VIDEOS_WITH_CAPTIONS = function(videos,captions) {
     dplyr::ungroup() |>
     dplyr::distinct(video_id, .keep_all = TRUE)
   
-  videos = subset(videos, select = c(channel,
+  videos = subset(videos, select = c(channel_title,
                                      playlist_title,
                                      video_id,
                                      video_title,

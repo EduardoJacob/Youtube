@@ -1,0 +1,16 @@
+1
+00:00:00,100 --> 00:00:08,200
+Time, Dr. Freeman?
+
+2
+00:00:03,400 --> 00:00:08,200
+Is it really that time again?
+
+3
+00:00:14,300 --> 00:00:18,900
+It seems as if you only just arrived.
+
+4
+00:00:23,700 --> 00:00:28,500
+Prepare for unforeseen consequences.
+

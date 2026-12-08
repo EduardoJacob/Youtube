@@ -16,313 +16,453 @@ take a look at my youtube playlist with R Tutorials:
 
 ------------------------------------------------------------------------
 
-# YouTube Automation & Analysis Project Summary
+# YouTube Data Analysis & Content Download Project Summary
 
 ## Overview
 
-This is an **R-based automation project** designed to interact with the
-YouTube platform using the `tuber` and `YTAnalytics` packages. The
-project enables users to:
-
-- Analyze YouTube channel statistics and performance
-- Download videos, audio, captions, thumbnails, and AI-generated
-  summaries
-- Create visualizations of channel growth and content distribution
-- Manage playlists and video metadata
-- Process Infinifactory simulation videos
+This R project is designed for comprehensive YouTube channel analysis,
+video content management, and automated content processing. It combines
+the `tuber` package for YouTube API access with various utility
+functions for downloading videos, captions, thumbnails, and generating
+AI-powered summaries using LM Studio.
 
 ------------------------------------------------------------------------
 
 ## Project Structure
 
     Youtube/
-    ├── scripts/                    # Main executable scripts
+    ├── R/                          # Main executable scripts
+    │   ├── SETUP.R                # Project initialization & environment setup
     │   ├── youtube.01.ChannelStats.R    # Channel statistics & analytics
-    │   ├── youtube.02.PlaylistExplorer.R # Playlist-focused workflow
-    │   └── youtube.03.Downloads.R       # Music/audio download workflow
-    ├── functions/                  # Reusable function library (25 functions)
-    │   ├── AUTHENTICATE_*.R        # Authentication functions
-    │   ├── CREATE_SUBFOLDERS.R     # Folder management
-    │   ├── DOWNLOAD_*.R            # Download utilities
-    │   ├── GET_*.R                 # Data retrieval functions
-    │   ├── MERGE_VIDEOS_WITH_CAPTIONS.R  # Data merging
-    │   ├── PLOT_*.R                # Visualization functions
-    │   ├── PROCESS_INFINIFACTORY_VIDEOS.R  # Specialized processing
-    │   ├── REMOVE_TIMESTAMPS_FROM_CAPTIONS.R  # Caption cleaning
-    │   ├── RENAME_VIDEO_TITLES.R    # Metadata updates
-    │   └── SANITIZE_FILENAME.R      # Filename sanitization
-    ├── project_summary.md          # This file
-    └── tools/                      # External binaries (yt-dlp, ffmpeg, etc.)
+    │   ├── youtube.02.PlaylistExplorer.R     # Playlist exploration & content download
+    │   ├── youtube.03.Downloads.R         # Music/audio downloads with metadata
+    │   └── opencode_chrome_devtools.R    # Chrome DevTools integration
+    │
+    ├── functions/                 # Reusable utility functions
+    │   ├── AUTHENTICATE_TUBER.R              # YouTube API authentication (tuber)
+    │   ├── AUTHENTICATE_YTANALYTICS.R        # YouTube Analytics API authentication
+    │   ├── GET_CHANNEL_INFO.R                # Fetch channel details & metadata
+    │   ├── GET_CHANNEL_PLAYLISTS.R           # List all channel playlists
+    │   ├── GET_CHANNEL_VIDEOS.R              # Get channel video list
+    │   ├── GET_CAPTIONS_FROM_PLAYLIST.R      # Extract caption IDs from playlist
+    │   ├── GET_PLAYLIST_TITLE.R              # Get playlist title by ID
+    │   ├── GET_VIDEOS_FROM_PLAYLISTS.R       # Fetch videos from playlists
+    │   ├── MERGE_VIDEOS_WITH_CAPTIONS.R      # Join video data with captions
+    │   ├── CREATE_SUBFOLDERS.R               # Create organized folder structure
+    │   ├── DOWNLOAD_THUMBNAILS.R             # Download video thumbnails
+    │   ├── DOWNLOAD_CAPTIONS_WITH_TUBER.R    # Download captions via tuber API
+    │   ├── DOWNLOAD_CAPTIONS_WITH_YT_DLP.R   # Download captions via yt-dlp
+    │   ├── DOWNLOAD_VIDEOS_WITH_YT_DLP.R     # Download videos via yt-dlp
+    │   ├── DOWNLOAD_AUDIOS_WITH_YT_DLP.R     # Extract audio via yt-dlp
+    │   ├── DOWNLOAD_AUDIOS_WITH_FFMPEG.R     # Convert video to audio via ffmpeg
+    │   ├── REMOVE_TIMESTAMPS_FROM_CAPTIONS.R # Clean caption timestamps
+    │   ├── SANITIZE_FILENAME.R               # Clean filenames for Windows compatibility
+    │   ├── RENAME_VIDEO_TITLES.R             # Update video titles via API
+    │   ├── UPDATE_TOOLS.R                    # Update yt-dlp and deno tools
+    │   ├── DOWNLOAD_FROM_YOUTUBE_ASK_VALUES.R  # Interactive download setup
+    │   ├── DOWNLOAD_FROM_YOUTUBE_CREATE_FOLDER.R    # Create output folders & save cover art
+    │   ├── DOWNLOAD_FROM_YOUTUBE_INSERT_METADATA.R  # Embed metadata in MP3 files
+    │   ├── DOWNLOAD_FROM_YOUTUBE_MASS_RENAME.R     # Batch rename downloaded files
+    │   ├── EVOLUTION_OF_VIEWS.R              # Plot cumulative views over time
+    │   ├── EVOLUTION_OF_PLAYLIST_VIEWS.R     # Track playlist view evolution
+    │   ├── PROCESS_INFINifactory_VIDEOS.R    # Specialized Infinifactory video processing
+    │   └── DOWNLOAD_SUMMARIES_FROM_LMSTUDIO.R  # AI-generated video summaries
+    │
+    └── tools/                     # External tools (yt-dlp, ffmpeg, deno)
 
 ------------------------------------------------------------------------
 
 ## Main Scripts
 
-### 1. `youtube.01.ChannelStats.R` - Channel Statistics & Analytics
+### 1. SETUP.R
 
-**Purpose:** Comprehensive channel analysis and visualization
+**Purpose:** Project initialization and environment setup
 
-**Key Operations:** - Authenticates with YouTube API via Tuber package -
-Retrieves all channel videos and playlists - Generates bar plots and pie
-charts showing video distribution by playlist - Creates detailed
-statistics grouped by playlist (total views, average views, upload
-dates) - Visualizes uploads per year and playlist using interactive
-Plotly charts - Processes Infinifactory simulation videos - Tracks
-evolution of channel views over time
-
-**Main Functions Called:** - `GET_CHANNEL_PLAYLISTS()` - List all
-playlists excluding specified ones - `GET_VIDEOS_FROM_PLAYLISTS()` -
-Retrieve video details from playlists -
-`PLOT_BARPLOT_VIDEOS_BY_PLAYLIST()` - Bar chart visualization -
-`PLOT_PIECHART_VIDEOS_BY_PLAYLIST()` - Pie chart visualization -
-`EVOLUTION_OF_MY_VIEWS()` - View growth over time with Plotly dual-axis
+**Key Features:** - Displays project information using
+`rstudiotools::showinfo()` - Initializes Git repository with GitHub
+integration - Starts LM Studio terminal for AI processing - Launches
+opencode agent for advanced automation
 
 ------------------------------------------------------------------------
 
-### 2. `youtube.02.PlaylistExplorer.R` - Playlist-Focused Workflow
+### 2. youtube.01.ChannelStats.R
 
-**Purpose:** Deep dive into a specific playlist with full content
-processing
+**Purpose:** Comprehensive channel analytics and statistics
 
-**Key Operations:** - Authenticates with YouTube API - Selects and
-processes a specific playlist (e.g., “R Programming”, “Matematica”) -
-Creates organized subfolder structure for thumbnails, captions,
-summaries, videos, audios - Downloads video thumbnails and creates grid
-visualization - Downloads captions via both Tuber and yt-dlp methods -
-Downloads audio files using yt-dlp - Starts LM Studio AI assistant
-terminal - Generates video summaries using AI
+**Key Features:** - Authenticates with YouTube API via
+`AUTHENTICATE_TUBER()` - Fetches channel information (title,
+subscribers, views, avatar, banner) - Retrieves all channel videos and
+playlists - Generates visualizations: - Bar plots of videos by
+playlist - Pie charts showing content distribution - Yearly upload
+statistics with stacked bar charts - Analyzes Infinifactory game videos
+(specialized content) - Tracks view evolution over time
 
-**Main Functions Called:** - `GET_PLAYLIST_TITLE()` - Get playlist name
-from ID - `CREATE_SUBFOLDERS()` - Create organized folder structure -
-`GET_CAPTIONS_FROM_PLAYLIST()` - Retrieve caption IDs for all videos -
-`DOWNLOAD_THUMBNAILS()` - Download and grid thumbnails -
-`UPDATE_TOOLS()` - Update yt-dlp and deno -
-`DOWNLOAD_CAPTIONS_WITH_TUBER()` / `DOWNLOAD_CAPTIONS_WITH_YT_DLP()` -
-Caption downloads - `DOWNLOAD_VIDEOS_WITH_YT_DLP()` - Video downloads -
-`DOWNLOAD_AUDIOS_WITH_YT_DLP()` - Audio extraction -
-`DOWNLOAD_SUMMARIES_FROM_LMSTUDIO()` - AI-generated summaries
+**Key Functions Used:** - `GET_CHANNEL_INFO()` - Channel metadata
+extraction - `GET_CHANNEL_VIDEOS()` - Video list retrieval -
+`GET_CHANNEL_PLAYLISTS()` - Playlist enumeration -
+`PLOT_BARPLOT_VIDEOS_BY_PLAYLIST()` - Visual analytics -
+`PLOT_PIECHART_VIDEOS_BY_PLAYLIST()` - Distribution visualization -
+`EVOLUTION_OF_VIEWS()` - Growth tracking
 
 ------------------------------------------------------------------------
 
-### 3. `youtube.03.Downloads.R` - Music/Audio Download Workflow
+### 3. youtube.02.PlaylistExplorer.R
 
-**Purpose:** Download music playlists and manage metadata/lyrics
+**Purpose:** Interactive playlist exploration and content download
 
-**Key Operations:** - Interactive dialog to input YouTube URL (playlist
-or single video) - Detects if content is a playlist or individual
-video - Checks for chapters in video description - Creates output folder
-with album cover - Downloads audio files - Inserts metadata (artist,
-album, track number, title) using ffmpeg - Applies lyrics to MP3 files
-using ffmpeg ID3 tags - Opens Explorer to verify and optionally
-mass-rename files
+**Key Features:** - Selects playlist from predefined list (Matematica, R
+Programming, Explain, Bitalk, Primordial Wave) - Creates organized
+folder structure for each playlist - Downloads: - Video thumbnails (grid
+visualization) - Captions (via both tuber API and yt-dlp) - Full videos
+via yt-dlp - Audio extracts via yt-dlp or ffmpeg - Generates AI
+summaries using LM Studio
 
-**Main Functions Called:** - `DOWNLOAD_FROM_YOUTUBE_ASK_VALUES()` -
-Interactive input dialog - `DOWNLOAD_FROM_YOUTUBE_CREATE_FOLDER()` -
-Create output folder with cover - `DOWNLOAD_FROM_YOUTUBE()` - Download
-audio files - `DOWNLOAD_FROM_YOUTUBE_MASS_RENAME()` - Batch rename
-numbered tracks - `DOWNLOAD_FROM_YOUTUBE_INSERT_METADATA()` - Add ID3
-tags with ffmpeg
+**Workflow:** 1. Authenticate → 2. Select Playlist → 3. Create Folders →
+4. Download Thumbnails → 5. Download Captions → 6. Download Videos → 7.
+Extract Audios → 8. Generate Summaries
 
 ------------------------------------------------------------------------
 
-## Functions Library (25 Functions)
+### 4. youtube.03.Downloads.R
+
+**Purpose:** Music/audio download with metadata embedding
+
+**Key Features:** - Interactive YouTube URL input (playlist or single
+video) - Detects video type: playlist, single video, or video with
+chapters - Downloads audio in MP3 format - Creates organized folder
+structure per album/artist - Embeds full metadata (artist, album, track,
+title) using ffmpeg - Saves cover art as JPG - Generates .url shortcut
+files for quick access
+
+**Special Features:** - Lyrics embedding support (currently disabled) -
+Chapter-aware downloads for educational content - Batch processing with
+mass rename capability
+
+------------------------------------------------------------------------
+
+### 5. opencode_chrome_devtools.R
+
+**Purpose:** Chrome DevTools integration for automation
+
+**Key Features:** - Loads prompts from file for automated browser
+tasks - Integrates with opencode agent for advanced scripting - Enables
+headless browsing and data extraction
+
+------------------------------------------------------------------------
+
+## Function Categories
 
 ### Authentication Functions
 
-| Function | Description |
-|----|----|
-| `AUTHENTICATE_TUBER()` | Authenticates with YouTube Data API v3 using OAuth credentials |
-| `AUTHENTICATE_YTANALYTICS()` | Authenticates with YouTube Reporting API for analytics data |
+| Function | Purpose | Package |
+|----|----|----|
+| `AUTHENTICATE_TUBER()` | YouTube API v3 authentication | tuber |
+| `AUTHENTICATE_YTANALYTICS()` | YouTube Analytics API authentication | YTAnalytics |
 
 ### Data Retrieval Functions
 
-| Function | Description |
-|----|----|
-| `GET_CHANNEL_PLAYLISTS()` | Lists all channel playlists, excluding specified ones |
-| `GET_PLAYLIST_TITLE()` | Retrieves playlist title from playlist ID |
-| `GET_CAPTIONS_FROM_PLAYLIST()` | Gets caption IDs for all videos in a playlist |
-| `GET_VIDEOS_FROM_PLAYLISTS()` | Fetches video details (title, views, published date, thumbnail, URL) from playlists |
-| `GET_CHANNEL_VIDEOS()` | Lists all videos from a channel (has known API bug with duplicates) |
-
-### Download Functions
-
-| Function | Description |
-|----|----|
-| `DOWNLOAD_THUMBNAILS()` | Downloads and displays thumbnails in a grid layout |
-| `DOWNLOAD_CAPTIONS_WITH_TUBER()` | Downloads captions via tuber package (SBV format) |
-| `DOWNLOAD_CAPTIONS_WITH_YT_DLP()` | Downloads captions via yt-dlp (SRT format) |
-| `DOWNLOAD_VIDEOS_WITH_YT_DLP()` | Downloads video files using yt-dlp |
-| `DOWNLOAD_AUDIOS_WITH_YT_DLP()` | Extracts audio directly from YouTube using yt-dlp |
-| `DOWNLOAD_AUDIOS_WITH_FFMPEG()` | Extracts audio from existing videos using ffmpeg |
-| `DOWNLOAD_SUMMARIES_FROM_LMSTUDIO()` | Generates AI summaries and tags using LM Studio |
-
-### Folder Management Functions
-
-| Function | Description |
-|----|----|
-| `CREATE_SUBFOLDERS()` | Creates organized subfolder structure for playlist content |
+| Function | Purpose | Returns |
+|----|----|----|
+| `GET_CHANNEL_INFO(channel_id)` | Channel metadata | data.frame with channel stats |
+| `GET_CHANNEL_PLAYLISTS(channel_id)` | List all playlists | data.frame(playlist_id, playlist_title) |
+| `GET_CHANNEL_VIDEOS(channel_id)` | Get channel videos | video details list |
+| `GET_CAPTIONS_FROM_PLAYLIST(playlist_id)` | Caption IDs for playlist | captions data.frame |
+| `GET_PLAYLIST_TITLE(playlist_id)` | Playlist title by ID | character string |
+| `GET_VIDEOS_FROM_PLAYLISTS(playlists)` | Videos from multiple playlists | comprehensive video data.frame |
 
 ### Data Processing Functions
 
-| Function | Description |
+| Function | Purpose |
 |----|----|
-| `MERGE_VIDEOS_WITH_CAPTIONS()` | Joins video data with caption information, handling missing captions |
-| `REMOVE_TIMESTAMPS_FROM_CAPTIONS()` | Cleans captions by removing timestamp lines and formatting issues |
-| `RENAME_VIDEO_TITLES()` | Updates video titles via YouTube API for specific playlists |
+| `MERGE_VIDEOS_WITH_CAPTIONS(videos, captions)` | Join video data with caption info |
+| `REMOVE_TIMESTAMPS_FROM_CAPTIONS(captions)` | Clean SRT/SBV timestamp lines |
+| `SANITIZE_FILENAME(file_name)` | Remove invalid Windows filename characters |
 
-### Visualization Functions
+### Download Functions
 
-| Function | Description |
+| Function | Purpose | Tool Used |
+|----|----|----|
+| `DOWNLOAD_THUMBNAILS(videos)` | Download all video thumbnails | download.file() |
+| `DOWNLOAD_CAPTIONS_WITH_TUBER(videos)` | Download captions via API | tuber::download_caption() |
+| `DOWNLOAD_CAPTIONS_WITH_YT_DLP(videos)` | Download captions via command line | yt-dlp.exe |
+| `DOWNLOAD_VIDEOS_WITH_YT_DLP(videos)` | Download full videos | yt-dlp.exe |
+| `DOWNLOAD_AUDIOS_WITH_YT_DLP(videos)` | Extract audio as MP3 | yt-dlp.exe |
+| `DOWNLOAD_AUDIOS_WITH_FFMPEG(videos)` | Convert video to audio | ffmpeg.exe |
+
+### Metadata & Organization Functions
+
+| Function | Purpose |
 |----|----|
-| `PLOT_BARPLOT_VIDEOS_BY_PLAYLIST()` | Creates bar chart showing video count by playlist |
-| `PLOT_PIECHART_VIDEOS_BY_PLAYLIST()` | Creates pie chart showing video distribution by playlist |
+| `CREATE_SUBFOLDERS(playlist_title)` | Create organized folder structure |
+| `RENAME_VIDEO_TITLES(videos, playlist, old_str, new_str)` | Update video titles via API |
+| `UPDATE_TOOLS()` | Update yt-dlp and deno to latest versions |
 
-### Analytics Functions
+### Download Workflow Functions
 
-| Function | Description |
+| Function | Purpose |
 |----|----|
-| `EVOLUTION_OF_MY_VIEWS()` | Plots cumulative views and uploads over time using Plotly dual-axis |
-| `EVOLUTION_OF_PLAYLIST_VIEWS()` | Retrieves analytics for a specific playlist (incomplete implementation) |
+| `DOWNLOAD_FROM_YOUTUBE_ASK_VALUES(MusicFolder)` | Interactive download setup |
+| `DOWNLOAD_FROM_YOUTUBE_CREATE_FOLDER(download)` | Create output folders & save cover art |
+| `DOWNLOAD_FROM_YOUTUBE_INSERT_METADATA(download)` | Embed metadata in MP3 files |
+| `DOWNLOAD_FROM_YOUTUBE_MASS_RENAME(download)` | Batch rename downloaded files |
+| `DOWNLOAD_FROM_YOUTUBE(download)` | Execute download command |
 
-### Utility Functions
+### Analytics & Visualization Functions
 
-| Function | Description |
+| Function | Purpose | Output |
+|----|----|----|
+| `EVOLUTION_OF_VIEWS(playlist_videos, fromDate)` | Cumulative views vs uploads chart | plotly interactive plot |
+| `EVOLUTION_OF_PLAYLIST_VIEWS(playlist)` | Playlist view statistics | (incomplete implementation) |
+| `PLOT_BARPLOT_VIDEOS_BY_PLAYLIST(videos)` | Videos count by playlist | plotly bar chart |
+| `PLOT_PIECHART_VIDEOS_BY_PLAYLIST(videos)` | Distribution pie chart | plotly pie chart |
+
+### AI-Powered Functions
+
+| Function | Purpose | Model |
+|----|----|----|
+| `DOWNLOAD_SUMMARIES_FROM_LMSTUDIO(videos, summary_size=10, overwrite=F)` | Generate video summaries & tags | LM Studio via aitools |
+
+### Specialized Processing Functions
+
+| Function | Purpose |
 |----|----|
-| `SANITIZE_FILENAME()` | Removes invalid Windows characters from filenames |
-| `PROCESS_INFINIFACTORY_VIDEOS()` | Specialized processing for Infinifactory simulation videos (extracts block count) |
+| `PROCESS_INFINIFACTORY_VIDEOS(playlist_videos)` | Process Infinifactory game videos (extract block counts) |
+
+------------------------------------------------------------------------
+
+## Dependencies
+
+### R Packages
+
+- **tuber** - YouTube Data API v3 client
+- **YTAnalytics** - YouTube Analytics API client
+- **plotly** - Interactive visualizations
+- **magick** - Image processing for thumbnails
+- **countrycode** - Country code lookup
+- **lubridate** - Date handling
+- **dplyr** - Data manipulation
+- **aitools** - AI model interface (LM Studio)
+- **kableExtra** - HTML table generation
+- **svDialogs** - Interactive dialogs
+- **fs** - File system operations
+- **cli** - Console formatting
+- **stringr** - String operations
+- **tools** - Filename utilities
+
+### External Tools
+
+- **yt-dlp** - YouTube download utility
+- **ffmpeg** - Media conversion and metadata embedding
+- **deno** - JavaScript runtime for automation
+- **LM Studio** - Local LLM server for AI summaries
+
+------------------------------------------------------------------------
+
+## Authentication Setup
+
+### Required Environment Variables
+
+``` bash
+# In .Renviron file
+YOUTUBE_API_KEY = "your_api_key"
+YOUTUBE_CLIENT_ID = "your_client_id"
+YOUTUBE_CLIENT_SECRET = "your_client_secret"
+```
+
+### Alternative: Windows Credential Manager
+
+``` r
+keyring::key_set("YOUTUBE_CHANNEL_ID")
+YOUTUBE_CHANNEL_ID <- keyring::key_get("YOUTUBE_CHANNEL_ID")
+```
+
+------------------------------------------------------------------------
+
+## Typical Workflows
+
+### 1. Channel Analytics Workflow
+
+``` r
+# Source all functions
+minifunctions::sourcefolder("functions")
+
+# Authenticate
+AUTHENTICATE_TUBER()
+
+# Get channel data
+channel_id <- Sys.getenv("YOUTUBE_CHANNEL_ID")
+channel_info <- GET_CHANNEL_INFO(channel_id)
+videos <- GET_CHANNEL_VIDEOS(channel_id)
+playlists <- GET_CHANNEL_PLAYLISTS(channel_id)
+
+# Generate visualizations
+PLOT_BARPLOT_VIDEOS_BY_PLAYLIST(videos)
+PLOT_PIECHART_VIDEOS_BY_PLAYLIST(videos)
+EVOLUTION_OF_VIEWS(videos, fromDate = "2025-11-01")
+```
+
+### 2. Playlist Content Download Workflow
+
+``` r
+# Authenticate
+AUTHENTICATE_TUBER()
+
+# Define playlist
+playlists <- c(
+  "Matematica" = "PLFnYrWTRU6bg",
+  "R Programming" = "PLRbCt61PaxX2d0_QXh6Qi6_jAQd66fmcI"
+)
+
+# Process playlist
+playlist <- playlists["R Programming"]
+playlist_title <- GET_PLAYLIST_TITLE(playlist)
+CREATE_SUBFOLDERS(playlist_title)
+
+# Download all content
+captions <- GET_CAPTIONS_FROM_PLAYLIST(playlist)
+videos <- GET_VIDEOS_FROM_PLAYLISTS(data.frame(playlist_id=playlist, playlist_title=playlist_title))
+MERGE_VIDEOS_WITH_CAPTIONS(videos, captions)
+DOWNLOAD_THUMBNAILS(videos)
+DOWNLOAD_CAPTIONS_WITH_TUBER(videos)
+DOWNLOAD_CAPTIONS_WITH_YT_DLP(videos)
+DOWNLOAD_VIDEOS_WITH_YT_DLP(videos)
+DOWNLOAD_AUDIOS_WITH_YT_DLP(videos)
+DOWNLOAD_SUMMARIES_FROM_LMSTUDIO(videos)
+```
+
+### 3. Music Download Workflow
+
+``` r
+# Interactive setup
+download <- DOWNLOAD_FROM_YOUTUBE_ASK_VALUES(MusicFolder = "C:/MEGA/Music")
+
+# Create folder and save cover art
+DOWNLOAD_FROM_YOUTUBE_CREATE_FOLDER(download)
+
+# Download audio
+DOWNLOAD_FROM_YOUTUBE(download)
+
+# Insert metadata (artist, album, track, title)
+DOWNLOAD_FROM_YOUTUBE_INSERT_METADATA(download)
+
+# Optional: Mass rename numbered files
+DOWNLOAD_FROM_YOUTUBE_MASS_RENAME(download)
+```
 
 ------------------------------------------------------------------------
 
 ## Key Features
 
-### 1. Multi-Source Authentication
+### 1. Multi-Source Caption Download
 
-- Supports both OAuth flow and API key authentication
-- Handles credentials via environment variables or Windows Credential
-  Manager
+- Uses both `tuber` API and `yt-dlp` for redundancy
+- Supports multiple subtitle formats (SRT, SBV, VTT)
+- Automatic timestamp removal for cleaner text
 
-### 2. Dual Download Methods
+### 2. AI-Powered Content Processing
 
-- **Tuber package:** For captions in SBV format
-- **yt-dlp:** For videos, audio extraction, and SRT captions (more
-  reliable)
+- Generates video summaries in Portuguese
+- Extracts relevant tags automatically
+- Creates HTML reports with thumbnails
 
-### 3. AI Integration
+### 3. Comprehensive Metadata Management
 
-- Uses LM Studio for generating video summaries and tags
-- Prompts are customizable via function parameters
+- Embeds artist, album, track, title in MP3 files
+- Saves cover art as JPG
+- Creates URL shortcut files for quick access
 
-### 4. Metadata Management
+### 4. Visual Analytics Dashboard
 
-- Downloads album covers as JPG files
-- Inserts comprehensive ID3 tags using ffmpeg
-- Supports mass renaming for organized music libraries
+- Bar charts for content distribution
+- Pie charts for playlist breakdown
+- Dual-axis plots for views vs uploads growth
 
-### 5. Visualization Capabilities
+### 5. Intelligent Folder Organization
 
-- Interactive Plotly charts with dual-axis support
-- Grid layout for thumbnail galleries
-- Color-coded playlist visualizations
-
-### 6. Error Handling
-
-- Checks for existing files before downloading (avoids duplicates)
-- Graceful handling of missing captions
-- Try-catch blocks for API failures
+- Automatic subfolder creation per playlist/album
+- Prevents overwriting existing files
+- Clean filename sanitization
 
 ------------------------------------------------------------------------
 
-## Dependencies & Tools
+## Configuration Files
 
-### R Packages Used:
-
-- `tuber` - YouTube Data API v3 client
-- `YTAnalytics` - YouTube Reporting API client
-- `plotly` - Interactive visualizations
-- `magick` - Image manipulation and thumbnails
-- `dplyr` - Data manipulation
-- `lubridate` - Date handling
-- `stringr` - String operations
-- `countrycode` - Country name conversion
-- `aitools` - LM Studio API calls
-- `svDialogs` - Interactive dialogs
-- `fs`, `tools`, `magick`, `imager` - File operations
-
-### External Tools Required:
-
-- `yt-dlp.exe` - Video/audio download tool
-- `ffmpeg.exe` - Audio extraction and metadata insertion
-- `deno.exe` - JavaScript runtime for LM Studio
-- `LMstudioStart.ps1` - LM Studio launcher script
-
-------------------------------------------------------------------------
-
-## Typical Workflow
-
-### For Channel Analysis:
-
-1.  Run `youtube.01.ChannelStats.R`
-2.  Authenticate with YouTube API
-3.  Review playlist statistics and visualizations
-4.  Analyze view evolution over time
-
-### For Playlist Processing:
-
-1.  Run `youtube.02.PlaylistExplorer.R`
-2.  Select target playlist
-3.  Automatic folder creation
-4.  Download thumbnails, captions, videos, audio
-5.  Generate AI summaries
-6.  Review results in organized folders
-
-### For Music Downloads:
-
-1.  Run `youtube.03.Downloads.R`
-2.  Input YouTube URL via dialog
-3.  Download and organize music
-4.  Add metadata and lyrics
-5.  Verify in Explorer
-
-------------------------------------------------------------------------
-
-## Notes & Known Issues
-
-- **Caption Handling:** Videos without captions are handled gracefully
-  (track_kind = NA)
-- **LM Studio:** Requires manual startup via PowerShell script
-- **Lyrics Feature:** Currently disabled
-  (`stop("Lyrics not working yet")`)
-
-------------------------------------------------------------------------
-
-## Configuration
-
-### Required Environment Variables:
+### .Renviron (Required)
 
 ``` bash
-YOUTUBE_CHANNEL_ID     # Your YouTube channel ID
-YOUTUBE_CLIENT_ID      # OAuth client ID from Google Cloud
-YOUTUBE_CLIENT_SECRET  # OAuth client secret
-YOUTUBE_API_KEY        # API key for tuber package
+YOUTUBE_API_KEY = "your_api_key_here"
+YOUTUBE_CLIENT_ID = "your_client_id_here"
+YOUTUBE_CLIENT_SECRET = "your_client_secret_here"
+YOUTUBE_CHANNEL_ID = "UCM028OLkd_r-10aOZ-KeF5w"  # Default channel
 ```
 
-Set these in `.Renviron` file or use `keyring::key_set()` for Windows
-Credential Manager.
+### tools/ Directory
+
+Contains executable files: - `yt-dlp.exe` - Latest version
+(auto-updated) - `ffmpeg.exe` - Media processing - `deno.exe` -
+JavaScript automation
 
 ------------------------------------------------------------------------
 
-## Project Goals
+## Screenshots & Documentation
 
-This project serves as a comprehensive YouTube automation toolkit that:
+The project includes a `screenshots` folder with visual documentation
+of: - Channel info displays - Playlist exploration interfaces - Download
+progress windows - Analytics charts and plots
 
-1.  **Monitors** channel growth and performance metrics
-2.  **Archives** content with full metadata (videos, audio, captions,
-    thumbnails)
-3.  **Analyzes** content distribution across playlists
-4.  **Summarizes** video content using AI
-5.  **Organizes** downloads into a structured folder hierarchy
-6.  **Visualizes** channel statistics for insights
+Access via: `rstudiotools::displaymedia("screenshots")`
 
 ------------------------------------------------------------------------
 
-*Generated: November 28, 2026*
+## Notes & Limitations
+
+1.  **Private Playlists:** Not visible in channel playlist lists
+2.  **LM Studio Required:** AI summaries need local LLM server running
+3.  **Windows-Specific:** Filename sanitization for Windows
+    compatibility
+4.  **YouTube API Quotas:** Respect rate limits when processing large
+    playlists
+5.  **Infinifactory Processing:** Specialized for game videos with block
+    counts
+
+------------------------------------------------------------------------
+
+## Getting Started
+
+1.  **Setup Environment:**
+
+    ``` r
+    source("R/SETUP.R")
+    ```
+
+2.  **Configure Credentials:**
+
+    ``` bash
+    usethis::edit_r_environ()
+    # Add YOUTUBE_API_KEY, YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET
+    ```
+
+3.  **Run Analytics:**
+
+    ``` r
+    source("R/youtube.01.ChannelStats.R")
+    ```
+
+4.  **Download Playlist Content:**
+
+    ``` r
+    source("R/youtube.02.PlaylistExplorer.R")
+    ```
+
+5.  **Download Music:**
+
+    ``` r
+    source("R/youtube.03.Downloads.R")
+    ```
+
+------------------------------------------------------------------------
+
+## License
+
+This project is maintained by Eduardo Jacob and uses the `tuber`,
+`YTAnalytics`, and other R packages under their respective licenses.

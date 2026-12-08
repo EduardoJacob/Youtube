@@ -36,57 +36,58 @@
 # utils::browseURL(my_channel)
 
 minifunctions::sourcefolder("functions")
-rstudiotools::showinfo()
 
 rstudiotools::displaymedia("screenshots")
 
+# Authenticate with YouTube API ----
+AUTHENTICATE_TUBER()
+
+# Choose the YouTube channel ID to analyze ----
 YOUTUBE_CHANNEL_ID = Sys.getenv("YOUTUBE_CHANNEL_ID")
+YOUTUBE_CHANNEL_ID = "UCM028OLkd_r-10aOZ-KeF5w" # https://www.youtube.com/@Primordial_Wave1
 
-# Access my profile ----
-TugaStone = AUTHENTICATE_TUBER()
-minifunctions::printdataframe(TugaStone,expand_images = TRUE)
+# Get Channel Info ----
+channel_info = GET_CHANNEL_INFO(YOUTUBE_CHANNEL_ID)
+minifunctions::printdataframe(channel_info,expand_images = TRUE)
 
-# channel = tuber::analyze_channel(
-#   YOUTUBE_CHANNEL_ID,
-#   max_videos = 300,
-#   include_comments = FALSE
-# )
-# videos = channel$recent_videos
+# Get Channel Videos ----
+# All Videos are on the Channel Playlist Default
+channel_videos = GET_CHANNEL_VIDEOS(YOUTUBE_CHANNEL_ID)
 
-# List Subscribers
-# subscribers = tuber::list_subscriptions(channel_id = YOUTUBE_CHANNEL_ID)
 
-# Access my Playlists ----
-playlists = GET_CHANNEL_PLAYLISTS(YOUTUBE_CHANNEL_ID,exclude_playlists = c("Family","Music"))
-videos = GET_VIDEOS_FROM_PLAYLISTS(playlists)
+
+# Get Channel Playlists ----
+# Private Playlists will not shown here
+playlists = GET_CHANNEL_PLAYLISTS(YOUTUBE_CHANNEL_ID)
+playlist_videos = GET_VIDEOS_FROM_PLAYLISTS(playlists)
 # List duplicated: videos in more than one playlist
-videos[duplicated(videos$video_id),]
-total_views = sum(videos$video_views)
+playlist_videos[duplicated(playlist_videos$video_id),]
+total_views = sum( subset(playlist_videos, channel_id == YOUTUBE_CHANNEL_ID )$video_views ) 
 
-# Rename video titles
 
-RENAME_VIDEO_TITLES(videos,playlist="📜 NotebookLM",old_str="NotebookLM",new_str="Gemini Notebook")
+# Rename video titles ----
+# RENAME_VIDEO_TITLES(playlist_videos,playlist="📜 NotebookLM",old_str="NotebookLM",new_str="Gemini Notebook")
 
 
 
 
 # Number of Videos by Playlist ----
 # minifunctions::tableprop(videos$playlist_title)
-playlists$playlist_count = as.integer( table(videos$playlist_title) )
+playlists$playlist_count = as.integer( table(playlist_videos$playlist_title) )
 minifunctions::printdataframe(playlists)
 
 
 # Generate Plots ----
-PLOT_BARPLOT_VIDEOS_BY_PLAYLIST()
+PLOT_BARPLOT_VIDEOS_BY_PLAYLIST(playlist_videos)
 
-PLOT_PIECHART_VIDEOS_BY_PLAYLIST()
+PLOT_PIECHART_VIDEOS_BY_PLAYLIST(playlist_videos)
 
 # List my total uploads by year ----
-minifunctions::tableprop(videos$video_year)
+minifunctions::tableprop(playlist_videos$video_year)
 
 
 # Statistics by playlist ----
-playlist_summary <- videos |>
+playlist_summary <- playlist_videos |>
   dplyr::group_by(playlist_title) |>
   dplyr::summarise(
     total_videos = dplyr::n(),
@@ -112,7 +113,7 @@ library(dplyr)
 library(plotly)
 library(scales)
 
-df <- videos %>%
+df <- playlist_videos %>%
   count(video_year, playlist_title, name = "total") %>%
   mutate(
     label = substr(playlist_title, 1, 1)
@@ -164,14 +165,12 @@ plot_ly(
     )
   )
 
-
-
  
 # Process Infinifactory Videos ----
-PROCESS_INFINIFACTORY_VIDEOS()
+PROCESS_INFINIFACTORY_VIDEOS(playlist_videos)
 
 # Evolution of my Views over time ----
-EVOLUTION_OF_MY_VIEWS(fromDate="2025-11-01")
+EVOLUTION_OF_VIEWS(playlist_videos,fromDate="2025-11-01")
 
 
 # subscriptions = tuber::list_subscriptions(my_subscribers=T)

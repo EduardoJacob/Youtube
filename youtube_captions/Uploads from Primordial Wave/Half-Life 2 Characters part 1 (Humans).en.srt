@@ -1,0 +1,148 @@
+1
+00:00:00,100 --> 00:00:04,900
+Meet Gordon Freeman, a quiet physicist
+
+2
+00:00:02,900 --> 00:00:07,300
+who survived a lab accident that tore
+
+3
+00:00:04,900 --> 00:00:10,000
+open a door to another [music] world.
+
+4
+00:00:07,300 --> 00:00:11,400
+He never speaks, but somehow everyone is
+
+5
+00:00:10,000 --> 00:00:12,700
+counting on him.
+
+6
+00:00:11,400 --> 00:00:15,000
+The G-Man.
+
+7
+00:00:12,700 --> 00:00:17,900
+Nobody knows who he works for or what he
+
+8
+00:00:15,000 --> 00:00:19,700
+wants. He keeps Gordon frozen in time
+
+9
+00:00:17,900 --> 00:00:20,700
+and wakes him only when the world needs
+
+10
+00:00:19,700 --> 00:00:23,400
+saving.
+
+11
+00:00:20,700 --> 00:00:26,600
+Dr. Wallace Breen. Once the boss of
+
+12
+00:00:23,400 --> 00:00:28,500
+Gordon's lab, now the ruler of Earth.
+
+13
+00:00:26,600 --> 00:00:31,100
+He surrendered humanity to an alien
+
+14
+00:00:28,500 --> 00:00:32,400
+empire, the Combine, and called it the
+
+15
+00:00:31,100 --> 00:00:34,900
+greater good.
+
+16
+00:00:32,400 --> 00:00:37,900
+Alex Vance. Daughter of a resistance
+
+17
+00:00:34,900 --> 00:00:40,000
+leader, brilliant hacker, deadly shot.
+
+18
+00:00:37,900 --> 00:00:41,600
+When Earth fell, she became the hope
+
+19
+00:00:40,000 --> 00:00:42,800
+that keeps humanity fighting. Barney
+
+20
+00:00:41,600 --> 00:00:45,000
+Calhoun.
+
+21
+00:00:42,800 --> 00:00:47,500
+Gordon's old friend, now an undercover
+
+22
+00:00:45,000 --> 00:00:49,600
+cop inside the enemy's police force. He
+
+23
+00:00:47,500 --> 00:00:51,200
+wears their uniform every day and
+
+24
+00:00:49,600 --> 00:00:53,600
+secretly fights them.
+
+25
+00:00:51,200 --> 00:00:55,700
+Dr. Judith Mossman. A brilliant
+
+26
+00:00:53,600 --> 00:00:58,500
+scientist the resistance trusted like
+
+27
+00:00:55,700 --> 00:01:01,100
+family. But all along she was sending
+
+28
+00:00:58,500 --> 00:01:03,400
+their secrets to the Combine.
+
+29
+00:01:01,100 --> 00:01:06,800
+Father Grigori. The last man in
+
+30
+00:01:03,400 --> 00:01:08,800
+Ravenholm, a town overrun by zombies.
+
+31
+00:01:06,800 --> 00:01:09,800
+Armed with a shotgun and unshakable
+
+32
+00:01:08,800 --> 00:01:12,700
+faith.
+
+33
+00:01:09,800 --> 00:01:14,800
+Dr. Eli Vance. Survivor of the lab
+
+34
+00:01:12,700 --> 00:01:17,500
+accident that started it all and leader
+
+35
+00:01:14,800 --> 00:01:20,000
+of the human resistance. A father, a
+
+36
+00:01:17,500 --> 00:01:22,400
+scientist, and humanity's last real
+
+37
+00:01:20,000 --> 00:01:22,400
+hope.
+
