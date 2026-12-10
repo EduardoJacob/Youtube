@@ -2,21 +2,7 @@
 # set snippet ----
 # usethis::edit_rstudio_snippets()
 # Ctrl+Shift-P - Show Command Palette
-rstudiotools::setcwd()
-try( dev.off(dev.list()["RStudioGD"]),silent=T) # Clear Plots
-rm(list=ls()) # Clear Workspace
-gc()
-cat("\014") # Clear Console ctrl+L
-xfunctions::XLibrary("geniusr")
-# xfunctions::XFunctions("fs")
-help(package="tuber")
-# packageDescription("fs")
-# devtools::install_github("author_name/fs", build_vignettes = TRUE, dependencies = TRUE)
-# browseVignettes(package="fs")
-# vignette(package="fs")
-# vignette("vignette-name",package="fs")
-# https://cranlogs.r-pkg.org/badges/last-month/fs
-rstudiotools::showinfo()
+
 
 # download https://github.com/yt-dlp/yt-dlp to download the videos in the playlist
 # download deno.exe from https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip
@@ -30,9 +16,8 @@ minifunctions::sourcefolder("functions")
 # rstudiotools::displaymedia()
 
 # Access my profile ----
-TugaStone = AUTHENTICATE_TUBER()
-# minifunctions::printdataframe(TugaStone)
-# minifunctions::imagegrid("P:/DISKD/Youtube R Programming/AppLogos")
+AUTHENTICATE_TUBER()
+
 
 download = DOWNLOAD_FROM_YOUTUBE_ASK_VALUES(MusicFolder = "C:/MEGA/Music")
 # saveRDS(download,"download.rds")

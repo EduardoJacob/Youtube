@@ -1,5 +1,8 @@
 
 DOWNLOAD_THUMBNAILS = function(videos) {
+  thumbnails_already_exists = 0
+  thumbnails_downloaded = 0
+  
   file_paths = vector()
   
   ncol = ceiling(sqrt(nrow(videos)))
@@ -16,12 +19,17 @@ DOWNLOAD_THUMBNAILS = function(videos) {
     file_path = file.path(download_folder,paste0(file_name,".jpg"))
     if ( file.exists(file_path) ) {
       cat("Thumbnail already exists:", file_path, "\n") 
+      thumbnails_already_exists = thumbnails_already_exists + 1
     } else {
       cat("Downloading thumbnail:", file_path, "\n")
       download.file(url, file_path, mode = "wb")
+      thumbnails_downloaded = thumbnails_downloaded + 1
     }
     file_paths = c(file_paths,file_path)
   }
+  
+  cat("\nTotal thumbnails already exist:", thumbnails_already_exists, "\n")
+  cat("Total thumbnails downloaded", thumbnails_downloaded, "\n")
   
   # Read the images using magick
   images = lapply(file_paths, magick::image_read)

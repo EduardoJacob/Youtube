@@ -19,3 +19,4 @@ https://www.youtube.com/playlist?list=PLRbCt61PaxX2d0_QXh6Qi6_jAQd66fmcI
 
 ```{r, child='opencode_project_summary.md'}
 ```
+ 

@@ -14,6 +14,7 @@ playlists = c(
   "R Programming" = "PLRbCt61PaxX2d0_QXh6Qi6_jAQd66fmcI",
   "Explain" = "PLFnYrWTRU6bg",
   "Bitalk" = "PLJXXAitj1PMAQNZiAe-TRLof3wky4kMT8",
+  #                                    "UCM028OLkd_r-10aOZ-KeF5w"
   "Primordial Wave Channel Playlist" = "UUM028OLkd_r-10aOZ-KeF5w"
 )
 
@@ -41,10 +42,14 @@ DOWNLOAD_THUMBNAILS(videos)
 
 # UPDATE_TOOLS()
 
+# Clear Console  
+cat("\014")  
 DOWNLOAD_CAPTIONS_WITH_TUBER(videos)
 
+cat("\014") 
 DOWNLOAD_CAPTIONS_WITH_YT_DLP(videos)
 
+cat("\014") 
 DOWNLOAD_VIDEOS_WITH_YT_DLP(videos)
 
 # using ffmpeg Requires that the videos exist in the youtube_videos folder
@@ -52,15 +57,13 @@ DOWNLOAD_VIDEOS_WITH_YT_DLP(videos)
 # DOWNLOAD_AUDIOS_WITH_FFMPEG(videos) 
 
 # Because of that is better to use yt-dlp to download the audio directly from youtube.
+cat("\014") 
 DOWNLOAD_AUDIOS_WITH_YT_DLP(videos) 
 
 
 
 # Start LM Studio ----
-# terminal_list = rstudioapi::terminalList()
-# for (terminal_id in terminal_list) rstudioapi::terminalKill(terminal_id)
-# rstudiotools::terminal(command="./powershell/LMstudioStart.ps1",caption="LMstudio",verbose=T)
-rstudiotools::terminal(command="./powershell/LMstudioStart.ps1",caption="LMstudio",verbose=T)
+rstudiotools::terminal(command="./powershell/LMstudioStart.ps1",caption="LMstudio")
 
 # DOWNLOAD_SUMMARIES_FROM_LMSTUDIO(videos,summary_size=20,overwrite=T)
 DOWNLOAD_SUMMARIES_FROM_LMSTUDIO(videos)
@@ -72,8 +75,6 @@ DOWNLOAD_SUMMARIES_FROM_LMSTUDIO(videos)
 # Report = data.frame(Video = videos$video_thumbnail[1:N], Summary = summaries$summary, stringsAsFactors = F) 
 # html = minifunctions::printdataframe(Report,expand_images = T)
 # writeLines(html,html_file)
-
-
 
 
 
