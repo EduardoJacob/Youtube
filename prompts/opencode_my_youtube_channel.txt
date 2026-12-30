@@ -1,0 +1,4 @@
+1. Open YouTube channel https://www.youtube.com/@tugastone
+2. Click the "...more" link in the channel header
+3. Capture the popup - Take a screenshot of the dialog that appeared (the channel description and links popup), not the full page
+4. Saved the image - Saved as tugastone.jpg in the screenshots folder
