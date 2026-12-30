@@ -11,7 +11,11 @@ usethis::use_github()
 
 usethis::use_readme_rmd()
 
+# https://github.com/EduardoJacob/Youtube
 usethis::browse_github()
+
+# git remote add origin https://github.com/EduardoJacob/Youtube.git
+# git branch --show-current
 
 
 rstudiotools::displaymedia("screenshots")
